@@ -7,6 +7,7 @@ import { CareerPage, GoodToKnow } from "../career/careerUi";
 import { checkJob, STATUS } from "./eligibility";
 import { JOB_CATEGORIES, JOBS } from "./jobsCatalog";
 import { ExamCountdownCard } from "./ExamCountdown";
+import { SaveJobButton } from "./JobRow";
 import JobStatsCard from "./JobStatsCard";
 import StatusPill from "./StatusPill";
 import useJobStore from "./useJobStore";
@@ -30,7 +31,7 @@ export default function JobInfoScreen({ route }) {
 
   return (
     <CareerPage>
-      <ScreenHeader tone="teal" icon={category.icon} eyebrow={t(category.label)} title={t(job.name)} subtitle={t(job.full)} />
+      <ScreenHeader tone="teal" icon={category.icon} eyebrow={t(category.label)} title={t(job.name)} subtitle={t(job.full)} right={<SaveJobButton jobId={job.id} t={t} />} />
       <StatusPill status={result.status} t={t} />
       <View className="h-4" />
       <ExamCountdownCard jobId={job.id} t={t} />
@@ -45,6 +46,9 @@ export default function JobInfoScreen({ route }) {
 
       {result.status === STATUS.UNVERIFIED ? (
         <GoodToKnow title={t("Rules being verified")} text={t("We have not confirmed the official rules for this exam yet, so please read the official notice.")} />
+      ) : null}
+      {result.status === STATUS.CHECK_NOTICE ? (
+        <GoodToKnow title={t("Check the official notification")} text={t("We have not confirmed every rule for this job, including the age limit and the relaxations for your category. Read the official notification before you apply.")} />
       ) : null}
       {job.company ? (
         <GoodToKnow title={t("Good to know")} text={t("There is no official rule for private jobs. This is general guidance. Companies set their own rules on marks, branch and year, and skills often matter more than the degree.")} />

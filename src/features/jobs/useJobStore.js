@@ -5,9 +5,11 @@ import { loadJobsData } from "./jobsRemoteLoader";
 const PROFILE_KEY = "job_profile_v1";
 const GOALS_KEY = "job_goals_v1";
 const FOLLOWED_KEY = "job_followed_v1";
+// Saved by job id, never name or position, since jobs-data.json can add, rename or reorder jobs.
+const SAVED_KEY = "job_saved_v1";
 
 // Module store: every jobs screen shares it, and they sit on separate routes.
-let state = { ready: false, profile: null, goals: {}, followed: [], dataVersion: 0 };
+let state = { ready: false, profile: null, goals: {}, followed: [], saved: [], dataVersion: 0 };
 let loading = false;
 const listeners = new Set();
 const subscribe = (listener) => {
@@ -51,9 +53,9 @@ export default function useJobStore() {
     if (state.ready || loading) return;
     loading = true;
     loadJobsData(() => setState({ dataVersion: state.dataVersion + 1 }));
-    AsyncStorage.multiGet([PROFILE_KEY, GOALS_KEY, FOLLOWED_KEY])
-      .then(([[, profile], [, goals], [, followed]]) => {
-        setState({ ready: true, profile: parse(profile, null), goals: parse(goals, {}), followed: parse(followed, []) });
+    AsyncStorage.multiGet([PROFILE_KEY, GOALS_KEY, FOLLOWED_KEY, SAVED_KEY])
+      .then(([[, profile], [, goals], [, followed], [, saved]]) => {
+        setState({ ready: true, profile: parse(profile, null), goals: parse(goals, {}), followed: parse(followed, []), saved: parse(saved, []) });
       })
       .catch(() => setState({ ready: true }))
       .finally(() => {
@@ -74,6 +76,11 @@ export default function useJobStore() {
       setState({ followed });
       AsyncStorage.setItem(FOLLOWED_KEY, JSON.stringify(followed)).catch(() => {});
       return followed;
+    },
+    toggleSave: (jobId) => {
+      const saved = state.saved.includes(jobId) ? state.saved.filter((id) => id !== jobId) : [...state.saved, jobId];
+      setState({ saved });
+      AsyncStorage.setItem(SAVED_KEY, JSON.stringify(saved)).catch(() => {});
     },
     addGoal: (examId) => {
       if (!state.goals[examId]) saveGoals({ ...state.goals, [examId]: newGoal() });

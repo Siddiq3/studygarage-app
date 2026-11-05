@@ -606,5 +606,14 @@
  "Coming up": "जल्द आने वाले",
  "{event} is today": "{event} आज है",
  "{event} in {days} days": "{days} दिन में {event}",
- "Applications for this exam have closed. This date is for students who already applied.": "इस परीक्षा के आवेदन बंद हो चुके हैं। यह तारीख पहले से आवेदन कर चुके छात्रों के लिए है।"
+ "Applications for this exam have closed. This date is for students who already applied.": "इस परीक्षा के आवेदन बंद हो चुके हैं। यह तारीख पहले से आवेदन कर चुके छात्रों के लिए है।",
+ "Save job": "जॉब सेव करें",
+ "Remove from saved": "सेव से हटाएँ",
+ "Saved jobs": "सेव की गई जॉब",
+ "Applications closed": "आवेदन बंद",
+ "Jobs you saved to apply for later.": "जिन जॉब के लिए आप बाद में आवेदन करना चाहते हैं।",
+ "No saved jobs yet": "अभी कोई सेव की गई जॉब नहीं",
+ "Tap the bookmark on any job to save it here.": "किसी भी जॉब पर बुकमार्क दबाकर उसे यहाँ सेव करें।",
+ "Check the official notification": "आधिकारिक अधिसूचना देखें",
+ "We have not confirmed every rule for this job, including the age limit and the relaxations for your category. Read the official notification before you apply.": "हमने इस जॉब के सभी नियम, जैसे आयु सीमा और आपकी श्रेणी की छूट, अभी पक्के नहीं किए हैं। आवेदन करने से पहले आधिकारिक अधिसूचना पढ़ें।"
 }

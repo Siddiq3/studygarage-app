@@ -606,5 +606,14 @@
  "Coming up": "ಶೀಘ್ರದಲ್ಲೇ",
  "{event} is today": "{event} ಇಂದು",
  "{event} in {days} days": "{days} ದಿನಗಳಲ್ಲಿ {event}",
- "Applications for this exam have closed. This date is for students who already applied.": "ಈ ಪರೀಕ್ಷೆಯ ಅರ್ಜಿಗಳು ಮುಗಿದಿವೆ. ಈ ದಿನಾಂಕ ಈಗಾಗಲೇ ಅರ್ಜಿ ಹಾಕಿದವರಿಗೆ."
+ "Applications for this exam have closed. This date is for students who already applied.": "ಈ ಪರೀಕ್ಷೆಯ ಅರ್ಜಿಗಳು ಮುಗಿದಿವೆ. ಈ ದಿನಾಂಕ ಈಗಾಗಲೇ ಅರ್ಜಿ ಹಾಕಿದವರಿಗೆ.",
+ "Save job": "ಉದ್ಯೋಗ ಉಳಿಸಿ",
+ "Remove from saved": "ಉಳಿಸಿದವುಗಳಿಂದ ತೆಗೆಯಿರಿ",
+ "Saved jobs": "ಉಳಿಸಿದ ಉದ್ಯೋಗಗಳು",
+ "Applications closed": "ಅರ್ಜಿಗಳು ಮುಕ್ತಾಯ",
+ "Jobs you saved to apply for later.": "ನಂತರ ಅರ್ಜಿ ಹಾಕಲು ನೀವು ಉಳಿಸಿದ ಉದ್ಯೋಗಗಳು.",
+ "No saved jobs yet": "ಇನ್ನೂ ಉಳಿಸಿದ ಉದ್ಯೋಗಗಳಿಲ್ಲ",
+ "Tap the bookmark on any job to save it here.": "ಯಾವುದೇ ಉದ್ಯೋಗವನ್ನು ಇಲ್ಲಿ ಉಳಿಸಲು ಬುಕ್‌ಮಾರ್ಕ್ ಒತ್ತಿರಿ.",
+ "Check the official notification": "ಅಧಿಕೃತ ಅಧಿಸೂಚನೆ ನೋಡಿ",
+ "We have not confirmed every rule for this job, including the age limit and the relaxations for your category. Read the official notification before you apply.": "ಈ ಉದ್ಯೋಗದ ವಯೋಮಿತಿ ಮತ್ತು ನಿಮ್ಮ ವರ್ಗದ ಸಡಿಲಿಕೆ ಸೇರಿದಂತೆ ಎಲ್ಲಾ ನಿಯಮಗಳನ್ನು ನಾವು ಇನ್ನೂ ಖಚಿತಪಡಿಸಿಲ್ಲ. ಅರ್ಜಿ ಹಾಕುವ ಮೊದಲು ಅಧಿಕೃತ ಅಧಿಸೂಚನೆ ಓದಿ."
 }

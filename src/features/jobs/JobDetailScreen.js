@@ -9,6 +9,7 @@ import useCareerLanguage from "../career/careerI18n";
 import { CareerPage, GoodToKnow } from "../career/careerUi";
 import { checkJob, STATUS } from "./eligibility";
 import { JOBS } from "./jobsCatalog";
+import { SaveJobButton } from "./JobRow";
 import { examSyllabus, JOB_EXAMS, PRACTICE_ENABLED, topicKey } from "./jobsData";
 import { ExamCountdownCard } from "./ExamCountdown";
 import JobStatsCard from "./JobStatsCard";
@@ -238,7 +239,8 @@ export default function JobDetailScreen({ navigation, route }) {
     );
   }
 
-  const result = checkJob(JOBS.find((item) => item.examId === exam.id), previewProfile || profile, exam);
+  const job = JOBS.find((item) => item.examId === exam.id);
+  const result = checkJob(job, previewProfile || profile, exam);
   const goal = goals[exam.id];
   const canPlan = !previewProfile && exam.verified && result.status !== STATUS.NOT_ELIGIBLE;
 
@@ -259,7 +261,7 @@ export default function JobDetailScreen({ navigation, route }) {
 
   return (
     <CareerPage>
-      <ScreenHeader tone="teal" icon={exam.icon} title={exam.name} subtitle={t(exam.full)} />
+      <ScreenHeader tone="teal" icon={exam.icon} title={exam.name} subtitle={t(exam.full)} right={<SaveJobButton jobId={job.id} t={t} />} />
 
       <StatusPill status={result.status} t={t} />
       <Text className="mb-4 mt-2 text-[15px] leading-[22px] font-sg-medium text-sg-text">{t(STATUS_DETAIL[result.status])}</Text>

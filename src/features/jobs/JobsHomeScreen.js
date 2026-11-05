@@ -126,7 +126,7 @@ export function GoalCard({ exam, goal, profile, onPress, t }) {
 export default function JobsHomeScreen({ navigation, route }) {
   const { stateBoard, classValue, category: initialCategory } = route?.params || {};
   const { lang, t, setLanguage } = useCareerLanguage(stateBoard);
-  const { ready, profile, goals, saveProfile } = useJobStore();
+  const { ready, profile, goals, saved, saveProfile } = useJobStore();
   const showAd = useCareerInterstitial();
   const [editing, setEditing] = useState(false);
   const [category, setCategory] = useState(initialCategory || null);
@@ -161,6 +161,7 @@ export default function JobsHomeScreen({ navigation, route }) {
   const branchLabel = [...BRANCHES, ...BSC_SUBJECTS].find((item) => item.id === profile?.branch)?.label;
   const stageLabel = (profile?.course === "inter" ? INTER_STAGES : STAGES).find((item) => item.id === profile?.stage)?.label;
   const myGoals = JOB_EXAMS.filter((exam) => goals[exam.id]);
+  const savedCount = saved.filter((id) => JOBS.some((job) => job.id === id)).length;
 
   return (
     <CareerPage>
@@ -205,6 +206,17 @@ export default function JobsHomeScreen({ navigation, route }) {
               <View className="h-4" />
             </>
           ) : null}
+
+          <Pressable
+            onPress={() => navigation.navigate("SavedJobsScreen", { stateBoard })}
+            accessibilityRole="button"
+            className="mb-5 min-h-[60px] flex-row items-center rounded-[18px] bg-sg-surface px-4 py-3 active:bg-sg-bg2"
+          >
+            <Ionicons name="bookmark" size={22} color="#0F6E78" />
+            <Text className="mx-3 flex-1 text-[16px] leading-[23px] font-sg-display text-sg-text">{t("Saved jobs")}</Text>
+            <Text className="text-[15px] font-sg-bold text-sg-muted">{savedCount}</Text>
+            <Ionicons name="chevron-forward" size={18} color="#5F6A63" style={{ marginLeft: 6 }} />
+          </Pressable>
 
           <FollowedCountdowns navigation={navigation} stateBoard={stateBoard} />
           <UpcomingDates

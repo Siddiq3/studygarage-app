@@ -606,5 +606,14 @@
  "Coming up": "త్వరలో",
  "{event} is today": "{event} ఈ రోజు",
  "{event} in {days} days": "{days} రోజుల్లో {event}",
- "Applications for this exam have closed. This date is for students who already applied.": "ఈ పరీక్షకు దరఖాస్తులు ముగిశాయి. ఈ తేదీ ఇప్పటికే దరఖాస్తు చేసినవారికి."
+ "Applications for this exam have closed. This date is for students who already applied.": "ఈ పరీక్షకు దరఖాస్తులు ముగిశాయి. ఈ తేదీ ఇప్పటికే దరఖాస్తు చేసినవారికి.",
+ "Save job": "ఉద్యోగాన్ని సేవ్ చేయండి",
+ "Remove from saved": "సేవ్ నుండి తీసివేయండి",
+ "Saved jobs": "సేవ్ చేసిన ఉద్యోగాలు",
+ "Applications closed": "దరఖాస్తులు ముగిశాయి",
+ "Jobs you saved to apply for later.": "తర్వాత దరఖాస్తు చేయడానికి మీరు సేవ్ చేసిన ఉద్యోగాలు.",
+ "No saved jobs yet": "ఇంకా సేవ్ చేసిన ఉద్యోగాలు లేవు",
+ "Tap the bookmark on any job to save it here.": "ఏ ఉద్యోగాన్నైనా ఇక్కడ సేవ్ చేయడానికి బుక్‌మార్క్‌ను నొక్కండి.",
+ "Check the official notification": "అధికారిక నోటిఫికేషన్ చూడండి",
+ "We have not confirmed every rule for this job, including the age limit and the relaxations for your category. Read the official notification before you apply.": "ఈ ఉద్యోగానికి వయోపరిమితి, మీ కేటగిరీకి సడలింపులు సహా అన్ని నియమాలను మేము ఇంకా నిర్ధారించలేదు. దరఖాస్తు చేసే ముందు అధికారిక నోటిఫికేషన్ చదవండి."
 }
