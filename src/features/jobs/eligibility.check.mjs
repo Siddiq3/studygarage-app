@@ -106,7 +106,7 @@ const ids = (state) => jobsForState(state).map((item) => item.id);
 assert.ok(ids("Telangana").includes("tg-police-si") && !ids("Telangana").includes("appsc-group1") && !ids("Telangana").includes("kpsc-gp"));
 assert.ok(ids("Andhra Pradesh").includes("appsc-group1") && !ids("Andhra Pradesh").includes("tg-dsc"));
 assert.ok(ids("Karnataka").includes("kpsc-gp") && ids("Karnataka").includes("ssc-cgl"));
-assert.equal(jobStatus("tg-police-pc", inter("hec")), STATUS.ELIGIBLE_NOW);
+assert.equal(jobStatus("tg-police-pc", inter("hec")), STATUS.CHECK_NOTICE);
 assert.equal(jobStatus("tg-police-si", inter("hec")), STATUS.AFTER_DEGREE);
 assert.equal(jobStatus("ap-power-aee", student("btech", "completed", { branch: "eee" })), STATUS.ELIGIBLE_NOW);
 assert.equal(jobStatus("ap-power-aee", student("btech", "completed", { branch: "cse" })), STATUS.NOT_ELIGIBLE);
@@ -214,3 +214,16 @@ assert.equal(job("new-exam"), undefined);
 assert.ok(job("ssc-je"));
 
 console.log("eligibility checks passed");
+
+// Too young in early years means "later", not "age limit". Too old is always the age limit.
+assert.equal(jobStatus("upsc-cse", student("ba", "early", { age: 19 })), STATUS.LATER);
+assert.equal(jobStatus("upsc-cse", student("ba", "early", { age: 33 })), STATUS.AGE_LIMIT);
+assert.equal(jobStatus("upsc-cse", student("ba", "completed", { age: 19 })), STATUS.AGE_LIMIT);
+assert.equal(status("ibps-po", student("ba", "early", { age: 18 })), STATUS.LATER);
+assert.equal(status("ibps-po", student("ba", "early", { age: 31 })), STATUS.AGE_LIMIT);
+
+// TG Police age rules are not verified for 2026, so no age gets "eligible" or "age limit".
+for (const id of ["tg-police-si", "tg-police-pc"]) {
+  assert.equal(jobStatus(id, student("ba", "completed", { age: 31 })), STATUS.CHECK_NOTICE);
+  assert.equal(jobStatus(id, student("ba", "completed", { age: 22 })), STATUS.CHECK_NOTICE);
+}

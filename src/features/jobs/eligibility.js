@@ -35,13 +35,14 @@ export const checkEligibility = (exam, profile) => {
 
   const needsBranchCheck = exam.rule.type === "branch" && profile?.branch === "eee";
 
-  if (profile?.stage === "early") return { status: STATUS.LATER, posts, needsBranchCheck };
-
+  // Too old stays too old. Too young in early years is not, since they age before they graduate.
   const age = Number(profile?.age);
   const ageMax = posts.length ? Math.max(...posts.map((post) => post.age)) : exam.ageMax;
-  if (age && (age < exam.ageMin || age > ageMax)) {
-    return { status: STATUS.AGE_LIMIT, posts, needsBranchCheck };
-  }
+  if (age && age > ageMax) return { status: STATUS.AGE_LIMIT, posts, needsBranchCheck };
+
+  if (profile?.stage === "early") return { status: STATUS.LATER, posts, needsBranchCheck };
+
+  if (age && age < exam.ageMin) return { status: STATUS.AGE_LIMIT, posts, needsBranchCheck };
 
   if (profile?.stage === "final") {
     return {
@@ -100,7 +101,8 @@ export const checkJob = (job, profile, exam) => {
   // A Master's student already holds the bachelor's degree these jobs ask for.
   const needsCurrentCourse = profile?.course !== "masters" && matched.every((clause) => clause.level === level);
   const age = Number(profile?.age);
-  if (age && ((job.ageMin && age < job.ageMin) || (job.ageMax && age > job.ageMax))) return { status: STATUS.AGE_LIMIT, posts: [] };
+  const tooYoung = age && job.ageMin && age < job.ageMin && !(needsCurrentCourse && profile?.stage === "early");
+  if (tooYoung || (age && job.ageMax && age > job.ageMax)) return { status: STATUS.AGE_LIMIT, posts: [] };
   if (job.variesByNotice) return { status: STATUS.CHECK_NOTICE, posts: [] };
   // "Before final year" covers first and second year too, so it can never mean "eligible" here.
   if (needsCurrentCourse && profile?.stage === "early") {
