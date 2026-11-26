@@ -34,13 +34,14 @@ A blocked site goes in the report as "could not check". It never counts as "no c
 
 ## Steps
 1. Read `content/jobs-data/jobs-data.json`, `src/features/jobs/jobsCatalog.js`, and `updatedOn` in the file. Today's date decides what counts as new.
-2. Check each source for anything since `updatedOn`: date changes, extensions, new notifications, final vacancy numbers.
-3. Edit only `content/jobs-data/jobs-data.json`. Allowed event types: `Notification opens`, `Last date to apply`, `Exam`, `Preliminary exam`, `Main exam`. Dates are `YYYY-MM-DD`. Stats are text, such as `"12,256"`, and `posts` needs a `cycle`. A new job needs `source`, and `verified: true` only if you read its notice. Set `updatedOn` to today.
-4. Run `node content/jobs-data/check-jobs-data.mjs`, and `node src/features/jobs/eligibility.check.mjs`. Fix any failure, or undo that change.
-5. Report, then stop and wait:
+2. Start four `jobs-scout` agents in parallel, one per group of sources: (a) UPSC and SSC, (b) IBPS, SBI, RBI and LIC, (c) Railways and AFCAT, (d) Andhra Pradesh, Telangana and Karnataka. Give each its sources from the list above, the current values for its jobs, and `updatedOn`. Merge their findings. A source a scout could not check stays "could not check".
+3. Edit only `content/jobs-data/jobs-data.json`, using only the scouts' findings. Allowed event types: `Notification opens`, `Last date to apply`, `Exam`, `Preliminary exam`, `Main exam`. Dates are `YYYY-MM-DD`. Stats are text, such as `"12,256"`, and `posts` needs a `cycle`. A new job needs `source`, and `verified: true` only if you read its notice. Set `updatedOn` to today.
+4. Start the `notice-verifier` agent with every proposed change (job, field, new value, quote, URL). Keep only the changes it marks **confirmed**. Undo any marked wrong or unproven, and list them under "Needs a person" with the verifier's reason.
+5. Run `node content/jobs-data/check-jobs-data.mjs`, and `node src/features/jobs/eligibility.check.mjs`. Fix any failure, or undo that change.
+6. Report, then stop and wait:
    - **Proposed changes:** a table of job, field, old value, new value, quote, link.
    - **Dates that moved:** list the exam tags, such as `exam_upsc-nda`, that need a OneSignal push, because students who do not open the app keep old reminders.
    - **Needs a person:** eligibility changes and anything unclear.
    - **Could not check:** each blocked source.
    - **No change found** for the rest.
-6. Only after approval: copy the file to a fresh clone of `Siddiq3/Api`, commit `jobs-data.json` alone to `main`, push, then fetch the raw GitHub URL and confirm it matches. Commit the project copy too only if asked.
+7. Only after approval: copy the file to a fresh clone of `Siddiq3/Api`, commit `jobs-data.json` alone to `main`, push, then fetch the raw GitHub URL and confirm it matches. Commit the project copy too only if asked.

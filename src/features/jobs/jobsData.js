@@ -62,6 +62,23 @@ export const JOB_EXAMS = [
         topics: ["Correct English", "Comprehension"],
       },
     ],
+    // Built from the Tier 1 pattern below; eligibility.check.mjs keeps the two in step.
+    // Section names must match the subjects in content/jobs-bank/manifest.json.
+    mockTests: [
+      {
+        id: "tier1",
+        title: "Tier 1",
+        minutes: 60,
+        marks: 2,
+        negative: 0.5,
+        sections: [
+          { subject: "General Intelligence and Reasoning", count: 25 },
+          { subject: "General Awareness", count: 25 },
+          { subject: "Quantitative Aptitude", count: 25 },
+          { subject: "English Comprehension", count: 25 },
+        ],
+      },
+    ],
     pattern: [
       {
         title: "Tier 1",
@@ -299,7 +316,8 @@ export const INTER_GROUP_CHOICES = [
 ];
 
 // Quiz and preparation come in a later release; the Practice code stays ready behind this.
-export const PRACTICE_ENABLED = false;
+// A development build pointed at a local question copy shows Practice so it can be tested.
+export const PRACTICE_ENABLED = typeof __DEV__ !== "undefined" && __DEV__ && Boolean(process.env.EXPO_PUBLIC_DEV_QUIZ_DATA_URL);
 
 export const STAGES = [
   { id: "early", label: "Before final year" },

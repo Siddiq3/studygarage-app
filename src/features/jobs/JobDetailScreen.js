@@ -174,6 +174,23 @@ function Practice({ exam, history, stateBoard, navigation, t }) {
 
   return (
     <>
+      {(exam.mockTests || []).map((test) => (
+        <Pressable
+          key={test.id}
+          onPress={() => navigation.navigate("MockTestScreen", { examId: exam.id, testId: test.id, stateBoard })}
+          accessibilityRole="button"
+          className="mb-4 min-h-[76px] flex-row items-center rounded-[18px] bg-sg-board p-4 active:opacity-90"
+        >
+          <Ionicons name="timer" size={28} color="#F2B632" />
+          <View className="mx-3 flex-1">
+            <Text className="text-[17px] leading-[24px] font-sg-display text-[#F4EFE2]">{t("Full mock test: {title}", { title: t(test.title) })}</Text>
+            <Text className="text-[13px] leading-[19px] font-sg-medium text-[#B5C6BB]">
+              {t("{count} questions · {minutes} minutes", { count: test.sections.reduce((sum, section) => sum + section.count, 0), minutes: test.minutes })}
+            </Text>
+          </View>
+          <Ionicons name="chevron-forward" size={20} color="#F4EFE2" />
+        </Pressable>
+      ))}
       <Text className="mb-3 text-[14px] leading-[21px] font-sg-medium text-sg-muted">
         {t("Original practice questions checked by a person. These are not past exam questions.")}
       </Text>

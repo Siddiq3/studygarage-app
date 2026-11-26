@@ -34,7 +34,7 @@ Judge difficulty against the exam's own level, not the topic. A medium SSC CHSL 
    - Spread the questions across the kinds of problem the topic covers. Do not write twenty versions of one question.
    - Never repeat or lightly reword a question already in the bank.
 4. **Machine check.** Every question with a numeric answer gets `machine_check: {"calc": "...", "expected": ...}`, using only numbers, `+ - * / **`, `max`, `ord`, `==` and `and`. `calc` works the answer out from the question's numbers; it never just restates the answer.
-5. **Blind solve.** Start one fresh general-purpose agent. Give it only each question and its four options in shuffled order, never the answer or explanation, and ask for its answer with one line of working, or "ambiguous" with the reason. Compare:
+5. **Blind solve.** Start the `quiz-solver` agent. It has no file access, so give it everything in the prompt: each question's id, the question, and its four options in shuffled order. Never include the answer, the explanation or a file path. Compare its answers with the key:
    - If it agrees, keep the question.
    - If it disagrees or says ambiguous, work the question again yourself. If the key was wrong, or the question really is ambiguous, drop it. Never change the key to match the agent without working it through yourself.
 6. Write the kept questions to the topic file, then run `python3 content/jobs-bank/bank_tool.py validate`. Fix each error, or drop that question.

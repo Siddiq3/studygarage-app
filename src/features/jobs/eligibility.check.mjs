@@ -227,3 +227,40 @@ for (const id of ["tg-police-si", "tg-police-pc"]) {
   assert.equal(jobStatus(id, student("ba", "completed", { age: 31 })), STATUS.CHECK_NOTICE);
   assert.equal(jobStatus(id, student("ba", "completed", { age: 22 })), STATUS.CHECK_NOTICE);
 }
+
+// Mock tests: the blueprint must say what the official pattern says.
+import { buildPaper, formatClock, scorePaper } from "./mockTest.js";
+for (const item of JOB_EXAMS.filter((candidate) => candidate.mockTests)) {
+  for (const test of item.mockTests) {
+    const stage = item.pattern.find((part) => part.title === test.title);
+    assert.ok(stage, `${item.id} ${test.id}: no pattern called ${test.title}`);
+    assert.equal(stage.time, test.minutes === 60 ? "1 hour" : `${test.minutes} minutes`);
+    assert.ok(stage.negative.startsWith(`${test.negative.toFixed(2)} marks`));
+    assert.deepEqual(
+      test.sections.map((section) => `${section.subject}: ${section.count} questions, ${section.count * test.marks} marks`),
+      stage.rows
+    );
+  }
+}
+
+// A paper takes only approved questions, spreads across topics, and refuses to be short.
+const mockQ = (subject, chapter, n, status = "approved") => ({
+  id: `${subject}-${chapter}-${n}`, subject, chapter, question: `${chapter} ${n}?`,
+  correct_answer: "A", incorrect_answers: ["B", "C", "D"], explanation: "x", verification_status: status,
+});
+const tinyTest = { id: "t", title: "T", minutes: 10, marks: 2, negative: 0.5, sections: [{ subject: "Maths", count: 4 }] };
+const bank = { Maths: [[1, 2, 3, 4].map((n) => mockQ("Maths", "Percentage", n)), [1, 2].map((n) => mockQ("Maths", "Ratio", n)), [mockQ("Maths", "Series", 1, "draft")]] };
+const paper = buildPaper(tinyTest, bank);
+assert.equal(paper.questions.length, 4);
+assert.equal(paper.questions.filter((q) => q.chapter === "Ratio").length, 2);
+assert.ok(!paper.questions.some((q) => q.chapter === "Series"));
+assert.ok(paper.questions.every((q) => q.options.length === 4 && q.options.includes(q.answer)));
+assert.equal(buildPaper({ ...tinyTest, sections: [{ subject: "Maths", count: 7 }] }, bank), null);
+
+const [q1, q2, q3] = paper.questions;
+const scored = scorePaper(paper, { [q1.id]: q1.answer, [q2.id]: q2.answer, [q3.id]: "wrong" });
+assert.deepEqual([scored.correct, scored.wrong, scored.skipped, scored.score, scored.max], [2, 1, 1, 3.5, 8]);
+assert.equal(scored.sections[0].score, 3.5);
+assert.equal(formatClock(61000), "01:01");
+assert.equal(formatClock(-5), "00:00");
+console.log("mock test checks passed");

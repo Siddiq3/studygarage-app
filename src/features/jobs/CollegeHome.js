@@ -3,7 +3,7 @@ import { Pressable, Text, View } from "react-native";
 import Ionicons from "@expo/vector-icons/Ionicons";
 import SGSectionHeader from "../../design-system/components/SGSectionHeader";
 import useCareerLanguage from "../career/careerI18n";
-import { useCareerInterstitial } from "../career/careerUi";
+import { LanguageBar, useCareerInterstitial } from "../career/careerUi";
 import { checkJob, STATUS } from "./eligibility";
 import { JOB_CATEGORIES, jobsForState } from "./jobsCatalog";
 import { goalProgress, isProfileOutdated, JOB_EXAMS, PRACTICE_ENABLED } from "./jobsData";
@@ -13,7 +13,7 @@ import useJobStore from "./useJobStore";
 
 // One clear next step: set up, choose a goal, or carry on with the goal already started.
 export function CollegeHero({ navigation, stateBoard, classValue }) {
-  const { t } = useCareerLanguage(stateBoard);
+  const { lang, t, setLanguage } = useCareerLanguage(stateBoard);
   const { ready, profile, goals } = useJobStore();
   const hasProfile = profile && !isProfileOutdated(profile, classValue);
   const goalExam = hasProfile ? JOB_EXAMS.find((exam) => goals[exam.id]) : null;
@@ -34,6 +34,10 @@ export function CollegeHero({ navigation, stateBoard, classValue }) {
 
   return (
     <View className="mt-1" style={{ opacity: ready ? 1 : 0 }}>
+      {/* Telugu and Kannada boards start in their language, so the switch must be on the first screen. */}
+      <View className="mb-2 flex-row justify-end">
+        <LanguageBar lang={lang} onChange={setLanguage} />
+      </View>
       <Text className="text-[34px] leading-[42px] font-sg-display tracking-[-0.7px] text-[#F4EFE2]">{t(title)}</Text>
       <Text className="mt-1.5 text-[15px] leading-[22px] font-sg-medium text-[#B5C6BB]">{t(detail)}</Text>
       {goalExam ? (

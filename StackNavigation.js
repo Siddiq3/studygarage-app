@@ -911,6 +911,7 @@ import JobDetailScreen from "./src/features/jobs/JobDetailScreen";
 import JobInfoScreen from "./src/features/jobs/JobInfoScreen";
 import CoursesScreen from "./src/features/jobs/CoursesScreen";
 import SavedJobsScreen from "./src/features/jobs/SavedJobsScreen";
+import MockTestScreen from "./src/features/jobs/MockTestScreen";
 import CareerGovtJobsScreen from "./src/features/career/CareerGovtJobsScreen";
 
 const Stack = createNativeStackNavigator();
@@ -1040,6 +1041,11 @@ const MainStackNavigator1 = () => {
       <Stack.Screen
         name="SavedJobsScreen"
         component={SavedJobsScreen}
+        options={{ headerShown: false }}
+      />
+      <Stack.Screen
+        name="MockTestScreen"
+        component={MockTestScreen}
         options={{ headerShown: false }}
       />
       <Stack.Screen
