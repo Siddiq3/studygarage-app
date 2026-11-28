@@ -615,5 +615,17 @@
  "No saved jobs yet": "ఇంకా సేవ్ చేసిన ఉద్యోగాలు లేవు",
  "Tap the bookmark on any job to save it here.": "ఏ ఉద్యోగాన్నైనా ఇక్కడ సేవ్ చేయడానికి బుక్‌మార్క్‌ను నొక్కండి.",
  "Check the official notification": "అధికారిక నోటిఫికేషన్ చూడండి",
- "We have not confirmed every rule for this job, including the age limit and the relaxations for your category. Read the official notification before you apply.": "ఈ ఉద్యోగానికి వయోపరిమితి, మీ కేటగిరీకి సడలింపులు సహా అన్ని నియమాలను మేము ఇంకా నిర్ధారించలేదు. దరఖాస్తు చేసే ముందు అధికారిక నోటిఫికేషన్ చదవండి."
+ "We have not confirmed every rule for this job, including the age limit and the relaxations for your category. Read the official notification before you apply.": "ఈ ఉద్యోగానికి వయోపరిమితి, మీ కేటగిరీకి సడలింపులు సహా అన్ని నియమాలను మేము ఇంకా నిర్ధారించలేదు. దరఖాస్తు చేసే ముందు అధికారిక నోటిఫికేషన్ చదవండి.",
+ "Strong and weak topics": "బలమైన మరియు బలహీనమైన అంశాలు",
+ "Strong": "బలం",
+ "Okay": "పర్వాలేదు",
+ "Weak": "బలహీనం",
+ "REAL EXAM PRACTICE": "రియల్ ఎగ్జామ్ ప్రాక్టీస్",
+ "NMMS Grand Test": "NMMS గ్రాండ్ టెస్ట్",
+ "Opens on {date}": "{date} న అందుబాటులోకి వస్తుంది",
+ "Date will be announced soon": "తేదీ త్వరలో ప్రకటిస్తాం",
+ "Practice tests": "ప్రాక్టీస్ టెస్టులు",
+ "Start": "ప్రారంభించండి",
+ "Live now · {questions} questions · 2 parts of 90 minutes": "ఇప్పుడు అందుబాటులో ఉంది · {questions} ప్రశ్నలు · 90 నిమిషాల 2 భాగాలు",
+ "The full paper like exam day: Part I MAT and Part II SAT, 90 minutes each, sets A to D, no negative marks.": "పరీక్ష రోజు లాగే పూర్తి ప్రశ్నాపత్రం: Part I MAT, Part II SAT, ఒక్కోటి 90 నిమిషాలు, A నుండి D సెట్లు, మైనస్ మార్కులు లేవు."
 }

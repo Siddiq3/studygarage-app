@@ -69,6 +69,8 @@ export const buildQuizChaptersUrl = ({ stateBoard, classValue, subject }) =>
 
 export const buildJobsIndexUrl = (examId) => `${QUIZ_DATA_BASE_URL}/jobs/${examId}/index.json`;
 
+export const buildNmmsUrl = (file) => `${QUIZ_DATA_BASE_URL}/nmms/andhra-pradesh/${file}`;
+
 export const buildQuizQuestionsUrl = ({
   stateBoard,
   classValue,

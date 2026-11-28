@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { BackHandler } from 'react-native';
 import SimpleSubjectHub from './src/features/hubs/SimpleSubjectHub';
+import NmmsExamCard from './src/features/nmms/NmmsExamCard';
 
 const Nmms = ({ navigation }) => {
   useEffect(() => {
@@ -25,6 +26,7 @@ const Nmms = ({ navigation }) => {
       title="NMMS"
       subtitle="Daily practice and exam-ready resources"
       items={items}
+      intro={<NmmsExamCard navigation={navigation} />}
     />
   );
 };

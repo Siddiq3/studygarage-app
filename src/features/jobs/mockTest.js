@@ -1,7 +1,7 @@
 // A mock test paper follows the exam's official blueprint and is fixed once built,
 // so the questions cannot change during an attempt.
 
-const shuffle = (items, random) => {
+export const shuffle = (items, random) => {
   const copy = [...items];
   for (let index = copy.length - 1; index > 0; index -= 1) {
     const swap = Math.floor(random() * (index + 1));
@@ -38,7 +38,7 @@ export const buildPaper = (test, topicsBySubject, random = Math.random) => {
       })
     );
   }
-  return { testId: test.id, title: test.title, minutes: test.minutes, marks: test.marks, negative: test.negative, questions };
+  return { testId: test.id, title: test.title, minutes: test.minutes, marks: test.marks, negative: test.negative, sections: test.sections, questions };
 };
 
 const round2 = (value) => Math.round(value * 100) / 100;
@@ -71,6 +71,8 @@ export const scorePaper = (paper, answers) => {
     score: score(totals),
     max: paper.questions.length * paper.marks,
     sections: [...sections.values()].map((section) => ({ ...section, score: score(section), max: section.total * paper.marks })),
+    // Every topic, weakest first, for the strong/weak report.
+    chapters: [...chapters.values()].sort((a, b) => a.correct / a.total - b.correct / b.total),
     // Skipped questions count against a topic: the student could not answer them.
     weakChapters: [...chapters.values()]
       .filter((chapter) => chapter.correct / chapter.total < WEAK_BELOW)
@@ -82,5 +84,8 @@ export const scorePaper = (paper, answers) => {
 export const formatClock = (ms) => {
   const seconds = Math.max(0, Math.ceil(ms / 1000));
   const pad = (value) => String(value).padStart(2, "0");
-  return `${pad(Math.floor(seconds / 60))}:${pad(seconds % 60)}`;
+  const hours = Math.floor(seconds / 3600);
+  const clock = `${pad(Math.floor(seconds / 60) % 60)}:${pad(seconds % 60)}`;
+  // Hours only when needed: a 3-hour NMMS paper reads 2:59:59, a 60-minute paper 59:59.
+  return hours ? `${hours}:${clock}` : clock;
 };

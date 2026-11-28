@@ -10,6 +10,7 @@ import { CareerPage, GoodToKnow } from "../career/careerUi";
 import { JOB_EXAMS } from "./jobsData";
 import { buildPaper, formatClock, scorePaper } from "./mockTest";
 import { recordJobQuiz } from "./useJobStore";
+import TopicReport from "./TopicReport";
 
 const LETTERS = ["A", "B", "C", "D"];
 const fetchJson = (url) => fetch(url).then((response) => (response.ok ? response.json() : { results: [] }));
@@ -39,8 +40,8 @@ async function loadPaper(examId, test) {
 function Fact({ label, value }) {
   return (
     <View className="mb-3 flex-row justify-between">
-      <Text className="text-[15px] font-sg-medium text-sg-muted">{label}</Text>
-      <Text className="text-[15px] font-sg-bold text-sg-text">{value}</Text>
+      <Text className="flex-1 pr-3 text-[15px] font-sg-medium text-sg-muted">{label}</Text>
+      <Text className="max-w-[55%] text-right text-[15px] font-sg-bold text-sg-text">{value}</Text>
     </View>
   );
 }
@@ -171,8 +172,8 @@ export default function MockTestScreen({ navigation, route }) {
           <Fact label={t("Questions")} value={String(paper.questions.length)} />
           <Fact label={t("Time")} value={t("{minutes} minutes", { minutes: paper.minutes })} />
           <Fact label={t("Each correct answer")} value={`+${paper.marks}`} />
-          <Fact label={t("Each wrong answer")} value={`-${paper.negative}`} />
-          {test.sections.map((section) => (
+          <Fact label={t("Each wrong answer")} value={paper.negative ? `-${paper.negative}` : t("No negative marks")} />
+          {paper.sections.map((section) => (
             <Fact key={section.subject} label={t(section.subject)} value={String(section.count)} />
           ))}
         </View>
@@ -258,6 +259,9 @@ export default function MockTestScreen({ navigation, route }) {
           </>
         ) : null}
 
+        <Text className="mb-2.5 text-[20px] leading-[28px] font-sg-display text-sg-text">{t("Strong and weak topics")}</Text>
+        <TopicReport chapters={result.chapters} t={t} subjectName={t} />
+
         <Pressable
           onPress={() => setShowSolutions((value) => !value)}
           accessibilityRole="button"
@@ -281,7 +285,7 @@ export default function MockTestScreen({ navigation, route }) {
                   <Text className="text-[14px] font-sg-bold text-[#1C7C55]">
                     {t("Correct answer")}: {q.answer}
                   </Text>
-                  <Text className="mt-1 text-[14px] leading-[21px] font-sg-medium text-sg-text">{q.explanation}</Text>
+                  {q.explanation ? <Text className="mt-1 text-[14px] leading-[21px] font-sg-medium text-sg-text">{q.explanation}</Text> : null}
                 </View>
               );
             })
@@ -323,6 +327,30 @@ export default function MockTestScreen({ navigation, route }) {
           <Text className="text-[15px] font-sg-bold text-[#14342A]">{t("Submit")}</Text>
         </Pressable>
       </View>
+
+      {paper.sections.length > 1 ? (
+        // Every section stays in view (no sideways scroll), like the section list on a real exam screen.
+        <View className="flex-row flex-wrap border-b border-sg-border bg-sg-surface px-3 pb-1 pt-2">
+          {paper.sections.map((section) => {
+            const first = paper.questions.findIndex((item) => item.section === section.subject);
+            const active = q.section === section.subject;
+            const done = paper.questions.filter((item) => item.section === section.subject && answers[item.id] != null).length;
+            return (
+              <Pressable
+                key={section.subject}
+                onPress={() => goTo(first)}
+                accessibilityRole="tab"
+                accessibilityState={{ selected: active }}
+                className={`mb-1.5 mr-1.5 min-h-[40px] justify-center rounded-full px-3.5 ${active ? "bg-[#0F6E78]" : "bg-sg-bg2"}`}
+              >
+                <Text className={`text-[13px] font-sg-bold ${active ? "text-[#F4EFE2]" : "text-sg-text"}`}>
+                  {t(section.subject)} · {done}/{section.count}
+                </Text>
+              </Pressable>
+            );
+          })}
+        </View>
+      ) : null}
 
       <ScrollView className="flex-1" contentContainerStyle={{ padding: 16 }}>
         <Text className="text-[13px] font-sg-bold text-sg-muted">
@@ -408,7 +436,7 @@ export default function MockTestScreen({ navigation, route }) {
             ))}
           </View>
           <ScrollView>
-            {test.sections.map((section) => (
+            {paper.sections.map((section) => (
               <View key={section.subject} className="mb-3">
                 <Text className="mb-1.5 text-[14px] font-sg-bold text-sg-muted">{t(section.subject)}</Text>
                 <View className="flex-row flex-wrap">

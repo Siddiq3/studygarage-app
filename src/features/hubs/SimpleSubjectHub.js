@@ -12,6 +12,7 @@ export default function SimpleSubjectHub({
   items,
   variant = 'home',
   contentClassName = 'px-4',
+  intro = null,
   footer = null,
 }) {
   const handleItemPress = (item) => {
@@ -27,6 +28,7 @@ export default function SimpleSubjectHub({
   return (
     <ScreenLayoutContainer variant={variant} contentClassName={contentClassName} scroll>
       <ScreenHeader title={title} subtitle={subtitle} />
+      {intro}
       <Animated.View>
         {items.length ? (
           <ContentsList items={items.map((item) => ({ ...item, onPress: () => handleItemPress(item) }))} />
