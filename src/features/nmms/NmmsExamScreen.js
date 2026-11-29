@@ -23,6 +23,12 @@ const paletteStyle = (q, answers, marked, visited) => {
   return { bg: COLORS.notSeen, text: "#14342A" };
 };
 const attemptKey = (test) => `nmms_attempt_${test.id}`;
+// Anonymous count of tests started and finished: only the test id and the event leave the phone.
+const COUNT_URL = (process.env.EXPO_PUBLIC_REDEEM_API_URL || "").replace(/\/api\/redeem$/, "/api/nmms-count");
+const countEvent = (test, event) => {
+  if (!COUNT_URL.endsWith("/api/nmms-count")) return;
+  fetch(COUNT_URL, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ test: test.id, event }) }).catch(() => {});
+};
 // The app stores the class as "8thClass"; students should see "8th Class".
 const readableClass = (value = "") => String(value).trim().replace(/^(\d+)(st|nd|rd|th)\s*class$/i, "$1$2 Class");
 
@@ -193,6 +199,7 @@ export default function NmmsExamScreen({ navigation, route }) {
     setResult({ ...scored, parts: scoreParts(exam, answersRef.current) });
     setPhase("done");
     AsyncStorage.removeItem(attemptKey(test)).catch(() => {});
+    countEvent(test, "finished");
     // The only full-screen ad: after the exam, never during it.
     showAd();
   };
@@ -232,6 +239,7 @@ export default function NmmsExamScreen({ navigation, route }) {
 
   const startPart = (at) => {
     const next = exam.parts[at];
+    if (at === 0) countEvent(test, "started");
     startedAt.current = Date.now();
     setNow(startedAt.current);
     setPartAt(at);
