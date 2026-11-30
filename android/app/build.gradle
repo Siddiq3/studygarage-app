@@ -63,12 +63,6 @@ react {
     autolinkLibrariesWithApp()
 }
 
-// Unity LevelPlay pulls adquality-sdk from JitPack via a version range.
-// Excluding it avoids flaky JitPack metadata failures (HTTP 521) in CI/EAS.
-configurations.configureEach {
-    exclude group: "com.unity3d.ads-mediation", module: "adquality-sdk"
-}
-
 /**
  * Set this to true to Run Proguard on Release builds to minify the Java bytecode.
  */
@@ -156,10 +150,9 @@ android {
 dependencies {
     // The version of react-native is set by the React Native Gradle Plugin
     implementation("com.facebook.react:react-android")
-    // ========= ADD THESE 2 LINES FOR UNITY LEVELPLAY =========
-    implementation 'com.google.android.gms:play-services-ads-identifier:18.0.1'
-    implementation 'com.google.android.gms:play-services-appset:16.0.2'
-    // =========================================================
+    // AppLovin as an AdMob mediation source. Keep the adapter's play-services-ads in line with
+    // react-native-google-mobile-ads (15.8.3 ships 24.6.0; adapter 13.4.0.0 needs 24.5+). 16.x+ needs React Native 0.80+.
+    implementation 'com.google.ads.mediation:applovin:13.4.0.0'
     def isGifEnabled = (findProperty('expo.gif.enabled') ?: "") == "true";
     def isWebpEnabled = (findProperty('expo.webp.enabled') ?: "") == "true";
     def isWebpAnimatedEnabled = (findProperty('expo.webp.animated') ?: "") == "true";

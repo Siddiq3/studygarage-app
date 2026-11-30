@@ -1,19 +1,14 @@
 import React, { useCallback, useEffect, useRef, useState } from "react";
-import { Platform, StyleSheet, View } from "react-native";
+import { StyleSheet, View } from "react-native";
 import { StatusBar } from "expo-status-bar";
 import { OneSignal } from "react-native-onesignal";
-import { LevelPlay, LevelPlayInitRequest } from "unity-levelplay-mediation";
+import mobileAds, { MaxAdContentRating } from "react-native-google-mobile-ads";
 import AppBootstrap from "./src/app/AppBootstrap";
 import AnimatedBrandSplash from "./src/features/splash/AnimatedBrandSplash";
 import NotificationPermissionSheet from "./src/components/notifications/NotificationPermissionSheet";
 import useNotificationPermissionPrompt from "./src/hooks/useNotificationPermissionPrompt";
 // import SoundService from './src/services/sound/SoundService';
 import "./global.css";
-
-const LEVELPLAY_APP_KEY = Platform.select({
-  android: "252feb42d",
-  ios: "YOUR_IOS_APP_KEY",
-});
 
 export default function App() {
   const [showBrandSplash, setShowBrandSplash] = useState(true);
@@ -39,31 +34,12 @@ export default function App() {
     // In-app messages would otherwise cover the splash animation on launch.
     OneSignal.InAppMessages.setPaused(true);
 
-    if (!LEVELPLAY_APP_KEY || LEVELPLAY_APP_KEY.includes("YOUR_")) {
-      console.log("⚠️ LevelPlay app key is missing for this platform.");
-      return;
-    }
-
-    const initLevelPlay = async () => {
-      const initListener = {
-        onInitSuccess: () => {
-          console.log("✅ LevelPlay SDK initialized successfully");
-          // Optional: LevelPlay.launchTestSuite();
-        },
-        onInitFailed: (error) => {
-          console.log("❌ LevelPlay SDK failed to initialize:", error);
-        },
-      };
-
-      await LevelPlay.setAdaptersDebug(__DEV__);
-      const initRequest =
-        LevelPlayInitRequest.builder(LEVELPLAY_APP_KEY).build();
-      await LevelPlay.init(initRequest, initListener);
-    };
-
-    initLevelPlay().catch((error) => {
-      console.log("❌ LevelPlay initialization error:", error);
-    });
+    // AdMob, with AppLovin as a mediation source set up in the AdMob dashboard.
+    // G rating: students as young as class 6 use the app.
+    mobileAds()
+      .setRequestConfiguration({ maxAdContentRating: MaxAdContentRating.G })
+      .then(() => mobileAds().initialize())
+      .catch((error) => console.log("❌ AdMob initialization error:", error));
   }, []);
 
   useEffect(() => {

@@ -1123,7 +1123,8 @@ const TotalScorePage = ({ navigation }) => {
         </AnimatedView>
       </ScreenHeader>
 
-      {/* Earning comes first: it is the one thing every student can do right now. */}
+      {/* Watch-ad-for-coins card: hidden while the rewarded unit is off (see src/services/ads/adUnits.js). */}
+      {rewardedAdAvailable ? (
       <View className="mb-6 rounded-[22px] bg-sg-board p-5">
         <View className="flex-row items-center justify-between">
           <Text className="flex-1 pr-3 text-[24px] leading-[30px] font-sg-display text-[#F4EFE2]">
@@ -1195,12 +1196,8 @@ const TotalScorePage = ({ navigation }) => {
             {lastErrorMessage}
           </Text>
         ) : null}
-        {!rewardedAdAvailable ? (
-          <Text className="mt-2.5 text-[14px] leading-[20px] font-sg-medium text-[#B5C6BB]">
-            Rewarded ad unit is not configured yet.
-          </Text>
-        ) : null}
       </View>
+      ) : null}
 
       <View className="mb-6">
         <Text className="text-[24px] leading-[30px] font-sg-display text-sg-text">Redeem</Text>
