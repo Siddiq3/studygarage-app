@@ -92,8 +92,8 @@ android {
         applicationId 'siddiqkolimidev.tenth_app'
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 271
-        versionName "3.3.0"
+        versionCode 272
+        versionName "3.3.1"
     }
     signingConfigs {
         debug {
