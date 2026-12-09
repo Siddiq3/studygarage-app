@@ -71,6 +71,8 @@ export const buildJobsIndexUrl = (examId) => `${QUIZ_DATA_BASE_URL}/jobs/${examI
 
 export const buildNmmsUrl = (file) => `${QUIZ_DATA_BASE_URL}/nmms/andhra-pradesh/${file}`;
 
+export const buildSsc100Url = (file) => `${QUIZ_DATA_BASE_URL}/ssc100/${file}`;
+
 export const buildQuizQuestionsUrl = ({
   stateBoard,
   classValue,

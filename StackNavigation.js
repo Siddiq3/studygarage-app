@@ -913,6 +913,8 @@ import CoursesScreen from "./src/features/jobs/CoursesScreen";
 import SavedJobsScreen from "./src/features/jobs/SavedJobsScreen";
 import MockTestScreen from "./src/features/jobs/MockTestScreen";
 import NmmsExamScreen from "./src/features/nmms/NmmsExamScreen";
+import Ssc100DayScreen from "./src/features/ssc100/Ssc100DayScreen";
+import Ssc100CalendarScreen from "./src/features/ssc100/Ssc100CalendarScreen";
 import CareerGovtJobsScreen from "./src/features/career/CareerGovtJobsScreen";
 
 const Stack = createNativeStackNavigator();
@@ -1052,6 +1054,16 @@ const MainStackNavigator1 = () => {
       <Stack.Screen
         name="NmmsExamScreen"
         component={NmmsExamScreen}
+        options={{ headerShown: false }}
+      />
+      <Stack.Screen
+        name="Ssc100DayScreen"
+        component={Ssc100DayScreen}
+        options={{ headerShown: false }}
+      />
+      <Stack.Screen
+        name="Ssc100CalendarScreen"
+        component={Ssc100CalendarScreen}
         options={{ headerShown: false }}
       />
       <Stack.Screen
