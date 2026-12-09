@@ -1,7 +1,8 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { addCoins } from "../../wallet/walletStore";
 import { buildSsc100Url } from "../../utils/quizDataUrl";
-import { rewardsFor } from "./ssc100Plan";
+import { dayComplete, rewardsFor } from "./ssc100Plan";
+import { toLocalDateKey } from "../../utils/dateKey";
 
 // Plan and question files come from GitHub (quizdata/ssc100) and are kept on the phone: the plan opens
 // offline and on slow networks. A copy older than REFRESH_MS is shown at once and refreshed for next time.
@@ -38,20 +39,71 @@ export const loadProgress = () =>
     .then((raw) => (raw ? JSON.parse(raw) : {}))
     .catch(() => ({}));
 
-// Ticks one step ("revise" | "practise" | "done") of `date`. Marking done pays the day's coins through the
-// app wallet (fixed event ids, so a second tap never pays twice). Returns the new progress and coins paid.
-export async function tick(plan, level, date, today, step) {
+const saveProgress = (progress) => AsyncStorage.setItem(PROGRESS_KEY, JSON.stringify(progress)).catch(() => {});
+
+// The study timer saves while the student ticks questions: run progress changes one after another so none is lost.
+let queue = Promise.resolve();
+const serial = (fn) => (...args) => {
+  const run = queue.then(() => fn(...args));
+  queue = run.catch(() => {});
+  return run;
+};
+
+// Merges `patch` into one subject of one day, e.g. { seconds: 140 } or { revised: true }.
+export const saveSubject = serial(async (date, index, patch) => {
   const progress = await loadProgress();
-  const entry = { ...progress[date], [step]: true };
-  if (step === "done") entry.onTime = date === today;
-  const next = { ...progress, [date]: entry };
-  await AsyncStorage.setItem(PROGRESS_KEY, JSON.stringify(next));
-  let coins = 0;
-  if (step === "done") {
-    for (const reward of rewardsFor(plan, next, level, date, today)) {
-      const result = await addCoins({ eventId: reward.eventId, amount: reward.amount, source: "ssc100_plan", meta: { title: reward.title } }).catch(() => null);
-      if (result?.applied) coins += reward.amount;
-    }
+  const entry = progress[date] || {};
+  const subjects = { ...entry.subjects, [index]: { ...entry.subjects?.[index], ...patch } };
+  const next = { ...progress, [date]: { ...entry, subjects } };
+  await saveProgress(next);
+  return next;
+});
+
+// Today's date by the internet's clock (the Date header of the plan's own server), so changing the phone's date
+// cannot unlock coins for other days. null when offline.
+export async function trustedToday() {
+  try {
+    const response = await fetch(buildSsc100Url("plan.json"), { method: "HEAD", cache: "no-store" });
+    const header = response.headers.get("date");
+    return header ? toLocalDateKey(new Date(header)) : null;
+  } catch (_error) {
+    return null;
   }
-  return { progress: next, coins };
 }
+
+// Pays a finished day's coins once the phone's date is confirmed. Safe to call again later (e.g. when back
+// online the same day): wallet event ids are fixed, so nothing is paid twice.
+// Returns { coins, problem: null | "offline" | "timeWrong" }.
+const claim = async (plan, level, date, today) => {
+  const progress = await loadProgress();
+  const entry = progress[date];
+  if (!entry?.done || date !== today) return { coins: 0, problem: null, progress };
+  let next = progress;
+  if (!entry.onTime) {
+    const trusted = await trustedToday();
+    if (!trusted) return { coins: 0, problem: "offline", progress };
+    if (trusted !== today) return { coins: 0, problem: "timeWrong", progress };
+    next = { ...progress, [date]: { ...entry, onTime: true } };
+    await saveProgress(next);
+  }
+  let coins = 0;
+  for (const reward of rewardsFor(plan, next, level, date, today)) {
+    const result = await addCoins({ eventId: reward.eventId, amount: reward.amount, source: "ssc100_plan", meta: { title: reward.title } }).catch(() => null);
+    if (result?.applied) coins += reward.amount;
+  }
+  return { coins, problem: null, progress: next };
+};
+export const claimDay = serial(claim);
+
+// Marks a subject finished; when it was the day's last one, the day is done and its coins are claimed.
+export const finishSubject = serial(async (plan, level, date, index, today) => {
+  let progress = await loadProgress();
+  const entry = progress[date] || {};
+  progress = { ...progress, [date]: { ...entry, subjects: { ...entry.subjects, [index]: { ...entry.subjects?.[index], done: true } } } };
+  await saveProgress(progress);
+  const day = plan.days.find((d) => d.date === date);
+  if (!dayComplete(day, level, progress[date])) return { coins: 0, problem: null, progress, dayDone: false };
+  progress = { ...progress, [date]: { ...progress[date], done: true } };
+  await saveProgress(progress);
+  return { ...(await claim(plan, level, date, today)), dayDone: true };
+});

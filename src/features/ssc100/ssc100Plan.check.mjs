@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { homedir } from "node:os";
-import { COINS, QUESTIONS_PER_TOPIC, TEXT, dayStatus, formatDate, isTaskDay, questionsForTopic, rewardsFor, streakOn, translator } from "./ssc100Plan.js";
+import { COINS, QUESTIONS_PER_TOPIC, REVISE_SECONDS, TEXT, dayComplete, dayStatus, formatDate, formatTime, requiredSeconds, subjectState, isTaskDay, questionsForTopic, rewardsFor, streakOn, translator } from "./ssc100Plan.js";
 
 // A five-day plan: a holiday in the middle must not break a streak.
 const topic = (s, ch) => ({ s, t: ch, session: "1", slip: "", ch: [ch] });
@@ -67,6 +67,24 @@ assert.ok(!rewardsFor(plan, missed, 1, "2026-12-05", "2026-12-05").some((r) => r
 
 assert.equal(formatDate("2026-12-09"), "Wed, 9 Dec");
 assert.equal(formatDate("2027-03-14", "te"), "ఆది, 14 మార్చి");
+
+// A subject cannot be finished in seconds: time on the page, a revision tick and every question ticked.
+const ids = ["a", "b", "c"];
+assert.equal(requiredSeconds(3), REVISE_SECONDS + 90);
+assert.equal(requiredSeconds(0), 300, "revision topics without questions still need study time");
+assert.equal(subjectState({ seconds: 10 }, ids).reviseReady, false);
+assert.equal(subjectState({ seconds: REVISE_SECONDS }, ids).reviseReady, true);
+assert.equal(subjectState({ seconds: 999, revised: true, practised: ["a", "b"] }, ids).canFinish, false, "one question not ticked");
+assert.equal(subjectState({ seconds: 100, revised: true, practised: ids }, ids).canFinish, false, "ticked everything too fast");
+assert.equal(subjectState({ seconds: 999, practised: ids }, ids).canFinish, false, "skipped revision");
+assert.equal(subjectState({ seconds: 210, revised: true, practised: ids }, ids).canFinish, true);
+// A day is done only when every subject of the day is
+const twoSubjects = { topics: { 1: [topic("maths", "13. Statistics"), topic("physics", "11. Electricity")] } };
+assert.equal(dayComplete(twoSubjects, 1, { subjects: { 0: { done: true } } }), false);
+assert.equal(dayComplete(twoSubjects, 1, { subjects: { 0: { done: true }, 1: { done: true } } }), true);
+assert.equal(dayComplete(plan.days[2], 1, {}), false, "a holiday is never 'done'");
+assert.equal(formatTime(125), "2:05");
+assert.equal(formatTime(-3), "0:00");
 
 // Every English word has a Telugu one
 assert.deepEqual(Object.keys(TEXT.te).sort(), Object.keys(TEXT.en).sort());

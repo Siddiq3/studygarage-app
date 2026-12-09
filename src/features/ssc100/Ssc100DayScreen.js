@@ -1,13 +1,15 @@
-import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import React, { useCallback, useState } from "react";
 import { ActivityIndicator, Pressable, Text, View } from "react-native";
 import Ionicons from "@expo/vector-icons/Ionicons";
 import * as Haptics from "expo-haptics";
+import { useFocusEffect } from "@react-navigation/native";
 import ScreenHeader from "../../design-system/components/ScreenHeader";
 import { CareerPage } from "../career/careerUi";
 import useCareerLanguage from "../career/careerI18n";
+import useInterstitialAd from "../../../InterstitialAdComponent";
 import { toLocalDateKey } from "../../utils/dateKey";
-import { COINS, dayNumberOf, daysBetween, dayStatus, formatDate, isTaskDay, questionsForTopic, streakOn, topicsFor, translator } from "./ssc100Plan";
-import { loadBank, loadLevel, loadPlan, loadProgress, saveLevel, tick } from "./ssc100Store";
+import { COINS, PROBLEM_TEXT, dayNumberOf, daysBetween, dayStatus, formatDate, formatTime, isTaskDay, streakOn, topicsFor, translator } from "./ssc100Plan";
+import { claimDay, loadLevel, loadPlan, loadProgress, saveLevel } from "./ssc100Store";
 
 const TYPE_COLORS = { fa3: "#8C2F4B", selfStudy: "#2B6A8F", preFinal: "#C4551A", grandTest: "#9A6400", holiday: "#5F6A63", study: "#17694F" };
 const addDays = (key, n) => {
@@ -40,80 +42,13 @@ function LevelChoice({ t, onPick, current }) {
   );
 }
 
-function Step({ label, checked, disabled, onPress }) {
-  return (
-    <Pressable
-      onPress={onPress}
-      disabled={disabled || checked}
-      accessibilityRole="checkbox"
-      accessibilityState={{ checked, disabled }}
-      className={`mb-2 min-h-[52px] flex-row items-center rounded-[14px] border px-3.5 ${checked ? "border-[#1C7C55] bg-[#DDEFE3]" : "border-sg-border bg-white"} ${disabled ? "opacity-50" : ""}`}
-    >
-      <Ionicons name={checked ? "checkmark-circle" : "ellipse-outline"} size={24} color={checked ? "#1C7C55" : "#5F6A63"} />
-      <Text className="ml-3 flex-1 text-[16px] font-sg-semibold text-sg-text">{label}</Text>
-    </Pressable>
-  );
-}
-
-function QuestionCard({ item, number, t, lang }) {
-  const [open, setOpen] = useState(false);
-  const [passageOpen, setPassageOpen] = useState(false);
-  const explanation = item.explanation?.[lang] || item.explanation?.en;
-  const options = (list) =>
-    list?.map((option, i) => (
-      <Text key={i} className="mt-1 pl-2 text-[15px] leading-[22px] font-sg-medium text-sg-text">
-        {String.fromCharCode(97 + i)}) {option}
-      </Text>
-    ));
-  return (
-    <View className="mb-2.5 rounded-[14px] border border-sg-border bg-white p-3.5">
-      <View className="mb-1 flex-row items-center">
-        <Text className="text-[13px] font-sg-bold text-[#17694F]">Q{number}</Text>
-        {item.marks ? <Text className="ml-2 text-[12px] font-sg-semibold text-sg-muted">{t("marks", { marks: item.marks })}</Text> : null}
-      </View>
-      {item.type === "passage" ? (
-        <>
-          <Pressable onPress={() => setPassageOpen(!passageOpen)} accessibilityRole="button" className="min-h-[40px] justify-center">
-            <Text className="text-[14px] font-sg-bold text-[#0F6E78]">{passageOpen ? t("hidePassage") : t("readPassage")}</Text>
-          </Pressable>
-          {passageOpen ? <Text className="mb-2 text-[15px] leading-[23px] font-sg-regular text-sg-text">{item.passage}</Text> : null}
-          {item.questions.map((sub, i) => (
-            <View key={i} className="mt-1.5">
-              <Text className="text-[15px] leading-[22px] font-sg-semibold text-sg-text">
-                {i + 1}. {sub.question}
-              </Text>
-              {options(sub.options)}
-            </View>
-          ))}
-        </>
-      ) : (
-        <>
-          <Text className="text-[16px] leading-[23px] font-sg-semibold text-sg-text">{item.question}</Text>
-          {options(item.options)}
-        </>
-      )}
-      {/* Answers are added later; the toggle appears only once a question has one. */}
-      {item.answer ? (
-        <Pressable onPress={() => setOpen(!open)} accessibilityRole="button" className="mt-2 min-h-[40px] justify-center">
-          <Text className="text-[14px] font-sg-bold text-[#0F6E78]">{open ? t("hideAnswer") : t("showAnswer")}</Text>
-        </Pressable>
-      ) : null}
-      {open ? (
-        <View className="mt-1 rounded-[10px] bg-[#DDEBE2] p-3">
-          <Text className="text-[15px] leading-[22px] font-sg-semibold text-sg-text">{item.answer}</Text>
-          {explanation ? <Text className="mt-1.5 text-[14px] leading-[21px] font-sg-medium text-sg-muted">{explanation}</Text> : null}
-        </View>
-      ) : null}
-    </View>
-  );
-}
-
-// One day of the plan: level choice (first time), the official topics, checklist, and the day's questions.
-// Opens on today; the calendar opens it on any other date.
+// One day of the plan: level choice (first time), the day's school sessions and one card per subject.
+// Each subject is studied on its own page. Opens on today; the calendar opens it on any other date.
 export default function Ssc100DayScreen({ navigation, route }) {
   const { lang: appLang, setLanguage } = useCareerLanguage("Andhra Pradesh");
   const lang = appLang === "te" ? "te" : "en";
-  const t = useMemo(() => translator(lang), [lang]);
+  const t = translator(lang);
+  const { showAd } = useInterstitialAd();
   const today = toLocalDateKey();
   const [date, setDate] = useState(route?.params?.date || today);
   const [plan, setPlan] = useState(null);
@@ -121,37 +56,33 @@ export default function Ssc100DayScreen({ navigation, route }) {
   const [level, setLevel] = useState(null);
   const [choosing, setChoosing] = useState(false);
   const [progress, setProgress] = useState({});
-  const [banks, setBanks] = useState({});
-  const [earned, setEarned] = useState(0);
-  const requested = useRef(new Set());
+  const [problem, setProblem] = useState(null);
 
+  // Re-read on every visit: the student comes back here from a subject page. A day finished while offline
+  // collects its coins here once the phone is back online (same day only).
   const load = useCallback(() => {
     setFailed(false);
+    let active = true;
     Promise.all([loadPlan(), loadLevel(), loadProgress()])
-      .then(([loadedPlan, savedLevel, savedProgress]) => {
+      .then(async ([loadedPlan, savedLevel, savedProgress]) => {
+        if (!active) return;
         setPlan(loadedPlan);
         setLevel(savedLevel);
         setChoosing(!savedLevel);
         setProgress(savedProgress);
+        if (savedLevel && savedProgress[today]?.done && !savedProgress[today]?.onTime) {
+          const outcome = await claimDay(loadedPlan, savedLevel, today, today);
+          if (!active) return;
+          setProgress(outcome.progress);
+          setProblem(outcome.problem);
+        }
       })
-      .catch(() => setFailed(true));
-  }, []);
-  useEffect(load, [load]);
-
-  const day = plan?.days.find((d) => d.date === date);
-  const topics = level ? topicsFor(day, level) : [];
-
-  // Question files are large: fetch only the subjects this day needs, each once.
-  const subjects = [...new Set(topics.map((topic) => topic.s))].join(",");
-  useEffect(() => {
-    for (const subject of subjects ? subjects.split(",") : []) {
-      if (requested.current.has(subject)) continue;
-      requested.current.add(subject);
-      loadBank(subject)
-        .then((bank) => setBanks((all) => ({ ...all, [subject]: bank })))
-        .catch(() => requested.current.delete(subject));
-    }
-  }, [subjects]);
+      .catch(() => active && setFailed(true));
+    return () => {
+      active = false;
+    };
+  }, [today]);
+  useFocusEffect(load);
 
   if (!plan) {
     return (
@@ -174,12 +105,14 @@ export default function Ssc100DayScreen({ navigation, route }) {
     );
   }
 
+  const day = plan.days.find((d) => d.date === date);
+  const topics = level ? topicsFor(day, level) : [];
   const status = dayStatus(plan, today);
   const entry = progress[date] || {};
-  const taskDay = level && isTaskDay(day, level);
   const isToday = date === today;
   const streak = level ? streakOn(plan, progress, level, today) : 0;
   const inPlan = date >= plan.start && date <= plan.end;
+  const doneCount = topics.filter((_, i) => entry.subjects?.[i]?.done).length;
   const headline =
     status.phase === "exam" ? t("examLine") : status.phase === "before" ? t("beforeLine", { left: status.daysToExam }) : t("dayLine", { day: status.dayNumber, left: status.daysToExam });
 
@@ -189,16 +122,11 @@ export default function Ssc100DayScreen({ navigation, route }) {
     setChoosing(false);
     saveLevel(next);
   };
-  const step = async (name) => {
+  const openSubject = (index) => {
     Haptics.selectionAsync().catch(() => {});
-    const result = await tick(plan, level, date, today, name);
-    setProgress(result.progress);
-    if (result.coins) {
-      setEarned(result.coins);
-      Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {});
-    }
+    showAd(); // the shared ad rule keeps it to at most one every 3 minutes
+    navigation.navigate("Ssc100SubjectScreen", { date, index });
   };
-  let questionNumber = 0;
 
   return (
     <CareerPage>
@@ -222,7 +150,6 @@ export default function Ssc100DayScreen({ navigation, route }) {
 
       {level ? (
         <>
-          {/* Date bar: previous / next day, level, calendar */}
           <View className="mb-3 flex-row items-center">
             <Pressable onPress={() => setDate(addDays(date, -1))} disabled={date <= plan.start} accessibilityLabel="Previous day" className="h-11 w-11 items-center justify-center">
               <Ionicons name="chevron-back" size={22} color={date <= plan.start ? "#B5C6BB" : "#1D2A24"} />
@@ -272,7 +199,7 @@ export default function Ssc100DayScreen({ navigation, route }) {
               <Text className="mb-1.5 text-[14px] font-sg-bold text-sg-muted">{t("sessions")}</Text>
               <View className="flex-row flex-wrap">
                 {[...new Set(day.sessions)].map((subject) => (
-                  <View key={subject} className="mb-1.5 mr-1.5 rounded-[10px] bg-sg-surface px-2.5 py-1 border border-sg-border">
+                  <View key={subject} className="mb-1.5 mr-1.5 rounded-[10px] border border-sg-border bg-sg-surface px-2.5 py-1">
                     <Text className="text-[13px] font-sg-semibold text-sg-text">{plan.subjects[subject]?.[lang] || subject}</Text>
                   </View>
                 ))}
@@ -280,58 +207,39 @@ export default function Ssc100DayScreen({ navigation, route }) {
             </View>
           ) : null}
 
-          {taskDay ? (
+          {isTaskDay(day, level) ? (
             <>
-              <Text className="mb-2 text-[18px] font-sg-display text-sg-text">{t("todaysWork")}</Text>
-              {topics.map((topic, i) => (
-                <View key={i} className="mb-2.5 rounded-[14px] bg-sg-board p-3.5">
-                  <Text className="text-[13px] font-sg-bold text-[#F2B632]">{plan.subjects[topic.s]?.[lang] || topic.s}</Text>
-                  <Text className="mt-0.5 text-[16px] leading-[22px] font-sg-semibold text-[#F4EFE2]">{topic.t}</Text>
-                  {topic.slip ? <Text className="mt-1 text-[13px] font-sg-medium text-[#B5C6BB]">{t("slipTest", { text: topic.slip })}</Text> : null}
-                </View>
-              ))}
-
-              <View className="mt-2">
-                <Step label={t("revise")} checked={entry.revise} onPress={() => step("revise")} />
-                <Step label={t("practise")} checked={entry.practise} onPress={() => step("practise")} />
-                <Step
-                  label={entry.done ? t("doneAlready") : isToday ? t("done", { coins: COINS.day }) : t("donePast")}
-                  checked={entry.done}
-                  disabled={!entry.revise || !entry.practise || date > today}
-                  onPress={() => step("done")}
-                />
-                {earned ? <Text className="mb-2 text-center text-[16px] font-sg-bold text-[#9A6400]">{t("coinsEarned", { coins: earned })} 🪙</Text> : null}
-                {date < today && !entry.done ? <Text className="mb-2 text-[13px] font-sg-medium text-sg-muted">{t("pastNote")}</Text> : null}
-                {date > today ? <Text className="mb-2 text-[13px] font-sg-medium text-sg-muted">{t("futureNote")}</Text> : null}
+              <View className="mb-2 flex-row items-end justify-between">
+                <Text className="text-[18px] font-sg-display text-sg-text">{t("todaysWork")}</Text>
+                <Text className="text-[13px] font-sg-semibold text-sg-muted">{t("subjectsDone", { done: doneCount, total: topics.length })}</Text>
               </View>
-
-              {/* Revision and test topics have no chapter, so no questions to list. */}
-              {topics.some((topic) => topic.ch.length) ? (
-                <>
-                  <Text className="mb-1 mt-3 text-[18px] font-sg-display text-sg-text">{t("questions")}</Text>
-                  <Text className="mb-2.5 text-[13px] font-sg-medium text-sg-muted">{t("answersSoon")}</Text>
-                </>
-              ) : null}
-              {topics.filter((topic) => topic.ch.length).map((topic, i) => {
-                const bank = banks[topic.s];
-                if (!bank)
-                  return (
-                    <View key={i} className="my-3">
-                      <ActivityIndicator color="#17694F" />
-                    </View>
-                  );
-                const list = questionsForTopic(plan, bank, date, topic, level);
+              {topics.map((topic, i) => {
+                const subject = entry.subjects?.[i] || {};
                 return (
-                  <View key={i} className="mb-2">
-                    <Text className="mb-1.5 text-[14px] font-sg-bold text-[#17694F]">{plan.subjects[topic.s]?.[lang] || topic.s}</Text>
-                    {list.length ? (
-                      list.map((item) => <QuestionCard key={item.id} item={item} number={++questionNumber} t={t} lang={lang} />)
+                  <Pressable key={i} onPress={() => openSubject(i)} accessibilityRole="button" className="mb-2.5 flex-row items-center rounded-[14px] bg-sg-board p-3.5 active:opacity-90">
+                    <View className="flex-1 pr-3">
+                      <Text className="text-[13px] font-sg-bold text-[#F2B632]">{plan.subjects[topic.s]?.[lang] || topic.s}</Text>
+                      <Text className="mt-0.5 text-[16px] leading-[22px] font-sg-semibold text-[#F4EFE2]">{topic.t}</Text>
+                      {subject.seconds && !subject.done ? <Text className="mt-1 text-[13px] font-sg-medium text-[#B5C6BB]">⏱ {formatTime(subject.seconds)}</Text> : null}
+                    </View>
+                    {subject.done ? (
+                      <Ionicons name="checkmark-circle" size={30} color="#F2B632" />
                     ) : (
-                      <Text className="mb-2 text-[14px] font-sg-medium text-sg-muted">{t("noQuestions")}</Text>
+                      <View className="min-h-[40px] flex-row items-center rounded-[10px] bg-[#F2B632] px-3">
+                        <Text className="text-[14px] font-sg-bold text-[#14342A]">{t("openSubject")}</Text>
+                        <Ionicons name="chevron-forward" size={16} color="#14342A" />
+                      </View>
                     )}
-                  </View>
+                  </Pressable>
                 );
               })}
+              {entry.done ? (
+                <Text className="mt-1 text-center text-[16px] font-sg-bold text-[#9A6400]">
+                  {isToday && entry.onTime ? `${t("dayDone", { coins: COINS.day })} 🪙` : isToday && problem ? t(PROBLEM_TEXT[problem]) : t("dayDoneNoCoins")}
+                </Text>
+              ) : null}
+              {date < today && !entry.done ? <Text className="mt-1 text-[13px] font-sg-medium text-sg-muted">{t("pastNote")}</Text> : null}
+              {date > today ? <Text className="mt-1 text-[13px] font-sg-medium text-sg-muted">{t("futureNote")}</Text> : null}
             </>
           ) : (
             <Text className="my-4 text-[15px] font-sg-medium text-sg-muted">{t("noTask")}</Text>

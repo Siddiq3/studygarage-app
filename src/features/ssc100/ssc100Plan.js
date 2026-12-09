@@ -43,8 +43,39 @@ export function questionsForTopic(plan, bank, date, topic, level) {
   return [...pool.slice(start), ...pool.slice(0, start)].slice(0, QUESTIONS_PER_TOPIC);
 }
 
-// progress: { "2026-12-09": { revise, practise, done, onTime } }. Only a day finished on its own date counts
-// for streaks and coins; past days stay open for study and can be ticked, but earn nothing.
+// Each subject of the day is studied on its own page, and the time counts only while that page is open.
+// "Revise" opens after REVISE_SECONDS; the subject finishes after every question is ticked and the page has been
+// open long enough for the questions. A day is done when all its subjects are.
+export const REVISE_SECONDS = 120;
+export const SECONDS_PER_QUESTION = 30;
+export const NO_QUESTION_SECONDS = 300; // revision / test-preparation topics have no question list
+export const requiredSeconds = (questionCount) => (questionCount ? REVISE_SECONDS + SECONDS_PER_QUESTION * questionCount : NO_QUESTION_SECONDS);
+
+// subject: { seconds, revised, practised: [question ids] }
+export function subjectState(subject = {}, questionIds = []) {
+  const seconds = subject.seconds || 0;
+  const practised = new Set(subject.practised || []);
+  const need = requiredSeconds(questionIds.length);
+  return {
+    seconds,
+    need,
+    reviseReady: seconds >= Math.min(REVISE_SECONDS, need),
+    allPractised: questionIds.every((id) => practised.has(id)),
+    canFinish: Boolean(subject.revised) && questionIds.every((id) => practised.has(id)) && seconds >= need,
+  };
+}
+
+// Why a finished day paid no coins (claimDay), as TEXT keys.
+export const PROBLEM_TEXT = { offline: "needInternet", timeWrong: "timeWrong" };
+
+export const dayComplete = (day, level, entry = {}) => {
+  const topics = topicsFor(day, level);
+  return topics.length > 0 && topics.every((_, i) => entry.subjects?.[i]?.done);
+};
+
+// progress: { "2026-12-09": { subjects: { 0: { seconds, revised, practised, done } }, done, onTime } }.
+// onTime is set only when the day is finished on its own date and the phone's date matches the internet's:
+// streaks and coins count only those days. Past days stay open for study but earn nothing.
 const doneOnTime = (progress, date) => Boolean(progress[date]?.done && progress[date]?.onTime);
 
 // Task days finished on time in a row, ending at `date`. Holidays and days without a task do not break it.
@@ -95,12 +126,20 @@ export const TEXT = {
     today: "Today",
     sessions: "Today's school sessions",
     todaysWork: "Your work today",
-    revise: "Revise the topic",
-    practise: "Practise the questions",
-    done: "Mark today done (+{coins} coins)",
-    donePast: "Mark this day done",
-    doneAlready: "Done ✓",
-    pastNote: "Coins and streaks count only on the day itself. You can still study and tick this day.",
+    revise: "I revised the topic",
+    reviseWait: "Revise the topic from your textbook · {time} left",
+    practise: "I practised this question",
+    finish: "Finish {subject}",
+    finishWait: "Keep studying · {time} left",
+    finishPractise: "Tick every question you practised",
+    subjectDone: "{subject} done ✓",
+    subjectsDone: "{done} of {total} subjects done",
+    openSubject: "Study",
+    dayDone: "Today's plan is done! +{coins} coins",
+    dayDoneNoCoins: "This day is done ✓",
+    timeWrong: "Your phone's date does not match today's date. Set it to automatic to earn coins.",
+    needInternet: "Connect to the internet to collect today's coins.",
+    pastNote: "Coins and streaks count only on the day itself. You can still study this day.",
     futureNote: "This day has not come yet. You can look ahead.",
     noTask: "No study topic in the plan for this day.",
     questions: "Important questions",
@@ -142,12 +181,20 @@ export const TEXT = {
     today: "ఈరోజు",
     sessions: "ఈరోజు స్కూల్ పీరియడ్లు",
     todaysWork: "ఈరోజు మీ పని",
-    revise: "పాఠం రివిజన్ చేయండి",
-    practise: "ప్రశ్నలు ప్రాక్టీస్ చేయండి",
-    done: "ఈరోజు పూర్తి (+{coins} కాయిన్లు)",
-    donePast: "ఈ రోజు పూర్తి",
-    doneAlready: "పూర్తయింది ✓",
-    pastNote: "కాయిన్లు, స్ట్రీక్ ఆ రోజే లెక్కలోకి వస్తాయి. ఈ రోజును ఇప్పుడూ చదివి టిక్ చేయవచ్చు.",
+    revise: "పాఠం రివిజన్ చేశాను",
+    reviseWait: "పాఠ్యపుస్తకం నుండి రివిజన్ చేయండి · ఇంకా {time}",
+    practise: "ఈ ప్రశ్న ప్రాక్టీస్ చేశాను",
+    finish: "{subject} పూర్తి",
+    finishWait: "చదువుతూ ఉండండి · ఇంకా {time}",
+    finishPractise: "ప్రాక్టీస్ చేసిన ప్రతి ప్రశ్నను టిక్ చేయండి",
+    subjectDone: "{subject} పూర్తయింది ✓",
+    subjectsDone: "{total}లో {done} సబ్జెక్టులు పూర్తి",
+    openSubject: "చదవండి",
+    dayDone: "ఈరోజు ప్రణాళిక పూర్తి! +{coins} కాయిన్లు",
+    dayDoneNoCoins: "ఈ రోజు పూర్తయింది ✓",
+    timeWrong: "మీ ఫోన్ తేదీ సరిగా లేదు. కాయిన్ల కోసం తేదీని ఆటోమేటిక్‌గా పెట్టండి.",
+    needInternet: "ఈరోజు కాయిన్లు పొందడానికి ఇంటర్నెట్ ఆన్ చేయండి.",
+    pastNote: "కాయిన్లు, స్ట్రీక్ ఆ రోజే లెక్కలోకి వస్తాయి. ఈ రోజును ఇప్పుడూ చదవవచ్చు.",
     futureNote: "ఈ రోజు ఇంకా రాలేదు. ముందుగా చూడవచ్చు.",
     noTask: "ఈ రోజు ప్రణాళికలో చదువు అంశం లేదు.",
     questions: "ముఖ్యమైన ప్రశ్నలు",
@@ -184,6 +231,11 @@ export const formatDate = (key, lang = "en") => {
   const d = new Date(`${key}T12:00:00`);
   const names = NAMES[lang] || NAMES.en;
   return `${names.day[d.getDay()]}, ${d.getDate()} ${names.month[d.getMonth()]}`;
+};
+
+export const formatTime = (seconds) => {
+  const s = Math.max(0, Math.ceil(seconds));
+  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 };
 
 export const translator = (lang) => (key, vars) => {
