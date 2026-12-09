@@ -68,9 +68,17 @@ export function subjectState(subject = {}, questionIds = []) {
 // Why a finished day paid no coins (claimDay), as TEXT keys.
 export const PROBLEM_TEXT = { offline: "needInternet", timeWrong: "timeWrong" };
 
+// Progress is saved per subject, not per position, so a plan update that adds a subject (Telugu on a day)
+// cannot move a student's finished work onto another subject. A second session of the same subject on one
+// day is "physics-2".
+export const topicKey = (topics, index) => {
+  const before = topics.slice(0, index).filter((t) => t.s === topics[index].s).length;
+  return before ? `${topics[index].s}-${before + 1}` : topics[index].s;
+};
+
 export const dayComplete = (day, level, entry = {}) => {
   const topics = topicsFor(day, level);
-  return topics.length > 0 && topics.every((_, i) => entry.subjects?.[i]?.done);
+  return topics.length > 0 && topics.every((_, i) => entry.subjects?.[topicKey(topics, i)]?.done);
 };
 
 // progress: { "2026-12-09": { subjects: { 0: { seconds, revised, practised, done } }, done, onTime } }.

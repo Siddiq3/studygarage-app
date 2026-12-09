@@ -7,7 +7,7 @@ import ScreenHeader from "../../design-system/components/ScreenHeader";
 import { CareerPage } from "../career/careerUi";
 import useCareerLanguage from "../career/careerI18n";
 import { toLocalDateKey } from "../../utils/dateKey";
-import { PROBLEM_TEXT, REVISE_SECONDS, formatDate, formatTime, questionsForTopic, subjectState, topicsFor, translator } from "./ssc100Plan";
+import { PROBLEM_TEXT, REVISE_SECONDS, formatDate, formatTime, questionsForTopic, subjectState, topicKey, topicsFor, translator } from "./ssc100Plan";
 import { finishSubject, loadBank, loadLevel, loadPlan, loadProgress, saveSubject } from "./ssc100Store";
 
 // Study time counts only while this page is open, the app is in front and the student has touched or
@@ -105,7 +105,9 @@ export default function Ssc100SubjectScreen({ route }) {
   const secondsRef = useRef(0);
   secondsRef.current = seconds;
 
-  const topic = plan && level ? topicsFor(plan.days.find((d) => d.date === date), level)[index] : null;
+  const topics = plan && level ? topicsFor(plan.days.find((d) => d.date === date), level) : [];
+  const topic = topics[index] || null;
+  const key = topic ? topicKey(topics, index) : null;
   const questions = useMemo(() => (plan && bank && topic ? questionsForTopic(plan, bank, date, topic, level) : []), [plan, bank, topic, date, level]);
   const ids = questions.map((q) => q.id);
   const readOnly = date > today; // a day that has not come yet can be read, not studied
@@ -115,13 +117,14 @@ export default function Ssc100SubjectScreen({ route }) {
     let active = true;
     Promise.all([loadPlan(), loadLevel(), loadProgress()]).then(([loadedPlan, savedLevel, progress]) => {
       if (!active) return;
-      const saved = progress[date]?.subjects?.[index] || {};
+      const dayTopics = topicsFor(loadedPlan.days.find((d) => d.date === date), savedLevel);
+      const saved = dayTopics[index] ? progress[date]?.subjects?.[topicKey(dayTopics, index)] || {} : {};
       setPlan(loadedPlan);
       setLevel(savedLevel);
       setSubject(saved);
       setSeconds(saved.seconds || 0);
-      const code = topicsFor(loadedPlan.days.find((d) => d.date === date), savedLevel)[index]?.s;
-      const hasChapter = topicsFor(loadedPlan.days.find((d) => d.date === date), savedLevel)[index]?.ch.length;
+      const code = dayTopics[index]?.s;
+      const hasChapter = dayTopics[index]?.ch.length;
       if (code && hasChapter) loadBank(code).then((b) => active && setBank(b)).catch(() => active && setBank({ items: [] }));
       else setBank({ items: [] });
     });
@@ -146,32 +149,32 @@ export default function Ssc100SubjectScreen({ route }) {
       if (!appActive.current || Date.now() - lastTouch.current > IDLE_MS) return;
       setSeconds((s) => {
         const next = s + 1;
-        if (next % SAVE_EVERY === 0) saveSubject(date, index, { seconds: next });
+        if (next % SAVE_EVERY === 0) saveSubject(date, key, { seconds: next });
         return next;
       });
     }, 1000);
     return () => {
       clearInterval(timer);
-      saveSubject(date, index, { seconds: secondsRef.current });
+      saveSubject(date, key, { seconds: secondsRef.current });
     };
-  }, [counting, date, index]);
+  }, [counting, date, key]);
 
   const patch = useCallback(
     (change) => {
       Haptics.selectionAsync().catch(() => {});
       lastTouch.current = Date.now();
       setSubject((s) => ({ ...s, ...change }));
-      saveSubject(date, index, { ...change, seconds: secondsRef.current });
+      saveSubject(date, key, { ...change, seconds: secondsRef.current });
     },
-    [date, index]
+    [date, key]
   );
 
   const finish = async () => {
     // Show it done at once: on slow phones the save below can take a few seconds.
     Haptics.selectionAsync().catch(() => {});
     setSubject((s) => ({ ...s, done: true }));
-    await saveSubject(date, index, { seconds: secondsRef.current });
-    const outcome = await finishSubject(plan, level, date, index, today);
+    await saveSubject(date, key, { seconds: secondsRef.current });
+    const outcome = await finishSubject(plan, level, date, key, today);
     setResult(outcome);
     if (outcome.coins) Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {});
   };

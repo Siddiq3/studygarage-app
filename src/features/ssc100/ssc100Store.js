@@ -52,11 +52,11 @@ const serial = (fn) => (...args) => {
 
 export const loadProgress = serial(readProgress);
 
-// Merges `patch` into one subject of one day, e.g. { seconds: 140 } or { revised: true }.
-export const saveSubject = serial(async (date, index, patch) => {
+// Merges `patch` into one subject of one day (key from topicKey), e.g. { seconds: 140 } or { revised: true }.
+export const saveSubject = serial(async (date, key, patch) => {
   const progress = await readProgress();
   const entry = progress[date] || {};
-  const subjects = { ...entry.subjects, [index]: { ...entry.subjects?.[index], ...patch } };
+  const subjects = { ...entry.subjects, [key]: { ...entry.subjects?.[key], ...patch } };
   const next = { ...progress, [date]: { ...entry, subjects } };
   await saveProgress(next);
   return next;
@@ -99,10 +99,10 @@ const claim = async (plan, level, date, today) => {
 export const claimDay = serial(claim);
 
 // Marks a subject finished; when it was the day's last one, the day is done and its coins are claimed.
-export const finishSubject = serial(async (plan, level, date, index, today) => {
+export const finishSubject = serial(async (plan, level, date, key, today) => {
   let progress = await readProgress();
   const entry = progress[date] || {};
-  progress = { ...progress, [date]: { ...entry, subjects: { ...entry.subjects, [index]: { ...entry.subjects?.[index], done: true } } } };
+  progress = { ...progress, [date]: { ...entry, subjects: { ...entry.subjects, [key]: { ...entry.subjects?.[key], done: true } } } };
   await saveProgress(progress);
   const day = plan.days.find((d) => d.date === date);
   if (!dayComplete(day, level, progress[date])) return { coins: 0, problem: null, progress, dayDone: false };

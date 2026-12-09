@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { homedir } from "node:os";
-import { COINS, QUESTIONS_PER_TOPIC, REVISE_SECONDS, TEXT, dayComplete, dayStatus, formatDate, formatTime, requiredSeconds, subjectState, isTaskDay, questionsForTopic, rewardsFor, streakOn, translator } from "./ssc100Plan.js";
+import { COINS, QUESTIONS_PER_TOPIC, REVISE_SECONDS, TEXT, dayComplete, topicKey, dayStatus, formatDate, formatTime, requiredSeconds, subjectState, isTaskDay, questionsForTopic, rewardsFor, streakOn, translator } from "./ssc100Plan.js";
 
 // A five-day plan: a holiday in the middle must not break a streak.
 const topic = (s, ch) => ({ s, t: ch, session: "1", slip: "", ch: [ch] });
@@ -80,8 +80,11 @@ assert.equal(subjectState({ seconds: 999, practised: ids }, ids).canFinish, fals
 assert.equal(subjectState({ seconds: 210, revised: true, practised: ids }, ids).canFinish, true);
 // A day is done only when every subject of the day is
 const twoSubjects = { topics: { 1: [topic("maths", "13. Statistics"), topic("physics", "11. Electricity")] } };
-assert.equal(dayComplete(twoSubjects, 1, { subjects: { 0: { done: true } } }), false);
-assert.equal(dayComplete(twoSubjects, 1, { subjects: { 0: { done: true }, 1: { done: true } } }), true);
+assert.equal(dayComplete(twoSubjects, 1, { subjects: { maths: { done: true } } }), false);
+assert.equal(dayComplete(twoSubjects, 1, { subjects: { maths: { done: true }, physics: { done: true } } }), true);
+// progress follows the subject, not its place in the list; a second session is "physics-2"
+const repeat = [topic("telugu", "x"), topic("physics", "a"), topic("maths", "b"), topic("physics", "c")];
+assert.deepEqual(repeat.map((_, i) => topicKey(repeat, i)), ["telugu", "physics", "maths", "physics-2"]);
 assert.equal(dayComplete(plan.days[2], 1, {}), false, "a holiday is never 'done'");
 assert.equal(formatTime(125), "2:05");
 assert.equal(formatTime(-3), "0:00");

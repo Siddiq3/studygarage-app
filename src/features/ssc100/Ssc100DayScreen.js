@@ -8,7 +8,7 @@ import { CareerPage } from "../career/careerUi";
 import useCareerLanguage from "../career/careerI18n";
 import useInterstitialAd from "../../../InterstitialAdComponent";
 import { toLocalDateKey } from "../../utils/dateKey";
-import { COINS, PROBLEM_TEXT, dayNumberOf, daysBetween, dayStatus, formatDate, formatTime, isTaskDay, streakOn, topicsFor, translator } from "./ssc100Plan";
+import { COINS, PROBLEM_TEXT, topicKey, dayNumberOf, daysBetween, dayStatus, formatDate, formatTime, isTaskDay, streakOn, topicsFor, translator } from "./ssc100Plan";
 import { claimDay, loadBank, loadLevel, loadPlan, loadProgress, saveLevel } from "./ssc100Store";
 
 const TYPE_COLORS = { fa3: "#8C2F4B", selfStudy: "#2B6A8F", preFinal: "#C4551A", grandTest: "#9A6400", holiday: "#5F6A63", study: "#17694F" };
@@ -119,7 +119,7 @@ export default function Ssc100DayScreen({ navigation, route }) {
   const isToday = date === today;
   const streak = level ? streakOn(plan, progress, level, today) : 0;
   const inPlan = date >= plan.start && date <= plan.end;
-  const doneCount = topics.filter((_, i) => entry.subjects?.[i]?.done).length;
+  const doneCount = topics.filter((_, i) => entry.subjects?.[topicKey(topics, i)]?.done).length;
   const headline =
     status.phase === "exam" ? t("examLine") : status.phase === "before" ? t("beforeLine", { left: status.daysToExam }) : t("dayLine", { day: status.dayNumber, left: status.daysToExam });
 
@@ -222,7 +222,7 @@ export default function Ssc100DayScreen({ navigation, route }) {
                 <Text className="text-[13px] font-sg-semibold text-sg-muted">{t("subjectsDone", { done: doneCount, total: topics.length })}</Text>
               </View>
               {topics.map((topic, i) => {
-                const subject = entry.subjects?.[i] || {};
+                const subject = entry.subjects?.[topicKey(topics, i)] || {};
                 return (
                   <Pressable key={i} onPress={() => openSubject(i)} accessibilityRole="button" className="mb-2.5 flex-row items-center rounded-[14px] bg-sg-board p-3.5 active:opacity-90">
                     <View className="flex-1 pr-3">
