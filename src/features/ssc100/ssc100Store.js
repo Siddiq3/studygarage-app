@@ -34,14 +34,15 @@ export const loadBank = (subject) => loadFile(`${subject}.json`);
 export const loadLevel = () => AsyncStorage.getItem(LEVEL_KEY).catch(() => null);
 export const saveLevel = (level) => AsyncStorage.setItem(LEVEL_KEY, String(level)).catch(() => {});
 
-export const loadProgress = () =>
+const readProgress = () =>
   AsyncStorage.getItem(PROGRESS_KEY)
     .then((raw) => (raw ? JSON.parse(raw) : {}))
     .catch(() => ({}));
 
 const saveProgress = (progress) => AsyncStorage.setItem(PROGRESS_KEY, JSON.stringify(progress)).catch(() => {});
 
-// The study timer saves while the student ticks questions: run progress changes one after another so none is lost.
+// The study timer saves while the student ticks questions, and the day page reads as soon as a subject page
+// closes: reads and writes run one after another so none is lost and nothing stale is shown.
 let queue = Promise.resolve();
 const serial = (fn) => (...args) => {
   const run = queue.then(() => fn(...args));
@@ -49,9 +50,11 @@ const serial = (fn) => (...args) => {
   return run;
 };
 
+export const loadProgress = serial(readProgress);
+
 // Merges `patch` into one subject of one day, e.g. { seconds: 140 } or { revised: true }.
 export const saveSubject = serial(async (date, index, patch) => {
-  const progress = await loadProgress();
+  const progress = await readProgress();
   const entry = progress[date] || {};
   const subjects = { ...entry.subjects, [index]: { ...entry.subjects?.[index], ...patch } };
   const next = { ...progress, [date]: { ...entry, subjects } };
@@ -75,7 +78,7 @@ export async function trustedToday() {
 // online the same day): wallet event ids are fixed, so nothing is paid twice.
 // Returns { coins, problem: null | "offline" | "timeWrong" }.
 const claim = async (plan, level, date, today) => {
-  const progress = await loadProgress();
+  const progress = await readProgress();
   const entry = progress[date];
   if (!entry?.done || date !== today) return { coins: 0, problem: null, progress };
   let next = progress;
@@ -97,7 +100,7 @@ export const claimDay = serial(claim);
 
 // Marks a subject finished; when it was the day's last one, the day is done and its coins are claimed.
 export const finishSubject = serial(async (plan, level, date, index, today) => {
-  let progress = await loadProgress();
+  let progress = await readProgress();
   const entry = progress[date] || {};
   progress = { ...progress, [date]: { ...entry, subjects: { ...entry.subjects, [index]: { ...entry.subjects?.[index], done: true } } } };
   await saveProgress(progress);

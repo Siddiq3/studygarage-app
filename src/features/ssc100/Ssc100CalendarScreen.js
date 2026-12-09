@@ -50,7 +50,7 @@ export default function Ssc100CalendarScreen({ navigation }) {
 
   return (
     <CareerPage>
-      <ScreenHeader tone="board" title={t("calendar")} eyebrow={t("cardTitle")} />
+      <ScreenHeader tone="board" icon="calendar" title={t("calendar")} eyebrow={t("cardTitle")} />
       <View className="mb-4 flex-row flex-wrap">
         {["fa3", "selfStudy", "preFinal", "grandTest", "holiday"].map((type) => (
           <View key={type} className="mb-1.5 mr-3 flex-row items-center">

@@ -1,4 +1,4 @@
-import React, { useCallback, useState } from "react";
+import React, { useCallback, useEffect, useState } from "react";
 import { ActivityIndicator, Pressable, Text, View } from "react-native";
 import Ionicons from "@expo/vector-icons/Ionicons";
 import * as Haptics from "expo-haptics";
@@ -9,7 +9,7 @@ import useCareerLanguage from "../career/careerI18n";
 import useInterstitialAd from "../../../InterstitialAdComponent";
 import { toLocalDateKey } from "../../utils/dateKey";
 import { COINS, PROBLEM_TEXT, dayNumberOf, daysBetween, dayStatus, formatDate, formatTime, isTaskDay, streakOn, topicsFor, translator } from "./ssc100Plan";
-import { claimDay, loadLevel, loadPlan, loadProgress, saveLevel } from "./ssc100Store";
+import { claimDay, loadBank, loadLevel, loadPlan, loadProgress, saveLevel } from "./ssc100Store";
 
 const TYPE_COLORS = { fa3: "#8C2F4B", selfStudy: "#2B6A8F", preFinal: "#C4551A", grandTest: "#9A6400", holiday: "#5F6A63", study: "#17694F" };
 const addDays = (key, n) => {
@@ -84,10 +84,17 @@ export default function Ssc100DayScreen({ navigation, route }) {
   }, [today]);
   useFocusEffect(load);
 
+  // Fetch the day's question files in the background, so a subject page opens at once on slow networks.
+  useEffect(() => {
+    if (!plan || !level) return;
+    const codes = topicsFor(plan.days.find((d) => d.date === date), level).filter((topic) => topic.ch.length).map((topic) => topic.s);
+    new Set(codes).forEach((code) => loadBank(code).catch(() => {}));
+  }, [plan, level, date]);
+
   if (!plan) {
     return (
       <CareerPage>
-        <ScreenHeader tone="board" title={t("cardTitle")} />
+        <ScreenHeader tone="board" icon="calendar" title={t("cardTitle")} />
         {failed ? (
           <View className="items-center py-10">
             <Text className="mb-4 text-center text-[16px] font-sg-medium text-sg-text">{t("offline")}</Text>
@@ -132,6 +139,7 @@ export default function Ssc100DayScreen({ navigation, route }) {
     <CareerPage>
       <ScreenHeader
         tone="board"
+        icon="calendar"
         eyebrow={headline}
         title={t("cardTitle")}
         right={

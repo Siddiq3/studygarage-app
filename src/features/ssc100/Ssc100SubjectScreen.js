@@ -138,7 +138,8 @@ export default function Ssc100SubjectScreen({ route }) {
     return () => sub.remove();
   }, []);
 
-  const counting = focused && plan && !readOnly && !subject.done;
+  // Starts once the questions are on screen: time spent waiting for a download is not study time.
+  const counting = focused && plan && bank && !readOnly && !subject.done;
   useEffect(() => {
     if (!counting) return undefined;
     const timer = setInterval(() => {
@@ -166,9 +167,11 @@ export default function Ssc100SubjectScreen({ route }) {
   );
 
   const finish = async () => {
+    // Show it done at once: on slow phones the save below can take a few seconds.
+    Haptics.selectionAsync().catch(() => {});
+    setSubject((s) => ({ ...s, done: true }));
     await saveSubject(date, index, { seconds: secondsRef.current });
     const outcome = await finishSubject(plan, level, date, index, today);
-    setSubject((s) => ({ ...s, done: true }));
     setResult(outcome);
     if (outcome.coins) Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {});
   };
@@ -176,7 +179,7 @@ export default function Ssc100SubjectScreen({ route }) {
   if (!plan || !bank) {
     return (
       <CareerPage>
-        <ScreenHeader tone="board" title={t("cardTitle")} />
+        <ScreenHeader tone="board" icon="book" title={t("cardTitle")} />
         <View className="items-center py-10">
           <ActivityIndicator color="#17694F" />
         </View>
@@ -186,7 +189,7 @@ export default function Ssc100SubjectScreen({ route }) {
   if (!topic) {
     return (
       <CareerPage>
-        <ScreenHeader tone="board" title={t("cardTitle")} />
+        <ScreenHeader tone="board" icon="book" title={t("cardTitle")} />
         <Text className="py-6 text-[15px] font-sg-medium text-sg-muted">{t("noTask")}</Text>
       </CareerPage>
     );
@@ -199,7 +202,7 @@ export default function Ssc100SubjectScreen({ route }) {
   return (
     <CareerPage>
       <View onTouchStart={() => (lastTouch.current = Date.now())}>
-        <ScreenHeader tone="board" eyebrow={formatDate(date, lang)} title={name} subtitle={topic.t} />
+        <ScreenHeader tone="board" icon="book" eyebrow={formatDate(date, lang)} title={name} subtitle={topic.t} />
         {topic.slip ? <Text className="-mt-2 mb-3 text-[13px] font-sg-medium text-sg-muted">{t("slipTest", { text: topic.slip })}</Text> : null}
 
         {readOnly ? (
