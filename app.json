@@ -24,7 +24,7 @@
     },
     "android": {
       "package": "siddiqkolimidev.tenth_app",
-      "versionCode": 272,
+      "versionCode": 273,
       "googleServicesFile": "./google-services.json",
       "adaptiveIcon": {
         "foregroundImage": "./assets/branding/chalk/adaptive-foreground-1024.png",
