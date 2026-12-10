@@ -74,6 +74,7 @@ import { useDailyCheckIn } from "./src/hooks/useDailyCheckIn";
 import useDailyClaimGate from "./src/hooks/useDailyClaimGate";
 import { localStore } from "./src/services/storage/localStore";
 import { toLocalDateKey } from "./src/utils/dateKey";
+import { QUIZ_DATA_BASE_URL } from "./src/utils/quizDataUrl";
 import useAppSound from "./src/hooks/useAppSound";
 import useReviewPrompt from "./src/hooks/useReviewPrompt";
 import { useIsFocused } from "@react-navigation/native";
@@ -102,6 +103,10 @@ const DAILY_CLAIM_POPUP_FIRST_INSTALL_DELAY_MS = 3600;
 const DAILY_CLAIM_POPUP_RETURN_DELAY_MS = 2800;
 const DAILY_POPUP_SCROLL_IDLE_MS = 1200;
 const WHATSAPP_CHANNEL_ID = "0029VaAYOji89inaJs4Jhq3U";
+const SOCIAL_LINKS = {
+  instagram: "https://www.instagram.com/studygarage13",
+  youtube: "https://www.youtube.com/@rx100-k1d",
+};
 const WHATSAPP_CHANNEL_WEB_URL = `https://www.whatsapp.com/channel/${WHATSAPP_CHANNEL_ID}`;
 const WHATSAPP_CHANNEL_ALT_WEB_URL = `https://whatsapp.com/channel/${WHATSAPP_CHANNEL_ID}`;
 const WHATSAPP_CHANNEL_DEEP_LINK = `whatsapp://channel/${WHATSAPP_CHANNEL_ID}`;
@@ -783,10 +788,16 @@ const SecondPage = ({ route, navigation }) => {
       "Unable to open WhatsApp channel right now."
     );
   }, [openExternalWithFallback]);
-  const openInstagram = () =>
-    Linking.openURL("https://www.instagram.com/siddiqkolimi");
-  const openYouTube = () =>
-    Linking.openURL("https://www.youtube.com/@StudyGarage03");
+  // Social links live in QuizData/quizdata/links.json so they change without an app update.
+  const [socialLinks, setSocialLinks] = useState(SOCIAL_LINKS);
+  useEffect(() => {
+    fetch(`${QUIZ_DATA_BASE_URL}/links.json`)
+      .then((r) => r.json())
+      .then((data) => setSocialLinks({ ...SOCIAL_LINKS, ...data }))
+      .catch(() => {});
+  }, []);
+  const openInstagram = () => Linking.openURL(socialLinks.instagram);
+  const openYouTube = () => Linking.openURL(socialLinks.youtube);
   const openLinkedIn = () =>
     Linking.openURL("https://www.linkedin.com/in/siddiq-kolimi-a371a9192/");
   const openTelegram = () => Linking.openURL("https://t.me/studygarageapp");
