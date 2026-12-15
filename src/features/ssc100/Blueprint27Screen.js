@@ -30,7 +30,10 @@ function ChapterRow({ chapter, max }) {
   return (
     <View className="border-b border-sg-border py-2.5">
       <View className="flex-row items-start justify-between">
-        <Text className="flex-1 pr-3 text-[15px] leading-[21px] font-sg-semibold text-sg-text">{chapter.name}</Text>
+        <View className="flex-1 pr-3">
+          <Text className="text-[15px] leading-[21px] font-sg-semibold text-sg-text">{chapter.name}</Text>
+          {chapter.te ? <Text className="text-[14px] leading-[20px] font-sg-medium text-sg-muted">{chapter.te}</Text> : null}
+        </View>
         <Text className="text-[14px] font-sg-bold text-[#17694F]">{marksText(chapter)}</Text>
       </View>
       <View className="mt-1.5 h-2 flex-row overflow-hidden rounded-full bg-[#E7E1D2]">
