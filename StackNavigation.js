@@ -622,6 +622,7 @@ import UPIVoucherScreen from "./src/features/rewards/UPIVoucherScreen";
 import RedeemFormScreen from "./src/features/rewards/RedeemFormScreen";
 import Blueprint27Screen from "./src/features/ssc100/Blueprint27Screen";
 import ModelPaperQuestionsScreen from "./src/features/ssc100/ModelPaperQuestionsScreen";
+import Blueprint27SubjectScreen from "./src/features/ssc100/Blueprint27SubjectScreen";
 import Blueprintpdf from "./tenth/blueprintpdf";
 
 import Fa16data from "./6thclass/fa1data";
@@ -3725,6 +3726,11 @@ const MainStackNavigator1 = () => {
       <Stack.Screen
         name="apblueprint1"
         component={Blueprint27Screen}
+        options={{ headerShown: false }}
+      />
+      <Stack.Screen
+        name="Blueprint27Subject"
+        component={Blueprint27SubjectScreen}
         options={{ headerShown: false }}
       />
       <Stack.Screen
