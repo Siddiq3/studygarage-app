@@ -11,7 +11,6 @@ import { loadFile } from "./ssc100Store";
 export default function Blueprint27Screen({ navigation }) {
   const [data, setData] = useState(null);
   const [failed, setFailed] = useState(false);
-  const [questions, setQuestions] = useState({});
   const opening = useRef(false);
   const { showAdAndWaitForClose } = useInterstitialAd();
 
@@ -20,9 +19,6 @@ export default function Blueprint27Screen({ navigation }) {
     loadFile("blueprint27.json").then(setData).catch(() => setFailed(true));
   };
   useEffect(load, []);
-  useEffect(() => {
-    loadFile("mp27-questions.json").then((d) => setQuestions(d.subjects || {})).catch(() => {});
-  }, []);
 
   // AdMob: the interstitial comes at this natural break (list -> subject), only when the app-wide
   // limits in InterstitialAdComponent allow it (not in the first minute, at most one every 3 minutes).
@@ -60,37 +56,17 @@ export default function Blueprint27Screen({ navigation }) {
     <CareerPage>
       <ScreenHeader tone="board" icon="grid" eyebrow="BSE AP · 2026-27" title="SSC 2027 Blueprint" subtitle="Pick a subject to see chapter-wise marks" />
 
-      {data.subjects.map((s) => {
-        const best = s.groups
-          .flatMap((g) => g.chapters)
-          .filter((c) => c.marks > 0)
-          .sort((a, b) => b.marks - a.marks)[0];
-        const practice = (questions[s.id] || []).length;
-        return (
-          <Pressable
-            key={s.id}
-            onPress={() => open(s.id)}
-            accessibilityRole="button"
-            className="mb-3 min-h-[72px] flex-row items-center rounded-[16px] border border-sg-border bg-white p-3.5"
-          >
-            <View className="flex-1 pr-3">
-              <Text className="text-[17px] font-sg-bold text-sg-text">{s.name}</Text>
-              <Text className="mt-0.5 text-[13px] font-sg-medium text-sg-muted">
-                {s.marks} marks · {s.time} · {s.questions} questions
-              </Text>
-              {best ? (
-                <Text className="mt-1 text-[13px] font-sg-semibold text-[#17694F]">
-                  Most marks: {best.name} ({best.marks})
-                </Text>
-              ) : null}
-              {practice ? (
-                <Text className="mt-0.5 text-[13px] font-sg-semibold text-[#0F6E78]">{practice} model paper questions to practise</Text>
-              ) : null}
-            </View>
-            <Ionicons name="chevron-forward" size={20} color="#5F6A63" />
-          </Pressable>
-        );
-      })}
+      {data.subjects.map((s) => (
+        <Pressable
+          key={s.id}
+          onPress={() => open(s.id)}
+          accessibilityRole="button"
+          className="mb-3 min-h-[60px] flex-row items-center rounded-[16px] border border-sg-border bg-white px-4"
+        >
+          <Text className="flex-1 pr-3 text-[17px] font-sg-bold text-sg-text">{s.name}</Text>
+          <Ionicons name="chevron-forward" size={20} color="#5F6A63" />
+        </Pressable>
+      ))}
 
       <Text className="mt-3 text-center text-[12px] leading-[17px] font-sg-medium text-sg-muted">
         Source: {data.source}. StudyGarage is not an official board app.
