@@ -5,6 +5,7 @@ import { AntDesign } from '@expo/vector-icons';
 import { FontAwesome } from '@expo/vector-icons';
 import { Entypo } from '@expo/vector-icons';
 
+import { openSocialLink } from "./src/utils/socialLinks";
 import Share from "react-native-share";
 
 const url = "https://play.google.com/store/apps/details?id=siddiqkolimidev.tenth_app";
@@ -49,7 +50,7 @@ const About = ({ navigation }) => {
                 <Card style={{ padding: 30, margin: 20, backgroundColor: '#1C7C55' }}>
                     <AntDesign name="instagram" size={26} color="black" />
                     <TouchableOpacity color='#1D2A24' title='Follow us on Instagram' onPress={() =>
-                        Linking.openURL(`https://www.instagram.com/studygarage13/`)}>
+                        openSocialLink("instagram")}>
 
                         <Text style={{ textAlign: 'center', fontSize: 25 }}> Follow us on Instagram</Text>
                     </TouchableOpacity>
@@ -58,7 +59,7 @@ const About = ({ navigation }) => {
                 <Card style={{ padding: 30, margin: 20, backgroundColor: '#1C7C55' }}>
                     <FontAwesome name="whatsapp" size={26} color="black" />
                     <TouchableOpacity color='#1D2A24' title='Follow us on Instagram' onPress={() =>
-                        Linking.openURL(`https://chat.whatsapp.com/HQmtyTBNcsX9nEvL7qpXlt`)}>
+                        openSocialLink("whatsappGroup")}>
                         <Text style={{ textAlign: 'center', fontSize: 25 }}> For More Updates Join in our Group</Text>
                     </TouchableOpacity>
                 </Card>
@@ -67,7 +68,7 @@ const About = ({ navigation }) => {
                 <Card style={{ padding: 30, margin: 20, backgroundColor: '#BF3F2B' }}>
 
                     <TouchableOpacity color='#5F6A63' title='Follow us on Instagram' onPress={() =>
-                        Linking.openURL(`https://play.google.com/store/apps/details?id=com.devsid.ezstudy`)}>
+                        openSocialLink("degreeApp")}>
                         <Text style={{ textAlign: 'center', fontSize: 25 }}> APP FOR DEGREE STUDENTS</Text>
                     </TouchableOpacity>
                 </Card>
