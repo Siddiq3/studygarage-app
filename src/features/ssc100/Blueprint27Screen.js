@@ -10,7 +10,7 @@ import { loadFile } from "./ssc100Store";
 const total = (c) => (c.marks || 0) + (c.choice || 0);
 const marksText = (c) => [c.marks ? `${c.marks} marks` : null, c.choice ? `(${c.choice}) choice` : null].filter(Boolean).join(" + ");
 
-function ChapterRow({ chapter, max }) {
+function ChapterRow({ chapter, max, count, onPractise }) {
   if (chapter.skip) {
     return (
       <View className="min-h-[44px] flex-row items-center justify-between border-b border-sg-border py-2.5">
@@ -41,6 +41,14 @@ function ChapterRow({ chapter, max }) {
         <View className="h-2 bg-[#F2B632]" style={{ width: `${((chapter.choice || 0) / max) * 100}%` }} />
       </View>
       {chapter.note ? <Text className="mt-1 text-[13px] font-sg-medium text-sg-muted">{chapter.note}</Text> : null}
+      {count ? (
+        <Pressable onPress={onPractise} accessibilityRole="button" className="mt-1.5 min-h-[40px] flex-row items-center self-start">
+          <Ionicons name="create-outline" size={17} color="#0F6E78" />
+          <Text className="ml-1.5 text-[14px] font-sg-bold text-[#0F6E78]">
+            Practise {count} model paper {count === 1 ? "question" : "questions"}
+          </Text>
+        </Pressable>
+      ) : null}
     </View>
   );
 }
@@ -49,12 +57,17 @@ export default function Blueprint27Screen({ navigation }) {
   const [data, setData] = useState(null);
   const [failed, setFailed] = useState(false);
   const [picked, setPicked] = useState(0);
+  const [questions, setQuestions] = useState({});
 
   const load = () => {
     setFailed(false);
     loadFile("blueprint27.json").then(setData).catch(() => setFailed(true));
   };
   useEffect(load, []);
+  // Optional: without it the blueprint still shows, just without the practise links.
+  useEffect(() => {
+    loadFile("mp27-questions.json").then((d) => setQuestions(d.subjects || {})).catch(() => {});
+  }, []);
 
   if (!data) {
     return (
@@ -77,6 +90,7 @@ export default function Blueprint27Screen({ navigation }) {
   const subject = data.subjects[picked];
   const chapters = subject.groups.flatMap((g) => g.chapters);
   const max = Math.max(...chapters.map(total), 1);
+  const countFor = (name) => (questions[subject.id] || []).filter((q) => q.chapter === name).length;
   const top = chapters.filter((c) => total(c) > 0).sort((a, b) => total(b) - total(a)).slice(0, 3);
 
   return (
@@ -138,7 +152,13 @@ export default function Blueprint27Screen({ navigation }) {
           <Text className="mb-1.5 text-[18px] font-sg-display text-sg-text">{g.name}</Text>
           <View className="rounded-[14px] border border-sg-border bg-white px-3.5">
             {g.chapters.map((c) => (
-              <ChapterRow key={c.name} chapter={c} max={max} />
+              <ChapterRow
+                key={c.name}
+                chapter={c}
+                max={max}
+                count={countFor(c.name)}
+                onPractise={() => navigation.navigate("ModelPaperQuestions", { subject: subject.id, chapter: c.name, te: c.te })}
+              />
             ))}
           </View>
         </View>
