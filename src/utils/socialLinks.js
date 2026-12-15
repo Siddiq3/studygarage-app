@@ -4,7 +4,7 @@ import { QUIZ_DATA_BASE_URL } from './quizDataUrl';
 // Edit QuizData/quizdata/links.json to change these without an app update; these are only the offline fallback.
 const FALLBACK_LINKS = {
   instagram: 'https://www.instagram.com/studygarage13',
-  youtube: 'https://www.youtube.com/@rx100-k1d',
+  youtube: 'https://www.youtube.com/@Studygarage13',
   linkedin: 'https://www.linkedin.com/in/siddiq-kolimi-a371a9192/',
   telegram: 'https://t.me/studygarageapp',
   whatsappChannel: 'https://www.whatsapp.com/channel/0029VaAYOji89inaJs4Jhq3U',
