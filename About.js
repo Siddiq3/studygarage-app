@@ -49,7 +49,7 @@ const About = ({ navigation }) => {
                 <Card style={{ padding: 30, margin: 20, backgroundColor: '#1C7C55' }}>
                     <AntDesign name="instagram" size={26} color="black" />
                     <TouchableOpacity color='#1D2A24' title='Follow us on Instagram' onPress={() =>
-                        Linking.openURL(`https://www.instagram.com/siddiqkolimi/`)}>
+                        Linking.openURL(`https://www.instagram.com/studygarage13/`)}>
 
                         <Text style={{ textAlign: 'center', fontSize: 25 }}> Follow us on Instagram</Text>
                     </TouchableOpacity>
