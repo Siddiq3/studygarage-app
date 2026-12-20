@@ -89,7 +89,17 @@ export default function MockTestScreen({ navigation, route }) {
     const timeTaken = Math.min(Date.now() - startedAt.current, paper.minutes * 60000);
     setResult({ ...scored, timeTaken });
     setPhase("done");
-    recordJobQuiz(examId, { kind: "mock", testId, score: scored.score, max: scored.max, correct: scored.correct, incorrect: scored.wrong, skipped: scored.skipped });
+    recordJobQuiz(examId, {
+      kind: "mock",
+      testId,
+      score: scored.score,
+      max: scored.max,
+      correct: scored.correct,
+      incorrect: scored.wrong,
+      skipped: scored.skipped,
+      // Per-topic results feed the strengths and weak topics report.
+      topics: scored.chapters.map(({ subject, chapter, correct, total }) => ({ subject, chapter, correct, total })),
+    });
   };
   const finishRef = useRef(finish);
   finishRef.current = finish;
