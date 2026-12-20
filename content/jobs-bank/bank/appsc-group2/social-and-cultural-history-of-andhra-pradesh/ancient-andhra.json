@@ -1,0 +1,90 @@
+[
+ {
+  "id": "APPSC2-HIS-ANC-001",
+  "name": "Social and Cultural History of Andhra Pradesh",
+  "subject": "Social and Cultural History of Andhra Pradesh",
+  "chapter": "Ancient Andhra",
+  "question": "Who is described as the most important ruler of the Satavahana dynasty?",
+  "correct_answer": "Gautamiputra Shri Satakarni",
+  "incorrect_answers": [
+   "Simuka",
+   "Kanishka",
+   "Pulakeshin II"
+  ],
+  "explanation": "Gautamiputra Shri Satakarni was the most important Satavahana ruler. Source: NCERT Class 6 History, Traders, Kings and Pilgrims.",
+  "difficulty": "easy",
+  "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Main Paper I, Section A",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSC2-HIS-ANC-002",
+  "name": "Social and Cultural History of Andhra Pradesh",
+  "subject": "Social and Cultural History of Andhra Pradesh",
+  "chapter": "Ancient Andhra",
+  "question": "The Satavahana rulers were known as lords of which route?",
+  "correct_answer": "Dakshinapatha",
+  "incorrect_answers": [
+   "Uttarapatha",
+   "The Silk Route",
+   "The Grand Trunk Road"
+  ],
+  "explanation": "Dakshinapatha means the route leading to the south. Source: NCERT Class 6 History, Traders, Kings and Pilgrims.",
+  "difficulty": "easy",
+  "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Main Paper I, Section A",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSC2-HIS-ANC-003",
+  "name": "Social and Cultural History of Andhra Pradesh",
+  "subject": "Social and Cultural History of Andhra Pradesh",
+  "chapter": "Ancient Andhra",
+  "question": "Gautamiputra Satakarni's achievements are recorded in the Nasik inscription of whom?",
+  "correct_answer": "His mother, Gautami Balashri",
+  "incorrect_answers": [
+   "His son, Vasishthiputra Pulumavi",
+   "His queen",
+   "The Kushana ruler Kanishka"
+  ],
+  "explanation": "The Nasik inscription was issued by his mother, Gautami Balashri. Source: Central Bureau of Communication, Government of India, page on the Satavahanas.",
+  "difficulty": "medium",
+  "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Main Paper I, Section A",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSC2-HIS-ANC-004",
+  "name": "Social and Cultural History of Andhra Pradesh",
+  "subject": "Social and Cultural History of Andhra Pradesh",
+  "chapter": "Ancient Andhra",
+  "question": "Many Satavahana rulers added which name to their own, as in Gautamiputra?",
+  "correct_answer": "Their mother's name",
+  "incorrect_answers": [
+   "Their father's name",
+   "Their capital's name",
+   "Their family deity's name"
+  ],
+  "explanation": "Gautamiputra means son of Gautami. Nearly all his successors used their mother's name in the same way. Source: Central Bureau of Communication, Government of India, page on the Satavahanas.",
+  "difficulty": "medium",
+  "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Main Paper I, Section A",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ }
+]

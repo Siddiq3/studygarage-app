@@ -1,0 +1,112 @@
+[
+ {
+  "id": "APPSC2-GEO-APG-001",
+  "name": "Geography",
+  "subject": "Geography",
+  "chapter": "Geography of Andhra Pradesh",
+  "question": "Kolleru Lake lies between the deltas of which two rivers?",
+  "correct_answer": "Krishna and Godavari",
+  "incorrect_answers": [
+   "Godavari and Mahanadi",
+   "Krishna and Penna",
+   "Penna and Kaveri"
+  ],
+  "explanation": "Kolleru is located between the deltas of the Krishna and Godavari. Source: Andhra Pradesh Forest Department, Kolleru.",
+  "difficulty": "easy",
+  "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Screening Test, Geography",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSC2-GEO-APG-002",
+  "name": "Geography",
+  "subject": "Geography",
+  "chapter": "Geography of Andhra Pradesh",
+  "question": "Which bird is the indicator species of Kolleru Lake?",
+  "correct_answer": "Grey pelican",
+  "incorrect_answers": [
+   "Greater flamingo",
+   "Siberian crane",
+   "Great Indian bustard"
+  ],
+  "explanation": "The grey pelican is listed as Kolleru's indicator species. Source: Andhra Pradesh Forest Department, Kolleru.",
+  "difficulty": "medium",
+  "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Screening Test, Geography",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSC2-GEO-APG-003",
+  "name": "Geography",
+  "subject": "Geography",
+  "chapter": "Geography of Andhra Pradesh",
+  "question": "What is the state animal of Andhra Pradesh?",
+  "correct_answer": "Blackbuck (Krishna Jinka)",
+  "incorrect_answers": [
+   "Spotted deer",
+   "Tiger",
+   "Asian elephant"
+  ],
+  "explanation": "The blackbuck is Andhra Pradesh's state animal. Source: Andhra Pradesh Forest Department, State symbols.",
+  "difficulty": "easy",
+  "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Screening Test, Geography",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSC2-GEO-APG-004",
+  "name": "Geography",
+  "subject": "Geography",
+  "chapter": "Geography of Andhra Pradesh",
+  "question": "What is the state bird of Andhra Pradesh?",
+  "correct_answer": "Rose-ringed parakeet (Rama Chiluka)",
+  "incorrect_answers": [
+   "Indian roller (Palapitta)",
+   "Indian peafowl",
+   "Common myna"
+  ],
+  "explanation": "The rose-ringed parakeet is Andhra Pradesh's state bird. The Indian roller is Telangana's. Source: Andhra Pradesh Forest Department, State symbols.",
+  "difficulty": "easy",
+  "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Screening Test, Geography",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSC2-GEO-APG-005",
+  "name": "Geography",
+  "subject": "Geography",
+  "chapter": "Geography of Andhra Pradesh",
+  "question": "What is the state tree of Andhra Pradesh?",
+  "correct_answer": "Neem (Vepa Chettu)",
+  "incorrect_answers": [
+   "Jammi Chettu",
+   "Banyan",
+   "Teak"
+  ],
+  "explanation": "Neem is Andhra Pradesh's state tree. Jammi Chettu is Telangana's. Source: Andhra Pradesh Forest Department, State symbols.",
+  "difficulty": "easy",
+  "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Screening Test, Geography",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ }
+]

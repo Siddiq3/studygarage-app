@@ -518,5 +518,79 @@
    "reviewed_by": null,
    "reviewed_on": null
   }
+ },
+ {
+  "id": "SSCCGL-GIR-SER-021",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Series",
+  "question": "What comes next in the series: 4, 6, 9, 13.5, ?",
+  "correct_answer": "20.25",
+  "incorrect_answers": [
+   "18",
+   "20",
+   "17.5"
+  ],
+  "explanation": "Each term is 1.5 times the one before: 13.5 × 1.5 = 20.25.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "13.5*1.5",
+   "expected": 20.25
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-SER-022",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Series",
+  "question": "What comes next in the letter series: A, C, F, J, O, ?",
+  "correct_answer": "U",
+  "incorrect_answers": [
+   "T",
+   "V",
+   "S"
+  ],
+  "explanation": "The gaps grow by one each time: +2, +3, +4, +5, so next is +6. O is letter 15, and 15 + 6 = 21, which is U.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "ord('O')+6==ord('U')",
+   "expected": true
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-SER-023",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Series",
+  "question": "Find the wrong number in the series: 2, 5, 10, 17, 26, 38, 50",
+  "correct_answer": "38",
+  "incorrect_answers": [
+   "26",
+   "17",
+   "50"
+  ],
+  "explanation": "The terms are n² + 1: 2, 5, 10, 17, 26, 37, 50. So 38 should be 37.",
+  "difficulty": "hard",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
  }
 ]

@@ -1,0 +1,210 @@
+[
+ {
+  "id": "SSCCGL-QA-AVG-001",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Averages",
+  "question": "What is the average of the first 10 natural numbers?",
+  "correct_answer": "5.5",
+  "incorrect_answers": [
+   "5",
+   "6",
+   "10"
+  ],
+  "explanation": "Sum = 10 × 11 ÷ 2 = 55. Average = 55 ÷ 10 = 5.5.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(1+10)/2",
+   "expected": 5.5
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-AVG-002",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Averages",
+  "question": "The average of 5 numbers is 24. If one number is removed, the average becomes 22. Which number was removed?",
+  "correct_answer": "32",
+  "incorrect_answers": [
+   "24",
+   "26",
+   "30"
+  ],
+  "explanation": "Total of 5 = 120 and total of 4 = 88, so the removed number is 32.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "5*24-4*22",
+   "expected": 32
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-AVG-003",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Averages",
+  "question": "The average weight of 8 students is 45 kg. A new student joins and the average rises by 1 kg. What is the new student's weight?",
+  "correct_answer": "54 kg",
+  "incorrect_answers": [
+   "46 kg",
+   "53 kg",
+   "55 kg"
+  ],
+  "explanation": "New total = 9 × 46 = 414 and old total = 360, so the new student weighs 54 kg.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "9*46-8*45",
+   "expected": 54
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-AVG-004",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Averages",
+  "question": "A batsman scores 80 in his 11th innings and his average rises by 3. What is his average after 11 innings?",
+  "correct_answer": "50",
+  "incorrect_answers": [
+   "47",
+   "53",
+   "45"
+  ],
+  "explanation": "Let the old average be x. 10x + 80 = 11(x + 3), so x = 47 and the new average is 50.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "80-11*3+3",
+   "expected": 50
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-AVG-005",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Averages",
+  "question": "What is the average of all even numbers from 2 to 40?",
+  "correct_answer": "21",
+  "incorrect_answers": [
+   "20",
+   "22",
+   "19"
+  ],
+  "explanation": "In an evenly spaced list, average = (first + last) ÷ 2 = (2 + 40) ÷ 2 = 21.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(2+40)/2",
+   "expected": 21
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-AVG-006",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Averages",
+  "question": "A car travels to a town at 40 km/h and returns at 60 km/h. What is its average speed for the whole trip?",
+  "correct_answer": "48 km/h",
+  "incorrect_answers": [
+   "50 km/h",
+   "45 km/h",
+   "52 km/h"
+  ],
+  "explanation": "For equal distances, average speed = 2 × 40 × 60 ÷ (40 + 60) = 48 km/h.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "2*40*60/(40+60)",
+   "expected": 48
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-AVG-007",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Averages",
+  "question": "The average of 3 numbers is 28. The first is twice the second and the second is twice the third. What is the first number?",
+  "correct_answer": "48",
+  "incorrect_answers": [
+   "24",
+   "36",
+   "56"
+  ],
+  "explanation": "The total is 3 × 28 = 84. If the third is x, then 4x + 2x + x = 84, so x = 12 and the first is 4 × 12 = 48.",
+  "difficulty": "hard",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "3*28/7*4",
+   "expected": 48
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-AVG-008",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Averages",
+  "question": "The average marks of 30 boys is 60 and of 20 girls is 70. What is the class average?",
+  "correct_answer": "64",
+  "incorrect_answers": [
+   "65",
+   "66",
+   "62"
+  ],
+  "explanation": "(30 × 60 + 20 × 70) ÷ 50 = 3,200 ÷ 50 = 64.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(30*60+20*70)/50",
+   "expected": 64
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ }
+]

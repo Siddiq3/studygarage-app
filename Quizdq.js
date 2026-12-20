@@ -176,7 +176,8 @@ const Quizques = ({ navigation, route }) => {
   const wrongShakeX = useSharedValue(0);
   const wrongPulse = useSharedValue(1);
 
-  const { stateBoard, classValue, subject, chapter, chapterSlug, chapterFile, jobExamId } =
+  // recordAs: the goal to save the result under when it differs from the exam whose questions are used.
+  const { stateBoard, classValue, subject, chapter, chapterSlug, chapterFile, jobExamId, recordAs } =
     route.params;
   const chapterLabel = chapter || chapterSlug || chapterFile || "";
   const { totalScore, addCoins } = useQuizContext();
@@ -341,7 +342,7 @@ const Quizques = ({ navigation, route }) => {
     clearPostCorrectCountdownTimeout();
     clearSeenPersistTimeout();
     if (jobExamId) {
-      recordJobQuiz(jobExamId, {
+      recordJobQuiz(recordAs || jobExamId, {
         subject,
         chapter: chapterLabel,
         correct: correctQuestionsRef.current,
@@ -361,6 +362,7 @@ const Quizques = ({ navigation, route }) => {
     flushSeenIds,
     chapterLabel,
     jobExamId,
+    recordAs,
     subject,
   ]);
 

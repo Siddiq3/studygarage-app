@@ -1,0 +1,184 @@
+[
+ {
+  "id": "SSCCGL-QA-GMT-001",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Geometry",
+  "question": "What is each interior angle of a regular hexagon?",
+  "correct_answer": "120°",
+  "incorrect_answers": [
+   "108°",
+   "135°",
+   "60°"
+  ],
+  "explanation": "Sum of interior angles = (6 − 2) × 180° = 720°. Each = 720° ÷ 6 = 120°.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(6-2)*180/6",
+   "expected": 120
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-GMT-002",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Geometry",
+  "question": "What is the sum of the interior angles of an octagon?",
+  "correct_answer": "1080°",
+  "incorrect_answers": [
+   "1440°",
+   "900°",
+   "720°"
+  ],
+  "explanation": "(n − 2) × 180° = 6 × 180° = 1080°.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(8-2)*180",
+   "expected": 1080
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-GMT-003",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Geometry",
+  "question": "The angles of a triangle are in the ratio 2 : 3 : 4. What is the largest angle?",
+  "correct_answer": "80°",
+  "incorrect_answers": [
+   "60°",
+   "90°",
+   "40°"
+  ],
+  "explanation": "The parts add to 9, so each part is 20°. The largest is 4 × 20° = 80°.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "180*4/9",
+   "expected": 80
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-GMT-004",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Geometry",
+  "question": "A right-angled triangle has legs 9 cm and 12 cm. How long is the hypotenuse?",
+  "correct_answer": "15 cm",
+  "incorrect_answers": [
+   "21 cm",
+   "13 cm",
+   "17 cm"
+  ],
+  "explanation": "By Pythagoras, √(81 + 144) = √225 = 15 cm.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(9**2+12**2)**0.5",
+   "expected": 15
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-GMT-005",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Geometry",
+  "question": "A chord 16 cm long is in a circle of radius 10 cm. How far is the chord from the centre?",
+  "correct_answer": "6 cm",
+  "incorrect_answers": [
+   "8 cm",
+   "4 cm",
+   "12 cm"
+  ],
+  "explanation": "The perpendicular from the centre halves the chord: √(10² − 8²) = √36 = 6 cm.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(10**2-8**2)**0.5",
+   "expected": 6
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-GMT-006",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Geometry",
+  "question": "Each exterior angle of a regular polygon is 24°. How many sides does it have?",
+  "correct_answer": "15",
+  "incorrect_answers": [
+   "12",
+   "18",
+   "24"
+  ],
+  "explanation": "Exterior angles add to 360°, so 360 ÷ 24 = 15 sides.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "360/24",
+   "expected": 15
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-GMT-007",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Geometry",
+  "question": "A point is 13 cm from the centre of a circle of radius 5 cm. How long is the tangent from the point to the circle?",
+  "correct_answer": "12 cm",
+  "incorrect_answers": [
+   "8 cm",
+   "18 cm",
+   "10 cm"
+  ],
+  "explanation": "The tangent is at right angles to the radius: √(13² − 5²) = √144 = 12 cm.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(13**2-5**2)**0.5",
+   "expected": 12
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ }
+]

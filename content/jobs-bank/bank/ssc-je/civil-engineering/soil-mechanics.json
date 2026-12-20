@@ -1,0 +1,132 @@
+[
+ {
+  "id": "SSCJE-CE-SOI-001",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Soil Mechanics",
+  "question": "A soil has a void ratio of 0.6. What is its porosity?",
+  "correct_answer": "0.375",
+  "incorrect_answers": [
+   "0.6",
+   "0.4",
+   "1.6"
+  ],
+  "explanation": "n = e ÷ (1 + e) = 0.6 ÷ 1.6 = 0.375.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "0.6/(1+0.6)",
+   "expected": 0.375
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCJE-CE-SOI-002",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Soil Mechanics",
+  "question": "A soil sample has 20 g of water and 100 g of dry soil. What is its water content?",
+  "correct_answer": "20%",
+  "incorrect_answers": [
+   "16.7%",
+   "25%",
+   "80%"
+  ],
+  "explanation": "Water content = mass of water ÷ mass of dry soil × 100 = 20%.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "20/100*100",
+   "expected": 20
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCJE-CE-SOI-003",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Soil Mechanics",
+  "question": "A soil sample of 1000 cm³ has a mass of 1800 g. What is its bulk density?",
+  "correct_answer": "1.8 g/cm³",
+  "incorrect_answers": [
+   "0.56 g/cm³",
+   "18 g/cm³",
+   "1.0 g/cm³"
+  ],
+  "explanation": "Bulk density = 1800 ÷ 1000 = 1.8 g/cm³.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "1800/1000",
+   "expected": 1.8
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCJE-CE-SOI-004",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Soil Mechanics",
+  "question": "A soil has a bulk density of 2.0 g/cm³ and a water content of 25%. What is its dry density?",
+  "correct_answer": "1.6 g/cm³",
+  "incorrect_answers": [
+   "1.5 g/cm³",
+   "2.5 g/cm³",
+   "1.75 g/cm³"
+  ],
+  "explanation": "Dry density = bulk density ÷ (1 + w) = 2.0 ÷ 1.25 = 1.6 g/cm³.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "2.0/1.25",
+   "expected": 1.6
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCJE-CE-SOI-005",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Soil Mechanics",
+  "question": "A fully saturated soil has a water content of 0.2 and a specific gravity of 2.7. What is its void ratio?",
+  "correct_answer": "0.54",
+  "incorrect_answers": [
+   "0.2",
+   "2.7",
+   "0.074"
+  ],
+  "explanation": "Se = wG, and S = 1, so e = 0.2 × 2.7 = 0.54.",
+  "difficulty": "hard",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "0.2*2.7/1",
+   "expected": 0.54
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ }
+]

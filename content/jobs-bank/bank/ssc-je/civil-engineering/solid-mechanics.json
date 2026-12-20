@@ -1,0 +1,128 @@
+[
+ {
+  "id": "SSCJE-CE-SOL-001",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Solid Mechanics",
+  "question": "A 10 kN load acts on a cross-section of 100 mm². What is the stress?",
+  "correct_answer": "100 N/mm²",
+  "incorrect_answers": [
+   "10 N/mm²",
+   "1000 N/mm²",
+   "0.1 N/mm²"
+  ],
+  "explanation": "Stress = 10000 N ÷ 100 mm² = 100 N/mm².",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "10000/100",
+   "expected": 100
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCJE-CE-SOL-002",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Solid Mechanics",
+  "question": "A 2 m bar stretches by 1 mm. What is the strain?",
+  "correct_answer": "0.0005",
+  "incorrect_answers": [
+   "0.5",
+   "0.002",
+   "2"
+  ],
+  "explanation": "Strain = 1 mm ÷ 2000 mm = 0.0005.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "1/2000",
+   "expected": 0.0005
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCJE-CE-SOL-003",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Solid Mechanics",
+  "question": "A material has a stress of 200 N/mm² at a strain of 0.001. What is its Young's modulus?",
+  "correct_answer": "200,000 N/mm²",
+  "incorrect_answers": [
+   "200 N/mm²",
+   "0.2 N/mm²",
+   "20,000 N/mm²"
+  ],
+  "explanation": "E = stress ÷ strain = 200 ÷ 0.001 = 200,000 N/mm².",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "200/0.001",
+   "expected": 200000
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCJE-CE-SOL-004",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Solid Mechanics",
+  "question": "Within the elastic limit, how are stress and strain related?",
+  "correct_answer": "Stress is proportional to strain",
+  "incorrect_answers": [
+   "Stress is inversely proportional to strain",
+   "Stress does not depend on strain",
+   "Strain is proportional to the square of stress"
+  ],
+  "explanation": "This is Hooke's law. Source: NCERT Class 11 Physics, Mechanical Properties of Solids.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCJE-CE-SOL-005",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Solid Mechanics",
+  "question": "A bar has a lateral strain of 0.0003 and a longitudinal strain of 0.001. What is Poisson's ratio?",
+  "correct_answer": "0.3",
+  "incorrect_answers": [
+   "3.3",
+   "0.03",
+   "0.0003"
+  ],
+  "explanation": "Poisson's ratio = lateral strain ÷ longitudinal strain = 0.3.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "0.0003/0.001",
+   "expected": 0.3
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ }
+]

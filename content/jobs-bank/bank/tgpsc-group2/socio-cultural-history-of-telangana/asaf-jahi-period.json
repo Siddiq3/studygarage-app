@@ -1,0 +1,90 @@
+[
+ {
+  "id": "TGPSC2-HIS-ASF-001",
+  "name": "Socio-Cultural History of Telangana",
+  "subject": "Socio-Cultural History of Telangana",
+  "chapter": "Asaf Jahi period",
+  "question": "Osmania University was set up by a firman of which Nizam of Hyderabad?",
+  "correct_answer": "Mir Osman Ali Khan, the seventh Nizam",
+  "incorrect_answers": [
+   "Nizam-ul-Mulk Asaf Jah I",
+   "Mir Mahbub Ali Khan, the sixth Nizam",
+   "Sikandar Jah, the third Nizam"
+  ],
+  "explanation": "The firman was issued in 1917 by Nawab Osman Ali Khan, the seventh Nizam. Source: Osmania University, Origin and History.",
+  "difficulty": "easy",
+  "syllabus_ref": "TSPSC Group II syllabus, Notification 28/2022, Paper II, Section I, items 4 and 5",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "TGPSC2-HIS-ASF-002",
+  "name": "Socio-Cultural History of Telangana",
+  "subject": "Socio-Cultural History of Telangana",
+  "chapter": "Asaf Jahi period",
+  "question": "What was Osmania University's first medium of instruction?",
+  "correct_answer": "Urdu",
+  "incorrect_answers": [
+   "English",
+   "Telugu",
+   "Persian"
+  ],
+  "explanation": "Osmania University began teaching in Urdu. Source: Osmania University, Origin and History.",
+  "difficulty": "medium",
+  "syllabus_ref": "TSPSC Group II syllabus, Notification 28/2022, Paper II, Section I, items 4 and 5",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "TGPSC2-HIS-ASF-003",
+  "name": "Socio-Cultural History of Telangana",
+  "subject": "Socio-Cultural History of Telangana",
+  "chapter": "Asaf Jahi period",
+  "question": "Which paramilitary force did the Nizam set against the people of Hyderabad State before 1948?",
+  "correct_answer": "The Razakars",
+  "incorrect_answers": [
+   "The Azad Hind Fauj",
+   "The Khudai Khidmatgars",
+   "The Madras Regiment"
+  ],
+  "explanation": "The Nizam unleashed a paramilitary force known as the Razakars. Source: NCERT Class 12 Politics in India since Independence, Challenges of Nation Building.",
+  "difficulty": "easy",
+  "syllabus_ref": "TSPSC Group II syllabus, Notification 28/2022, Paper II, Section I, items 4 and 5",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "TGPSC2-HIS-ASF-004",
+  "name": "Socio-Cultural History of Telangana",
+  "subject": "Socio-Cultural History of Telangana",
+  "chapter": "Asaf Jahi period",
+  "question": "When did the Indian army move into Hyderabad State, leading to the Nizam's surrender?",
+  "correct_answer": "September 1948",
+  "incorrect_answers": [
+   "August 1947",
+   "January 1950",
+   "November 1956"
+  ],
+  "explanation": "The army moved in in September 1948, and after a few days of fighting the Nizam surrendered. Source: NCERT Class 12 Politics in India since Independence, Challenges of Nation Building.",
+  "difficulty": "easy",
+  "syllabus_ref": "TSPSC Group II syllabus, Notification 28/2022, Paper II, Section I, items 4 and 5",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ }
+]

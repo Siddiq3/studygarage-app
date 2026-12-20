@@ -1,0 +1,112 @@
+[
+ {
+  "id": "APPSC2-HIS-MED-001",
+  "name": "Social and Cultural History of Andhra Pradesh",
+  "subject": "Social and Cultural History of Andhra Pradesh",
+  "chapter": "Andhradesa, 11th to 16th century",
+  "question": "Krishnadeva Raya wrote the Amuktamalyada, a work on statecraft, in which language?",
+  "correct_answer": "Telugu",
+  "incorrect_answers": [
+   "Kannada",
+   "Tamil",
+   "Persian"
+  ],
+  "explanation": "Krishnadeva Raya composed the Amuktamalyada in Telugu. Source: NCERT Class 12 Themes in Indian History Part II, An Imperial Capital: Vijayanagara.",
+  "difficulty": "easy",
+  "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Main Paper I, Section A",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSC2-HIS-MED-002",
+  "name": "Social and Cultural History of Andhra Pradesh",
+  "subject": "Social and Cultural History of Andhra Pradesh",
+  "chapter": "Andhradesa, 11th to 16th century",
+  "question": "Krishnadeva Raya of Vijayanagara belonged to which dynasty?",
+  "correct_answer": "Tuluva",
+  "incorrect_answers": [
+   "Sangama",
+   "Saluva",
+   "Aravidu"
+  ],
+  "explanation": "The Tuluvas replaced the Saluvas in 1503, and Krishnadeva Raya (1509 to 1529) was a Tuluva ruler. Source: NCERT Class 12 Themes in Indian History Part II, An Imperial Capital: Vijayanagara.",
+  "difficulty": "medium",
+  "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Main Paper I, Section A",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSC2-HIS-MED-003",
+  "name": "Social and Cultural History of Andhra Pradesh",
+  "subject": "Social and Cultural History of Andhra Pradesh",
+  "chapter": "Andhradesa, 11th to 16th century",
+  "question": "Who founded the Vijayanagara Empire in 1336?",
+  "correct_answer": "Harihara and Bukka",
+  "incorrect_answers": [
+   "Krishnadeva Raya and Rama Raya",
+   "Ganapati Deva and Rudrama Devi",
+   "Quli Qutb Shah and Ibrahim"
+  ],
+  "explanation": "The brothers Harihara and Bukka founded it in 1336. Source: NCERT Class 12 Themes in Indian History Part II, An Imperial Capital: Vijayanagara.",
+  "difficulty": "easy",
+  "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Main Paper I, Section A",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSC2-HIS-MED-004",
+  "name": "Social and Cultural History of Andhra Pradesh",
+  "subject": "Social and Cultural History of Andhra Pradesh",
+  "chapter": "Andhradesa, 11th to 16th century",
+  "question": "In which year was Vijayanagara's army defeated at the battle of Rakshasi-Tangadi, also called Talikota?",
+  "correct_answer": "1565",
+  "incorrect_answers": [
+   "1526",
+   "1509",
+   "1336"
+  ],
+  "explanation": "Rama Raya's army was defeated in 1565 by the combined armies of Bijapur, Ahmadnagar and Golconda. Source: NCERT Class 12 Themes in Indian History Part II, An Imperial Capital: Vijayanagara.",
+  "difficulty": "medium",
+  "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Main Paper I, Section A",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSC2-HIS-MED-005",
+  "name": "Social and Cultural History of Andhra Pradesh",
+  "subject": "Social and Cultural History of Andhra Pradesh",
+  "chapter": "Andhradesa, 11th to 16th century",
+  "question": "Hampi, the Vijayanagara capital, lies on the banks of which river?",
+  "correct_answer": "Tungabhadra",
+  "incorrect_answers": [
+   "Krishna",
+   "Godavari",
+   "Penna"
+  ],
+  "explanation": "Hampi is on the banks of the Tungabhadra. Source: NCERT Class 12 Themes in Indian History Part II, An Imperial Capital: Vijayanagara.",
+  "difficulty": "easy",
+  "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Main Paper I, Section A",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ }
+]

@@ -1,0 +1,224 @@
+[
+ {
+  "id": "SSCCGL-GIR-COD-001",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Coding and decoding",
+  "question": "In a code language, CAT is written as ECV. How is DOG written in that code?",
+  "correct_answer": "FQI",
+  "incorrect_answers": [
+   "GRJ",
+   "EPH",
+   "IQF"
+  ],
+  "explanation": "Each letter moves 2 places forward in the alphabet, so DOG becomes FQI.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "ord('F')-ord('D')==2 and ord('Q')-ord('O')==2 and ord('I')-ord('G')==2",
+   "expected": true
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-COD-002",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Coding and decoding",
+  "question": "In a code language, BOOK is written as CPPL. How is PEN written in that code?",
+  "correct_answer": "QFO",
+  "incorrect_answers": [
+   "RGP",
+   "PEN",
+   "OFQ"
+  ],
+  "explanation": "Each letter moves 1 places forward in the alphabet, so PEN becomes QFO.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "ord('Q')-ord('P')==1 and ord('F')-ord('E')==1 and ord('O')-ord('N')==1",
+   "expected": true
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-COD-003",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Coding and decoding",
+  "question": "In a code language, RAIN is written as UDLQ. How is SNOW written in that code?",
+  "correct_answer": "VQRZ",
+  "incorrect_answers": [
+   "WRSA",
+   "UPQY",
+   "ZRQV"
+  ],
+  "explanation": "Each letter moves 3 places forward in the alphabet, so SNOW becomes VQRZ.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "ord('V')-ord('S')==3 and ord('Q')-ord('N')==3 and ord('R')-ord('O')==3 and ord('Z')-ord('W')==3",
+   "expected": true
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-COD-004",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Coding and decoding",
+  "question": "In a code language, GOLD is written as TLOW. How is SILVER written?",
+  "correct_answer": "HROEVI",
+  "incorrect_answers": [
+   "IVEORH",
+   "TJMWFS",
+   "HROEVJ"
+  ],
+  "explanation": "Each letter is replaced by its opposite letter (A↔Z, B↔Y and so on). So SILVER becomes HROEVI.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "ord('S')+ord('H')==155 and ord('I')+ord('R')==155 and ord('L')+ord('O')==155 and ord('V')+ord('E')==155 and ord('E')+ord('V')==155 and ord('R')+ord('I')==155",
+   "expected": true
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-COD-005",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Coding and decoding",
+  "question": "In a code language, FAN is written as UZM. How is LAMP written?",
+  "correct_answer": "OZNK",
+  "incorrect_answers": [
+   "KNZO",
+   "MBNQ",
+   "OZNL"
+  ],
+  "explanation": "Each letter is replaced by its opposite letter (A↔Z, B↔Y and so on). So LAMP becomes OZNK.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "ord('L')+ord('O')==155 and ord('A')+ord('Z')==155 and ord('M')+ord('N')==155 and ord('P')+ord('K')==155",
+   "expected": true
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-COD-006",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Coding and decoding",
+  "question": "In a code, a word's value is the sum of its letter positions (A = 1, B = 2 and so on). What is the value of BAD?",
+  "correct_answer": "7",
+  "incorrect_answers": [
+   "6",
+   "8",
+   "214"
+  ],
+  "explanation": "B + A + D = 2 + 1 + 4 = 7.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "2+1+4",
+   "expected": 7
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-COD-007",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Coding and decoding",
+  "question": "In a code language, MANGO is written as OGNAM. How is APPLE written?",
+  "correct_answer": "ELPPA",
+  "incorrect_answers": [
+   "ELPAP",
+   "EPPLA",
+   "LEPPA"
+  ],
+  "explanation": "The word is written in reverse order, so APPLE becomes ELPPA.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-COD-008",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Coding and decoding",
+  "question": "If 'sky is blue' is coded as '4 7 2', 'blue is good' as '2 9 7' and 'sky looks good' as '4 5 9', what is the code for 'good'?",
+  "correct_answer": "9",
+  "incorrect_answers": [
+   "4",
+   "5",
+   "2"
+  ],
+  "explanation": "'good' is in sentences 2 and 3, and the only code they share is 9. So good = 9.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-COD-009",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Coding and decoding",
+  "question": "If 'pen book bag' is coded as 'la mi to', 'book bag desk' as 'mi to ra' and 'desk chair pen' as 'ra su la', what is the code for 'chair'?",
+  "correct_answer": "su",
+  "incorrect_answers": [
+   "ra",
+   "la",
+   "mi"
+  ],
+  "explanation": "desk = ra (common to sentences 2 and 3) and pen = la (common to 1 and 3). The only code left in sentence 3 is su, so chair = su.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ }
+]

@@ -1,0 +1,176 @@
+[
+ {
+  "id": "SSCCGL-GIR-SPO-001",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Space orientation",
+  "question": "Ravi walks 5 km north, turns right and walks 3 km, then turns right and walks 5 km. How far is he from where he started?",
+  "correct_answer": "3 km",
+  "incorrect_answers": [
+   "5 km",
+   "8 km",
+   "13 km"
+  ],
+  "explanation": "The two 5 km walks cancel out, leaving him 3 km east of the start.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "((5-5)**2+3**2)**0.5",
+   "expected": 3
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-SPO-002",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Space orientation",
+  "question": "Sita faces north, turns 90° clockwise, then turns 180°. Which way does she face now?",
+  "correct_answer": "West",
+  "incorrect_answers": [
+   "East",
+   "South",
+   "North"
+  ],
+  "explanation": "North turned 90° clockwise is east. East turned 180° is west.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-SPO-003",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Space orientation",
+  "question": "Arun walks 6 km east and then 8 km north. How far is he from his starting point?",
+  "correct_answer": "10 km",
+  "incorrect_answers": [
+   "14 km",
+   "2 km",
+   "12 km"
+  ],
+  "explanation": "√(6² + 8²) = √100 = 10 km.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(6**2+8**2)**0.5",
+   "expected": 10
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-SPO-004",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Space orientation",
+  "question": "A man faces south. He turns left, and then left again. Which way does he face now?",
+  "correct_answer": "North",
+  "incorrect_answers": [
+   "South",
+   "East",
+   "West"
+  ],
+  "explanation": "Left from south is east. Left from east is north.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-SPO-005",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Space orientation",
+  "question": "What is the angle between the hour and minute hands of a clock at 3:00?",
+  "correct_answer": "90°",
+  "incorrect_answers": [
+   "60°",
+   "120°",
+   "45°"
+  ],
+  "explanation": "Each hour mark is 30° apart, and the hands are 3 marks apart: 3 × 30° = 90°.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "3*30",
+   "expected": 90
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-SPO-006",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Space orientation",
+  "question": "What is the angle between the hour and minute hands of a clock at 4:20?",
+  "correct_answer": "10°",
+  "incorrect_answers": [
+   "0°",
+   "20°",
+   "30°"
+  ],
+  "explanation": "Hour hand: 4 × 30 + 20 × 0.5 = 130°. Minute hand: 20 × 6 = 120°. Difference = 10°.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(4*30+20*0.5)-20*6",
+   "expected": 10
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-SPO-007",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Space orientation",
+  "question": "A clock seen in a mirror shows 3:15. What is the actual time?",
+  "correct_answer": "8:45",
+  "incorrect_answers": [
+   "9:45",
+   "8:15",
+   "9:15"
+  ],
+  "explanation": "Actual time = 11:60 − 3:15 = 8:45.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "11*60+60-(3*60+15)",
+   "expected": 525
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ }
+]

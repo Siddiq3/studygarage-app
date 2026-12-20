@@ -1,0 +1,132 @@
+[
+ {
+  "id": "SSCJE-ME-EMC-001",
+  "name": "Mechanical Engineering",
+  "subject": "Mechanical Engineering",
+  "chapter": "Engineering Mechanics",
+  "question": "A car speeds up from rest to 20 m/s in 5 s. What is its acceleration?",
+  "correct_answer": "4 m/s²",
+  "incorrect_answers": [
+   "100 m/s²",
+   "0.25 m/s²",
+   "15 m/s²"
+  ],
+  "explanation": "a = (20 − 0) ÷ 5 = 4 m/s².",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.2",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(20-0)/5",
+   "expected": 4
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCJE-ME-EMC-002",
+  "name": "Mechanical Engineering",
+  "subject": "Mechanical Engineering",
+  "chapter": "Engineering Mechanics",
+  "question": "A body starts from rest with an acceleration of 2 m/s². How far does it go in 10 s?",
+  "correct_answer": "100 m",
+  "incorrect_answers": [
+   "20 m",
+   "200 m",
+   "50 m"
+  ],
+  "explanation": "s = ½at² = ½ × 2 × 100 = 100 m.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.2",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "0.5*2*10**2",
+   "expected": 100
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCJE-ME-EMC-003",
+  "name": "Mechanical Engineering",
+  "subject": "Mechanical Engineering",
+  "chapter": "Engineering Mechanics",
+  "question": "What is the kinetic energy of a 2 kg body moving at 10 m/s?",
+  "correct_answer": "100 J",
+  "incorrect_answers": [
+   "20 J",
+   "200 J",
+   "10 J"
+  ],
+  "explanation": "KE = ½mv² = ½ × 2 × 100 = 100 J.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.2",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "0.5*2*10**2",
+   "expected": 100.0
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCJE-ME-EMC-004",
+  "name": "Mechanical Engineering",
+  "subject": "Mechanical Engineering",
+  "chapter": "Engineering Mechanics",
+  "question": "A 50 N force moves a body 4 m in the direction of the force. How much work is done?",
+  "correct_answer": "200 J",
+  "incorrect_answers": [
+   "12.5 J",
+   "54 J",
+   "46 J"
+  ],
+  "explanation": "Work = force × distance = 50 × 4 = 200 J.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.2",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "50*4",
+   "expected": 200
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCJE-ME-EMC-005",
+  "name": "Mechanical Engineering",
+  "subject": "Mechanical Engineering",
+  "chapter": "Engineering Mechanics",
+  "question": "What is the momentum of a 5 kg body moving at 3 m/s?",
+  "correct_answer": "15 kg·m/s",
+  "incorrect_answers": [
+   "1.67 kg·m/s",
+   "8 kg·m/s",
+   "45 kg·m/s"
+  ],
+  "explanation": "p = mv = 5 × 3 = 15 kg·m/s.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.2",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "5*3",
+   "expected": 15
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ }
+]

@@ -1,0 +1,156 @@
+[
+ {
+  "id": "SSCCGL-GA-HIS-001",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "History and culture",
+  "question": "In which year did the First War of Independence (Revolt of 1857) begin?",
+  "correct_answer": "1857",
+  "incorrect_answers": [
+   "1757",
+   "1885",
+   "1905"
+  ],
+  "explanation": "The revolt began in Meerut in May 1857. Source: NCERT Class 8 History, Our Pasts III, 'When People Rebel'.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GA-HIS-002",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "History and culture",
+  "question": "Who founded the Maurya Empire?",
+  "correct_answer": "Chandragupta Maurya",
+  "incorrect_answers": [
+   "Ashoka",
+   "Bindusara",
+   "Samudragupta"
+  ],
+  "explanation": "Chandragupta Maurya founded it around 321 BCE. Ashoka was his grandson. Source: NCERT Class 6 History, Our Pasts I, 'Ashoka, the emperor who gave up war'.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GA-HIS-003",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "History and culture",
+  "question": "In which year was the Indian National Congress founded?",
+  "correct_answer": "1885",
+  "incorrect_answers": [
+   "1857",
+   "1905",
+   "1920"
+  ],
+  "explanation": "It was founded in December 1885 in Bombay. Source: NCERT Class 8 History, Our Pasts III, 'The Making of the National Movement'.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GA-HIS-004",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "History and culture",
+  "question": "The Battle of Plassey in 1757 was fought between the British and whom?",
+  "correct_answer": "Siraj-ud-Daulah",
+  "incorrect_answers": [
+   "Tipu Sultan",
+   "Hyder Ali",
+   "Bahadur Shah Zafar"
+  ],
+  "explanation": "Robert Clive defeated Siraj-ud-Daulah, the Nawab of Bengal, at Plassey. Source: NCERT Class 8 History, Our Pasts III, 'From Trade to Territory'.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GA-HIS-005",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "History and culture",
+  "question": "Which movement did Mahatma Gandhi launch in 1942?",
+  "correct_answer": "Quit India Movement",
+  "incorrect_answers": [
+   "Non-Cooperation Movement",
+   "Civil Disobedience Movement",
+   "Khilafat Movement"
+  ],
+  "explanation": "The Quit India Movement began on 8 August 1942. Source: NCERT Class 8 History, Our Pasts III, 'The Making of the National Movement'.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GA-HIS-006",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "History and culture",
+  "question": "Who led the Dandi March in 1930?",
+  "correct_answer": "Mahatma Gandhi",
+  "incorrect_answers": [
+   "Jawaharlal Nehru",
+   "Subhas Chandra Bose",
+   "Bal Gangadhar Tilak"
+  ],
+  "explanation": "Gandhi walked from Sabarmati to Dandi to break the salt law. Source: NCERT Class 10 History, India and the Contemporary World II, 'Nationalism in India'.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GA-HIS-007",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "History and culture",
+  "question": "In which year did Mahatma Gandhi return to India from South Africa?",
+  "correct_answer": "1915",
+  "incorrect_answers": [
+   "1910",
+   "1917",
+   "1920"
+  ],
+  "explanation": "He returned to India in January 1915. Source: NCERT Class 10 History, India and the Contemporary World II, 'Nationalism in India'.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ }
+]

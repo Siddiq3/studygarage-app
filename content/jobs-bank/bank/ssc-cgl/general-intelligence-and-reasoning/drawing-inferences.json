@@ -1,0 +1,134 @@
+[
+ {
+  "id": "SSCCGL-GIR-INF-001",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Drawing inferences",
+  "question": "Statements: All roses are flowers. All flowers are plants. Which conclusion follows?",
+  "correct_answer": "All roses are plants",
+  "incorrect_answers": [
+   "All plants are roses",
+   "No rose is a plant",
+   "Some plants are not flowers"
+  ],
+  "explanation": "Roses are inside flowers, which are inside plants, so every rose is a plant. Nothing tells us about plants that are not flowers.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-INF-002",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Drawing inferences",
+  "question": "Statements: All pens are books. Some books are bags. Which conclusion definitely follows?",
+  "correct_answer": "Some books are pens",
+  "incorrect_answers": [
+   "Some pens are bags",
+   "All bags are books",
+   "No pen is a bag"
+  ],
+  "explanation": "Since all pens are books, some books are pens. The statements say nothing certain about pens and bags.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-INF-003",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Drawing inferences",
+  "question": "Statements: No cat is a dog. All dogs are animals. Which conclusion follows?",
+  "correct_answer": "Some animals are not cats",
+  "incorrect_answers": [
+   "No cat is an animal",
+   "All animals are dogs",
+   "Some cats are dogs"
+  ],
+  "explanation": "The dogs are animals that are not cats, so some animals are not cats.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-INF-004",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Drawing inferences",
+  "question": "Statement: Only those who passed the test can join the course. Ravi joined the course. Which conclusion follows?",
+  "correct_answer": "Ravi passed the test",
+  "incorrect_answers": [
+   "Ravi failed the test",
+   "Everyone who passed joined the course",
+   "The course is full"
+  ],
+  "explanation": "Only people who passed can join, so Ravi must have passed.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-INF-005",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Drawing inferences",
+  "question": "Statements: Some teachers are singers. All singers are dancers. Which conclusion follows?",
+  "correct_answer": "Some teachers are dancers",
+  "incorrect_answers": [
+   "All teachers are dancers",
+   "No teacher is a dancer",
+   "Some dancers are not singers"
+  ],
+  "explanation": "The teachers who are singers are also dancers. Nothing says some dancers are not singers.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-INF-006",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Drawing inferences",
+  "question": "Statement: If it rains, the match is cancelled. The match was not cancelled. Which conclusion follows?",
+  "correct_answer": "It did not rain",
+  "incorrect_answers": [
+   "It rained",
+   "It may have rained",
+   "The match was postponed"
+  ],
+  "explanation": "Rain always cancels the match, so if the match went ahead, it did not rain.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ }
+]

@@ -7,9 +7,11 @@ const GOALS_KEY = "job_goals_v1";
 const FOLLOWED_KEY = "job_followed_v1";
 // Saved by job id, never name or position, since jobs-data.json can add, rename or reorder jobs.
 const SAVED_KEY = "job_saved_v1";
+// The one job the student is preparing for. Where to start, Practice and the report open for it first.
+const TARGET_KEY = "job_target_v1";
 
 // Module store: every jobs screen shares it, and they sit on separate routes.
-let state = { ready: false, profile: null, goals: {}, followed: [], saved: [], dataVersion: 0 };
+let state = { ready: false, profile: null, goals: {}, followed: [], saved: [], targetJobId: null, dataVersion: 0 };
 let loading = false;
 const listeners = new Set();
 const subscribe = (listener) => {
@@ -53,9 +55,9 @@ export default function useJobStore() {
     if (state.ready || loading) return;
     loading = true;
     loadJobsData(() => setState({ dataVersion: state.dataVersion + 1 }));
-    AsyncStorage.multiGet([PROFILE_KEY, GOALS_KEY, FOLLOWED_KEY, SAVED_KEY])
-      .then(([[, profile], [, goals], [, followed], [, saved]]) => {
-        setState({ ready: true, profile: parse(profile, null), goals: parse(goals, {}), followed: parse(followed, []), saved: parse(saved, []) });
+    AsyncStorage.multiGet([PROFILE_KEY, GOALS_KEY, FOLLOWED_KEY, SAVED_KEY, TARGET_KEY])
+      .then(([[, profile], [, goals], [, followed], [, saved], [, target]]) => {
+        setState({ ready: true, profile: parse(profile, null), goals: parse(goals, {}), followed: parse(followed, []), saved: parse(saved, []), targetJobId: parse(target, null) });
       })
       .catch(() => setState({ ready: true }))
       .finally(() => {
@@ -81,6 +83,16 @@ export default function useJobStore() {
       const saved = state.saved.includes(jobId) ? state.saved.filter((id) => id !== jobId) : [...state.saved, jobId];
       setState({ saved });
       AsyncStorage.setItem(SAVED_KEY, JSON.stringify(saved)).catch(() => {});
+    },
+    // examId is set when the job has a detailed exam page, so its quiz and mock results get saved too.
+    setTargetJob: (jobId, examId) => {
+      setState({ targetJobId: jobId });
+      AsyncStorage.setItem(TARGET_KEY, JSON.stringify(jobId)).catch(() => {});
+      if (examId && !state.goals[examId]) saveGoals({ ...state.goals, [examId]: newGoal() });
+    },
+    clearTargetJob: () => {
+      setState({ targetJobId: null });
+      AsyncStorage.removeItem(TARGET_KEY).catch(() => {});
     },
     addGoal: (examId) => {
       if (!state.goals[examId]) saveGoals({ ...state.goals, [examId]: newGoal() });

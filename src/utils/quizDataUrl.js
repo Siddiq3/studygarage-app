@@ -71,6 +71,9 @@ export const buildJobsIndexUrl = (examId) => `${QUIZ_DATA_BASE_URL}/jobs/${examI
 
 export const buildNmmsUrl = (file) => `${QUIZ_DATA_BASE_URL}/nmms/andhra-pradesh/${file}`;
 
+// Kept outside quizdata/jobs, which bank_tool.py publish replaces in full.
+export const buildPrepStartUrl = () => `${QUIZ_DATA_BASE_URL}/careers/prep-start.json`;
+
 export const buildQuizQuestionsUrl = ({
   stateBoard,
   classValue,
