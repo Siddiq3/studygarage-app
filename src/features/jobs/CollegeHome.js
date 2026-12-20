@@ -9,28 +9,53 @@ import { JOB_CATEGORIES, jobsForState } from "./jobsCatalog";
 import { goalProgress, isProfileOutdated, JOB_EXAMS, PRACTICE_ENABLED } from "./jobsData";
 import { FollowedCountdowns } from "./ExamCountdown";
 import { GoalCard } from "./JobsHomeScreen";
+import usePrepPlans, { findPrepPlan } from "./prepStart";
+import { openJob, useTargetJob } from "./TargetJob";
 import useJobStore from "./useJobStore";
 
-// One clear next step: set up, choose a goal, or carry on with the goal already started.
+// One clear next step: set up, pick a target job, or carry on preparing for it.
 export function CollegeHero({ navigation, stateBoard, classValue }) {
   const { lang, t, setLanguage } = useCareerLanguage(stateBoard);
-  const { ready, profile, goals } = useJobStore();
+  const { ready, profile } = useJobStore();
   const hasProfile = profile && !isProfileOutdated(profile, classValue);
-  const goalExam = hasProfile ? JOB_EXAMS.find((exam) => goals[exam.id]) : null;
-  const progress = goalExam ? goalProgress(goalExam, goals[goalExam.id], profile) : null;
+  const target = useTargetJob();
+  const job = hasProfile ? target.job : null;
+  const { plans } = usePrepPlans();
+  const hasPlan = Boolean(job && findPrepPlan(plans, job.id));
+  const progress = job && target.exam && target.goal ? goalProgress(target.exam, target.goal, profile) : null;
+  const canPractise = Boolean(job && target.exam && target.goal && PRACTICE_ENABLED);
 
-  const open = () =>
-    goalExam
-      ? navigation.navigate("JobDetailScreen", { examId: goalExam.id, stateBoard })
-      : navigation.navigate("JobsHomeScreen", { stateBoard, classValue });
+  const open = () => {
+    if (!job) {
+      navigation.navigate("JobsHomeScreen", { stateBoard, classValue });
+    } else if (hasPlan) {
+      navigation.navigate("PrepStartScreen", { jobId: job.id, stateBoard });
+    } else {
+      openJob(navigation, job, stateBoard);
+    }
+  };
 
-  const title = goalExam ? goalExam.name : hasProfile ? "Pick a job to prepare for" : "Find your dream job";
-  const detail = goalExam
+  const title = job ? job.name : hasProfile ? "Pick your target job" : "Find your dream job";
+  const detail = progress
     ? t("{done} of {total} topics done", progress)
+    : job
+    ? "Your target job"
     : hasProfile
-    ? "Add one or more jobs as your goals and track each syllabus."
+    ? "Choose the job you want. Your plan, quizzes and report follow it."
     : "Tell us what you study and see the jobs you can apply for.";
-  const action = goalExam ? "Continue preparing" : hasProfile ? "See jobs for me" : "Get started";
+  const action = !job ? (hasProfile ? "See jobs for me" : "Get started") : hasPlan ? "Where to start" : "Continue preparing";
+
+  const smallButton = (label, icon, onPress) => (
+    <Pressable
+      key={label}
+      onPress={onPress}
+      accessibilityRole="button"
+      className="mt-2 min-h-[48px] flex-row items-center justify-center rounded-[14px] border border-[#F4EFE2]/30 px-4 active:opacity-70"
+    >
+      <Ionicons name={icon} size={16} color="#F2B632" />
+      <Text className="ml-2 text-[15px] font-sg-bold text-[#F4EFE2]">{t(label)}</Text>
+    </Pressable>
+  );
 
   return (
     <View className="mt-1" style={{ opacity: ready ? 1 : 0 }}>
@@ -40,7 +65,7 @@ export function CollegeHero({ navigation, stateBoard, classValue }) {
       </View>
       <Text className="text-[34px] leading-[42px] font-sg-display tracking-[-0.7px] text-[#F4EFE2]">{t(title)}</Text>
       <Text className="mt-1.5 text-[15px] leading-[22px] font-sg-medium text-[#B5C6BB]">{t(detail)}</Text>
-      {goalExam ? (
+      {progress ? (
         <View className="mt-4 h-1.5 overflow-hidden rounded-full bg-[#F4EFE2]/16">
           <View className="h-full rounded-full bg-[#F2B632]" style={{ width: `${progress.percent}%` }} />
         </View>
@@ -53,14 +78,17 @@ export function CollegeHero({ navigation, stateBoard, classValue }) {
         <Text className="text-[16px] font-sg-bold text-[#14342A]">{t(action)}</Text>
         <Ionicons name="arrow-forward" size={18} color="#14342A" style={{ marginLeft: 8 }} />
       </Pressable>
-      {goalExam && PRACTICE_ENABLED ? (
-        <Pressable
-          onPress={() => navigation.navigate("JobDetailScreen", { examId: goalExam.id, stateBoard, initialTab: "practice" })}
-          accessibilityRole="button"
-          className="mt-2 min-h-[48px] flex-row items-center justify-center rounded-[14px] border border-[#F4EFE2]/30 px-4 active:opacity-70"
-        >
-          <Ionicons name="flash" size={16} color="#F2B632" />
-          <Text className="ml-2 text-[15px] font-sg-bold text-[#F4EFE2]">{t("Practice quiz and earn coins")}</Text>
+      {canPractise
+        ? smallButton("Practice quiz and earn coins", "flash", () =>
+            navigation.navigate("JobDetailScreen", { examId: target.exam.id, stateBoard, initialTab: "practice" })
+          )
+        : null}
+      {canPractise
+        ? smallButton("My strengths and weak topics", "analytics", () => navigation.navigate("MyReportScreen", { examId: target.exam.id, stateBoard }))
+        : null}
+      {job ? (
+        <Pressable onPress={() => navigation.navigate("JobsHomeScreen", { stateBoard, classValue })} accessibilityRole="button" className="mt-1 min-h-[44px] items-center justify-center">
+          <Text className="text-[14px] font-sg-bold text-[#B5C6BB] underline">{t(target.picked ? "Change target job" : "Pick your target job")}</Text>
         </Pressable>
       ) : null}
     </View>
@@ -82,7 +110,9 @@ export function CollegeBody({ navigation, stateBoard, classValue, onCommunity, p
     navigation.navigate("JobsHomeScreen", { stateBoard, classValue, category });
   };
 
-  const goalExams = hasProfile ? JOB_EXAMS.filter((exam) => goals[exam.id]) : [];
+  const target = useTargetJob();
+  // The target job is already the hero, so only the other goals are listed here.
+  const goalExams = hasProfile ? JOB_EXAMS.filter((exam) => goals[exam.id] && exam.id !== target.exam?.id) : [];
 
   const tiles = JOB_CATEGORIES.map((category) => ({
     category,
@@ -96,11 +126,10 @@ export function CollegeBody({ navigation, stateBoard, classValue, onCommunity, p
     <>
       <FollowedCountdowns navigation={navigation} stateBoard={stateBoard} />
 
-      {/* The first goal is already the hero, so only the others are repeated here. */}
-      {goalExams.length > 1 ? (
+      {goalExams.length ? (
         <View className="mb-4">
           <SGSectionHeader title={t("My goals")} className="mb-3" />
-          {goalExams.slice(1).map((exam) => (
+          {goalExams.map((exam) => (
             <GoalCard key={exam.id} exam={exam} goal={goals[exam.id]} profile={profile} t={t} onPress={() => open(exam)} />
           ))}
         </View>

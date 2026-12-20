@@ -14,6 +14,7 @@ import { examSyllabus, JOB_EXAMS, PRACTICE_ENABLED, topicKey } from "./jobsData"
 import { ExamCountdownCard } from "./ExamCountdown";
 import JobStatsCard from "./JobStatsCard";
 import { PrepStartButton } from "./PrepStartScreen";
+import { TargetJobButton } from "./TargetJob";
 import { MyReportButton } from "./MyReportScreen";
 import StatusPill from "./StatusPill";
 import useJobStore from "./useJobStore";
@@ -301,6 +302,7 @@ export default function JobDetailScreen({ navigation, route }) {
         </Pressable>
       ) : null}
 
+      {previewProfile ? null : <TargetJobButton job={job} exam={exam} t={t} />}
       <PrepStartButton jobId={job.id} stateBoard={stateBoard} navigation={navigation} t={t} />
       {PRACTICE_ENABLED && !previewProfile ? <MyReportButton examId={exam.id} stateBoard={stateBoard} navigation={navigation} t={t} /> : null}
 

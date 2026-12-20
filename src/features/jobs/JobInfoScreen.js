@@ -10,6 +10,7 @@ import { ExamCountdownCard } from "./ExamCountdown";
 import { SaveJobButton } from "./JobRow";
 import JobStatsCard from "./JobStatsCard";
 import { PrepStartButton } from "./PrepStartScreen";
+import { TargetJobButton } from "./TargetJob";
 import StatusPill from "./StatusPill";
 import useJobStore from "./useJobStore";
 
@@ -36,6 +37,7 @@ export default function JobInfoScreen({ navigation, route }) {
       <StatusPill status={result.status} t={t} />
       <View className="h-4" />
       <ExamCountdownCard jobId={job.id} t={t} />
+      {previewProfile ? null : <TargetJobButton job={job} t={t} />}
       <PrepStartButton jobId={job.id} stateBoard={stateBoard} navigation={navigation} t={t} />
       <View className="mb-4 rounded-[18px] bg-sg-surface p-4 pb-1">
         {job.qual ? <Fact label={t("Who can apply")} value={t(job.qual)} /> : null}
