@@ -48,6 +48,7 @@
           "mode": "development"
         }
       ],
+      "@react-native-firebase/app",
       "expo-font",
       "expo-secure-store",
       [

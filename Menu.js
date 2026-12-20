@@ -1,8 +1,9 @@
 import React, { useEffect, useState } from 'react';
-import { BackHandler } from 'react-native';
+import { BackHandler, View } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { differenceInMilliseconds } from 'date-fns';
 import LegacyHubLayout from './src/features/hubs/LegacyHubLayout';
+import Ssc100Card from './src/features/ssc100/Ssc100Card';
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
@@ -135,19 +136,22 @@ const Menu = ({ navigation }) => {
   const remainingLabel = 'Or Try After 24 hours Remaining Time:' + ' ' + formatRemainingTime(remainingTime);
 
   return (
-    <LegacyHubLayout
-      title='AP 10th Class'
-      subtitle='Papers, tests and videos by module'
-      buttons={buttons}
-      isLoading={isLoading}
-      onQuizPress={setButton}
-      quizDisabled={buttonDisabled}
-      quizTitle={decodeText(questions?.t10)}
-      quizQuestion={decodeText(questions?.t1)}
-      lockedMessage={"Today's Quiz Completed! To Earn More, Click on the \"Earn With Quiz\" Button."}
-      remainingTime={remainingLabel}
-      showQuizLoader={isLoading}
-    />
+    <View className="w-full">
+      <Ssc100Card navigation={navigation} />
+      <LegacyHubLayout
+        title='AP 10th Class'
+        subtitle='Papers, tests and videos by module'
+        buttons={buttons}
+        isLoading={isLoading}
+        onQuizPress={setButton}
+        quizDisabled={buttonDisabled}
+        quizTitle={decodeText(questions?.t10)}
+        quizQuestion={decodeText(questions?.t1)}
+        lockedMessage={"Today's Quiz Completed! To Earn More, Click on the \"Earn With Quiz\" Button."}
+        remainingTime={remainingLabel}
+        showQuizLoader={isLoading}
+      />
+    </View>
   );
 };
 

@@ -1,6 +1,6 @@
 // Development builds can read a local `bank_tool.py test-fixture` copy instead. Release builds never do.
 const DEV_QUIZ_DATA_URL = typeof __DEV__ !== 'undefined' && __DEV__ ? process.env.EXPO_PUBLIC_DEV_QUIZ_DATA_URL : '';
-const QUIZ_DATA_BASE_URL = DEV_QUIZ_DATA_URL || 'https://raw.githubusercontent.com/Siddiq3/QuizData/main/quizdata';
+export const QUIZ_DATA_BASE_URL = DEV_QUIZ_DATA_URL || 'https://raw.githubusercontent.com/Siddiq3/QuizData/main/quizdata';
 
 const STATE_BOARD_SLUG_MAP = {
   ap: 'andhra-pradesh',
@@ -73,6 +73,8 @@ export const buildNmmsUrl = (file) => `${QUIZ_DATA_BASE_URL}/nmms/andhra-pradesh
 
 // Kept outside quizdata/jobs, which bank_tool.py publish replaces in full.
 export const buildPrepStartUrl = () => `${QUIZ_DATA_BASE_URL}/careers/prep-start.json`;
+
+export const buildSsc100Url = (file) => `${QUIZ_DATA_BASE_URL}/ssc100/${file}`;
 
 export const buildQuizQuestionsUrl = ({
   stateBoard,

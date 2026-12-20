@@ -620,7 +620,9 @@ import FlipkartVoucherScreen from "./src/features/rewards/FlipkartVoucherScreen"
 import AmazonVoucherScreen from "./src/features/rewards/AmazonVoucherScreen";
 import UPIVoucherScreen from "./src/features/rewards/UPIVoucherScreen";
 import RedeemFormScreen from "./src/features/rewards/RedeemFormScreen";
-import Blueprintdata from "./tenth/blueprintdata";
+import Blueprint27Screen from "./src/features/ssc100/Blueprint27Screen";
+import ModelPaperQuestionsScreen from "./src/features/ssc100/ModelPaperQuestionsScreen";
+import Blueprint27SubjectScreen from "./src/features/ssc100/Blueprint27SubjectScreen";
 import Blueprintpdf from "./tenth/blueprintpdf";
 
 import Fa16data from "./6thclass/fa1data";
@@ -916,6 +918,9 @@ import PrepStartScreen from "./src/features/jobs/PrepStartScreen";
 import MyReportScreen from "./src/features/jobs/MyReportScreen";
 import CommonPracticeScreen from "./src/features/jobs/CommonPracticeScreen";
 import NmmsExamScreen from "./src/features/nmms/NmmsExamScreen";
+import Ssc100DayScreen from "./src/features/ssc100/Ssc100DayScreen";
+import Ssc100CalendarScreen from "./src/features/ssc100/Ssc100CalendarScreen";
+import Ssc100SubjectScreen from "./src/features/ssc100/Ssc100SubjectScreen";
 import CareerGovtJobsScreen from "./src/features/career/CareerGovtJobsScreen";
 
 const Stack = createNativeStackNavigator();
@@ -1070,6 +1075,21 @@ const MainStackNavigator1 = () => {
       <Stack.Screen
         name="NmmsExamScreen"
         component={NmmsExamScreen}
+        options={{ headerShown: false }}
+      />
+      <Stack.Screen
+        name="Ssc100DayScreen"
+        component={Ssc100DayScreen}
+        options={{ headerShown: false }}
+      />
+      <Stack.Screen
+        name="Ssc100CalendarScreen"
+        component={Ssc100CalendarScreen}
+        options={{ headerShown: false }}
+      />
+      <Stack.Screen
+        name="Ssc100SubjectScreen"
+        component={Ssc100SubjectScreen}
         options={{ headerShown: false }}
       />
       <Stack.Screen
@@ -3723,7 +3743,17 @@ const MainStackNavigator1 = () => {
 
       <Stack.Screen
         name="apblueprint1"
-        component={Blueprintdata}
+        component={Blueprint27Screen}
+        options={{ headerShown: false }}
+      />
+      <Stack.Screen
+        name="Blueprint27Subject"
+        component={Blueprint27SubjectScreen}
+        options={{ headerShown: false }}
+      />
+      <Stack.Screen
+        name="ModelPaperQuestions"
+        component={ModelPaperQuestionsScreen}
         options={{ headerShown: false }}
       />
       <Stack.Screen

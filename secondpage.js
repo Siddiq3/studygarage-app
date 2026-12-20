@@ -74,6 +74,7 @@ import { useDailyCheckIn } from "./src/hooks/useDailyCheckIn";
 import useDailyClaimGate from "./src/hooks/useDailyClaimGate";
 import { localStore } from "./src/services/storage/localStore";
 import { toLocalDateKey } from "./src/utils/dateKey";
+import { getSocialLink, openSocialLink } from "./src/utils/socialLinks";
 import useAppSound from "./src/hooks/useAppSound";
 import useReviewPrompt from "./src/hooks/useReviewPrompt";
 import { useIsFocused } from "@react-navigation/native";
@@ -101,13 +102,6 @@ const DAILY_CHECKIN_COINS = 10;
 const DAILY_CLAIM_POPUP_FIRST_INSTALL_DELAY_MS = 3600;
 const DAILY_CLAIM_POPUP_RETURN_DELAY_MS = 2800;
 const DAILY_POPUP_SCROLL_IDLE_MS = 1200;
-const WHATSAPP_CHANNEL_ID = "0029VaAYOji89inaJs4Jhq3U";
-const WHATSAPP_CHANNEL_WEB_URL = `https://www.whatsapp.com/channel/${WHATSAPP_CHANNEL_ID}`;
-const WHATSAPP_CHANNEL_ALT_WEB_URL = `https://whatsapp.com/channel/${WHATSAPP_CHANNEL_ID}`;
-const WHATSAPP_CHANNEL_DEEP_LINK = `whatsapp://channel/${WHATSAPP_CHANNEL_ID}`;
-const WHATSAPP_CHANNEL_INTENT_URL = `intent://channel/${WHATSAPP_CHANNEL_ID}#Intent;scheme=whatsapp;package=com.whatsapp;S.browser_fallback_url=${encodeURIComponent(
-  WHATSAPP_CHANNEL_WEB_URL
-)};end`;
 
 const ACTION_TONES = {
   quiz: { bg: "#F2B632", ink: "#14342A", hint: "#3A3A22" },
@@ -764,32 +758,23 @@ const SecondPage = ({ route, navigation }) => {
   }, []);
 
   const openWhatsApp = useCallback(async () => {
+    // Channel URL comes from links.json; try the WhatsApp app first, then the web page.
+    const webUrl = await getSocialLink("whatsappChannel");
+    const channelId = webUrl.split("/").filter(Boolean).pop();
+    const deepLink = `whatsapp://channel/${channelId}`;
+    const intentUrl = `intent://channel/${channelId}#Intent;scheme=whatsapp;package=com.whatsapp;S.browser_fallback_url=${encodeURIComponent(
+      webUrl
+    )};end`;
     const urls =
       Platform.OS === "android"
-        ? [
-            WHATSAPP_CHANNEL_INTENT_URL,
-            WHATSAPP_CHANNEL_DEEP_LINK,
-            WHATSAPP_CHANNEL_WEB_URL,
-            WHATSAPP_CHANNEL_ALT_WEB_URL,
-          ]
-        : [
-            WHATSAPP_CHANNEL_DEEP_LINK,
-            WHATSAPP_CHANNEL_WEB_URL,
-            WHATSAPP_CHANNEL_ALT_WEB_URL,
-          ];
+        ? [intentUrl, deepLink, webUrl]
+        : [deepLink, webUrl];
 
     await openExternalWithFallback(
       urls,
       "Unable to open WhatsApp channel right now."
     );
   }, [openExternalWithFallback]);
-  const openInstagram = () =>
-    Linking.openURL("https://www.instagram.com/siddiqkolimi");
-  const openYouTube = () =>
-    Linking.openURL("https://www.youtube.com/@StudyGarage03");
-  const openLinkedIn = () =>
-    Linking.openURL("https://www.linkedin.com/in/siddiq-kolimi-a371a9192/");
-  const openTelegram = () => Linking.openURL("https://t.me/studygarageapp");
 
   const openTodayMission = useCallback(() => {
     // College students have no school quiz data; job quizzes live under their job goals.
@@ -1552,22 +1537,22 @@ const SecondPage = ({ route, navigation }) => {
                   <CommunityIconButton
                     icon="logo-instagram"
                     label="Instagram"
-                    onPress={openInstagram}
+                    onPress={() => openSocialLink("instagram")}
                   />
                   <CommunityIconButton
                     icon="logo-youtube"
                     label="YouTube"
-                    onPress={openYouTube}
+                    onPress={() => openSocialLink("youtube")}
                   />
                   <CommunityIconButton
                     icon="logo-linkedin"
                     label="LinkedIn"
-                    onPress={openLinkedIn}
+                    onPress={() => openSocialLink("linkedin")}
                   />
                   <CommunityIconButton
                     icon="paper-plane-outline"
                     label="Telegram"
-                    onPress={openTelegram}
+                    onPress={() => openSocialLink("telegram")}
                   />
                 </View>
               </View>

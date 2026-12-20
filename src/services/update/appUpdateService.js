@@ -2,6 +2,7 @@ import { Platform } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import Constants from 'expo-constants';
 import * as Application from 'expo-application';
+import { PlayUpdates } from '../../../modules/play-updates/src';
 
 const ENV_UPDATE_CONFIG_URL =
   typeof process?.env?.EXPO_PUBLIC_APP_UPDATE_CONFIG_URL === 'string'
@@ -152,19 +153,21 @@ const fetchUpdateConfig = async () => {
 };
 
 export const checkForAppUpdate = async () => {
-  const rawConfig = await fetchUpdateConfig();
+  // Google Play says when a newer build is live; the JSON config can still force or override.
+  const [play, rawConfig] = await Promise.all([
+    PlayUpdates.check().catch(() => null),
+    fetchUpdateConfig().catch(() => ({})),
+  ]);
   const config = normalizeConfig(rawConfig);
-
-  if (!config.latestVersion) {
-    return { shouldShow: false, reason: 'missing_latest_version' };
-  }
 
   const currentVersion = getCurrentAppVersion();
   const currentBuildNumber = getCurrentBuildNumber();
 
-  const versionBehindLatest = compareVersions(currentVersion, config.latestVersion) < 0;
+  const versionBehindLatest =
+    Boolean(config.latestVersion) && compareVersions(currentVersion, config.latestVersion) < 0;
   const versionBelowMin =
-    config.minRequiredVersion && compareVersions(currentVersion, config.minRequiredVersion) < 0;
+    Boolean(config.minRequiredVersion) &&
+    compareVersions(currentVersion, config.minRequiredVersion) < 0;
 
   const buildBehindLatest =
     config.latestBuildNumber > 0 && currentBuildNumber > 0
@@ -175,13 +178,17 @@ export const checkForAppUpdate = async () => {
       ? currentBuildNumber < config.minRequiredBuildNumber
       : false;
 
-  const hasUpdate =
-    versionBehindLatest || versionBelowMin || buildBehindLatest || buildBelowMin;
-  if (!hasUpdate) {
+  const jsonHasUpdate = versionBehindLatest || versionBelowMin || buildBehindLatest || buildBelowMin;
+  const playHasUpdate =
+    Boolean(play?.available) && toNumber(play.versionCode, 0) > currentBuildNumber;
+
+  if (!jsonHasUpdate && !playHasUpdate) {
     return { shouldShow: false, reason: 'up_to_date' };
   }
 
-  const forceUpdate = Boolean(config.forceUpdate || versionBelowMin || buildBelowMin);
+  const forceUpdate = Boolean(
+    versionBelowMin || buildBelowMin || (jsonHasUpdate && config.forceUpdate)
+  );
 
   if (!forceUpdate) {
     const cooldownActive = await isOptionalDismissCooldownActive(
@@ -192,15 +199,23 @@ export const checkForAppUpdate = async () => {
     }
   }
 
+  // JSON wording ("Update required") only applies when the JSON itself triggered the popup.
+  const text = jsonHasUpdate ? config : normalizeConfig({});
+
   return {
     shouldShow: true,
     forceUpdate,
+    usePlay: playHasUpdate,
     currentVersion,
-    latestVersion: config.latestVersion,
-    title: config.title,
-    message: config.message,
-    updateNowLabel: config.updateNowLabel,
-    laterLabel: config.laterLabel,
+    latestVersion: versionBehindLatest
+      ? config.latestVersion
+      : playHasUpdate
+        ? `Build ${play.versionCode}`
+        : config.latestVersion,
+    title: text.title,
+    message: text.message,
+    updateNowLabel: text.updateNowLabel,
+    laterLabel: text.laterLabel,
     storeUrl: getStoreUrlForPlatform(config),
     optionalCooldownHours: config.optionalCooldownHours,
   };
