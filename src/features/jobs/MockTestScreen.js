@@ -167,7 +167,7 @@ export default function MockTestScreen({ navigation, route }) {
         ) : (
           <SGEmptyState
             title={t("This mock test is coming soon")}
-            subtitle={t("A full paper needs enough checked questions in every section. We publish questions only after a person has checked them.")}
+            subtitle={t("A full paper needs enough checked questions in every section. We publish questions only after their answers pass a check.")}
           />
         )}
       </CareerPage>
@@ -191,7 +191,7 @@ export default function MockTestScreen({ navigation, route }) {
           title={t("How it works")}
           text={t("The timer starts when you tap Start and keeps running if you leave the app. The test submits itself when time runs out. Unanswered questions get no marks and lose no marks.")}
         />
-        <GoodToKnow title={t("Good to know")} text={t("Original practice questions checked by a person. These are not past exam questions.")} />
+        <GoodToKnow title={t("Good to know")} text={t("Original practice questions, written and checked by AI. These are not past exam questions.")} />
         <Pressable onPress={start} accessibilityRole="button" className="mt-1 min-h-[56px] items-center justify-center rounded-[16px] bg-[#F2B632] px-4">
           <Text className="text-[17px] font-sg-bold text-[#14342A]">{t("Start test")}</Text>
         </Pressable>

@@ -158,7 +158,7 @@ function Practice({ exam, history, stateBoard, navigation, t }) {
     return (
       <SGEmptyState
         title={t("Practice questions are coming soon")}
-        subtitle={t("We publish questions only after a person has checked them.")}
+        subtitle={t("We publish questions only after their answers pass a check.")}
       />
     );
   }
@@ -195,7 +195,7 @@ function Practice({ exam, history, stateBoard, navigation, t }) {
         </Pressable>
       ))}
       <Text className="mb-3 text-[14px] leading-[21px] font-sg-medium text-sg-muted">
-        {t("Original practice questions checked by a person. These are not past exam questions.")}
+        {t("Original practice questions, written and checked by AI. These are not past exam questions.")}
       </Text>
       {topics.map((topic) => {
         const last = [...history].reverse().find((item) => item.chapter === topic.chapter && item.subject === topic.subject);
