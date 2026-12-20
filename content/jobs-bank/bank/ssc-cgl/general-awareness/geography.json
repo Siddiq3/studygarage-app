@@ -1,0 +1,134 @@
+[
+ {
+  "id": "SSCCGL-GA-GEO-001",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "Geography",
+  "question": "Which is the longest river in India?",
+  "correct_answer": "Ganga",
+  "incorrect_answers": [
+   "Godavari",
+   "Krishna",
+   "Narmada"
+  ],
+  "explanation": "The Ganga is the longest river in India. The Godavari is the longest river of peninsular India. Source: NCERT Class 9 Geography, Contemporary India I, 'Drainage'.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GA-GEO-002",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "Geography",
+  "question": "Which line divides India into almost two equal halves?",
+  "correct_answer": "Tropic of Cancer",
+  "incorrect_answers": [
+   "Equator",
+   "Tropic of Capricorn",
+   "Prime Meridian"
+  ],
+  "explanation": "The Tropic of Cancer (23.5° N) passes through the middle of India. Source: NCERT Class 9 Geography, Contemporary India I, 'India: Size and Location'.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GA-GEO-003",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "Geography",
+  "question": "Which river is known as the 'Dakshin Ganga'?",
+  "correct_answer": "Godavari",
+  "incorrect_answers": [
+   "Krishna",
+   "Mahanadi",
+   "Tungabhadra"
+  ],
+  "explanation": "The Godavari is called the Dakshin Ganga because it is the largest river of the south. Source: NCERT Class 9 Geography, Contemporary India I, 'Drainage'.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GA-GEO-004",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "Geography",
+  "question": "Which soil is best suited for growing cotton?",
+  "correct_answer": "Black soil",
+  "incorrect_answers": [
+   "Laterite soil",
+   "Alluvial soil",
+   "Desert soil"
+  ],
+  "explanation": "Black (regur) soil holds moisture well and suits cotton. Source: NCERT Class 10 Geography, Contemporary India II, 'Resources and Development'.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GA-GEO-005",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "Geography",
+  "question": "Into which water body does the Narmada river flow?",
+  "correct_answer": "Arabian Sea",
+  "incorrect_answers": [
+   "Bay of Bengal",
+   "Indian Ocean",
+   "Gulf of Mannar"
+  ],
+  "explanation": "The Narmada flows west into the Arabian Sea, unlike most peninsular rivers. Source: NCERT Class 9 Geography, Contemporary India I, 'Drainage'.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-GA-GEO-006",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "Geography",
+  "question": "Which monsoon brings most of India's rainfall?",
+  "correct_answer": "South-west monsoon",
+  "incorrect_answers": [
+   "North-east monsoon",
+   "Western disturbances",
+   "Retreating monsoon"
+  ],
+  "explanation": "The south-west monsoon, from June to September, brings most of India's rain. Source: NCERT Class 9 Geography, Contemporary India I, 'Climate'.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ }
+]

@@ -1,0 +1,210 @@
+[
+ {
+  "id": "SSCCGL-QA-TW-001",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Time and work",
+  "question": "A can finish a job in 10 days and B in 15 days. How long will they take together?",
+  "correct_answer": "6 days",
+  "incorrect_answers": [
+   "12.5 days",
+   "5 days",
+   "7 days"
+  ],
+  "explanation": "In one day they do 1/10 + 1/15 = 1/6 of the job, so together they take 6 days.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "1/(1/10+1/15)",
+   "expected": 6
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-TW-002",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Time and work",
+  "question": "A and B together finish a job in 12 days. A alone takes 20 days. How long does B alone take?",
+  "correct_answer": "30 days",
+  "incorrect_answers": [
+   "32 days",
+   "8 days",
+   "24 days"
+  ],
+  "explanation": "B's one-day work = 1/12 − 1/20 = 1/30, so B takes 30 days.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "1/(1/12-1/20)",
+   "expected": 30
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-TW-003",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Time and work",
+  "question": "12 workers can build a wall in 15 days. How many days will 20 workers take?",
+  "correct_answer": "9 days",
+  "incorrect_answers": [
+   "10 days",
+   "25 days",
+   "8 days"
+  ],
+  "explanation": "Total work = 12 × 15 = 180 worker-days. 180 ÷ 20 = 9 days.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "12*15/20",
+   "expected": 9
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-TW-004",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Time and work",
+  "question": "A is twice as fast as B. Together they finish a job in 14 days. How long would A alone take?",
+  "correct_answer": "21 days",
+  "incorrect_answers": [
+   "28 days",
+   "42 days",
+   "7 days"
+  ],
+  "explanation": "If B does x per day, A does 2x and 3x × 14 = 1 job, so x = 1/42. A alone takes 1 ÷ (2/42) = 21 days.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "14*3/2",
+   "expected": 21
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-TW-005",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Time and work",
+  "question": "Pipe A fills a tank in 6 hours and pipe B empties it in 9 hours. With both open, how long does the tank take to fill?",
+  "correct_answer": "18 hours",
+  "incorrect_answers": [
+   "15 hours",
+   "3 hours",
+   "12 hours"
+  ],
+  "explanation": "Net filling per hour = 1/6 − 1/9 = 1/18, so it takes 18 hours.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "1/(1/6-1/9)",
+   "expected": 18
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-TW-006",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Time and work",
+  "question": "A can do a job in 18 days. He works for 6 days and then B finishes the rest in 8 days. How long would B alone take?",
+  "correct_answer": "12 days",
+  "incorrect_answers": [
+   "16 days",
+   "10 days",
+   "14 days"
+  ],
+  "explanation": "A does 6/18 = 1/3 of the job. B does the other 2/3 in 8 days, so the whole job takes B 12 days.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "8/(1-6/18)",
+   "expected": 12
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-TW-007",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Time and work",
+  "question": "A, B and C can finish a job in 8, 12 and 24 days. How long do they take working together?",
+  "correct_answer": "4 days",
+  "incorrect_answers": [
+   "5 days",
+   "6 days",
+   "3 days"
+  ],
+  "explanation": "1/8 + 1/12 + 1/24 = 6/24 = 1/4 per day, so 4 days.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "1/(1/8+1/12+1/24)",
+   "expected": 4
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-TW-008",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Time and work",
+  "question": "8 men working 6 hours a day finish a job in 10 days. How many days will 10 men take working 8 hours a day?",
+  "correct_answer": "6 days",
+  "incorrect_answers": [
+   "8 days",
+   "7.5 days",
+   "5 days"
+  ],
+  "explanation": "Work = 8 × 6 × 10 = 480 man-hours. Days = 480 ÷ (10 × 8) = 6.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "8*6*10/(10*8)",
+   "expected": 6
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ }
+]
