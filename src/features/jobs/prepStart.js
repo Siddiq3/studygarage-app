@@ -44,9 +44,14 @@ const setState = (next) => {
   listeners.forEach((listener) => listener());
 };
 
+const isValidLink = (item) => isText(item?.name) && isText(item?.what) && isSafeLink(item?.url);
+
+// previousPapers is optional: links to papers the exam bodies or government platforms publish. Bad links are dropped.
+const cleanPlan = (plan) => ({ ...plan, previousPapers: Array.isArray(plan.previousPapers) ? plan.previousPapers.filter(isValidLink) : [] });
+
 export const applyPrepData = (data) => {
   if (data?.schema !== SCHEMA || !Array.isArray(data.plans)) return false;
-  setState({ status: "ready", plans: data.plans.filter(isValidPlan), checked: isText(data.checked) ? data.checked : null });
+  setState({ status: "ready", plans: data.plans.filter(isValidPlan).map(cleanPlan), checked: isText(data.checked) ? data.checked : null });
   return true;
 };
 

@@ -26,6 +26,18 @@ function Line({ text, number }) {
   );
 }
 
+function LinkRow({ item, t }) {
+  return (
+    <Pressable onPress={() => Linking.openURL(item.url).catch(() => {})} accessibilityRole="link" className="mb-2 min-h-[44px] flex-row items-center">
+      <View className="flex-1 pr-2">
+        <Text className="text-[15px] font-sg-bold text-[#0F6E78]">{t(item.name)}</Text>
+        <Text className="text-[13px] leading-[19px] font-sg-medium text-sg-muted">{t(item.what)}</Text>
+      </View>
+      <Ionicons name="open-outline" size={18} color="#0F6E78" />
+    </Pressable>
+  );
+}
+
 export function PrepStartButton({ jobId, stateBoard, navigation, t }) {
   const { plans } = usePrepPlans();
   if (!findPrepPlan(plans, jobId)) return null;
@@ -127,20 +139,17 @@ export default function PrepStartScreen({ navigation, route }) {
         </Pressable>
       ) : null}
 
+      {plan.previousPapers.length ? (
+        <Card title={t("Previous papers")}>
+          {plan.previousPapers.map((paper) => (
+            <LinkRow key={paper.url} item={paper} t={t} />
+          ))}
+        </Card>
+      ) : null}
+
       <Card title={t("Free resources")}>
         {plan.resources.map((resource) => (
-          <Pressable
-            key={resource.url}
-            onPress={() => Linking.openURL(resource.url).catch(() => {})}
-            accessibilityRole="link"
-            className="mb-2 min-h-[44px] flex-row items-center"
-          >
-            <View className="flex-1 pr-2">
-              <Text className="text-[15px] font-sg-bold text-[#0F6E78]">{t(resource.name)}</Text>
-              <Text className="text-[13px] leading-[19px] font-sg-medium text-sg-muted">{t(resource.what)}</Text>
-            </View>
-            <Ionicons name="open-outline" size={18} color="#0F6E78" />
-          </Pressable>
+          <LinkRow key={resource.url} item={resource} t={t} />
         ))}
       </Card>
 
