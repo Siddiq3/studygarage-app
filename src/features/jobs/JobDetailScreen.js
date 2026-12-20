@@ -13,6 +13,7 @@ import { SaveJobButton } from "./JobRow";
 import { examSyllabus, JOB_EXAMS, PRACTICE_ENABLED, topicKey } from "./jobsData";
 import { ExamCountdownCard } from "./ExamCountdown";
 import JobStatsCard from "./JobStatsCard";
+import { PrepStartButton } from "./PrepStartScreen";
 import StatusPill from "./StatusPill";
 import useJobStore from "./useJobStore";
 
@@ -298,6 +299,8 @@ export default function JobDetailScreen({ navigation, route }) {
           </Text>
         </Pressable>
       ) : null}
+
+      <PrepStartButton jobId={job.id} stateBoard={stateBoard} navigation={navigation} t={t} />
 
       {exam.verified ? (
         <>
