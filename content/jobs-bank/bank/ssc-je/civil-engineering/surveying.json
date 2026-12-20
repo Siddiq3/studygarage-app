@@ -1,0 +1,133 @@
+[
+ {
+  "id": "SSCJE-CE-SRV-001",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Surveying",
+  "question": "A line has a fore bearing of 60°. What is its back bearing?",
+  "correct_answer": "240°",
+  "incorrect_answers": [
+   "120°",
+   "300°",
+   "60°"
+  ],
+  "explanation": "Back bearing = fore bearing + 180° = 240°.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "60+180",
+   "expected": 240
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-CE-SRV-002",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Surveying",
+  "question": "A line has a fore bearing of 250°. What is its back bearing?",
+  "correct_answer": "70°",
+  "incorrect_answers": [
+   "430°",
+   "110°",
+   "250°"
+  ],
+  "explanation": "Back bearing = 250° − 180° = 70°.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "250-180",
+   "expected": 70
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-CE-SRV-003",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Surveying",
+  "question": "What is the whole circle bearing 210° as a reduced bearing?",
+  "correct_answer": "S 30° W",
+  "incorrect_answers": [
+   "N 30° E",
+   "S 30° E",
+   "N 30° W"
+  ],
+  "explanation": "210° lies between 180° and 270°, so it is S (210 − 180)° W = S 30° W.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-CE-SRV-004",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Surveying",
+  "question": "A back sight of 1.5 m is taken on a benchmark of reduced level 100 m. What is the height of the instrument?",
+  "correct_answer": "101.5 m",
+  "incorrect_answers": [
+   "98.5 m",
+   "100 m",
+   "1.5 m"
+  ],
+  "explanation": "HI = RL of benchmark + back sight = 101.5 m.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "100+1.5",
+   "expected": 101.5
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-CE-SRV-005",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Surveying",
+  "question": "With the instrument height at 101.5 m, a fore sight of 2.0 m is read on a point. What is the point's reduced level?",
+  "correct_answer": "99.5 m",
+  "incorrect_answers": [
+   "103.5 m",
+   "101.5 m",
+   "2.0 m"
+  ],
+  "explanation": "RL = HI − fore sight = 101.5 − 2.0 = 99.5 m.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "101.5-2.0",
+   "expected": 99.5
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

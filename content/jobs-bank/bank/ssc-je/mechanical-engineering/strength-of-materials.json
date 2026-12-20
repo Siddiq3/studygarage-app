@@ -1,0 +1,137 @@
+[
+ {
+  "id": "SSCJE-ME-SOM-001",
+  "name": "Mechanical Engineering",
+  "subject": "Mechanical Engineering",
+  "chapter": "Strength of Materials",
+  "question": "A 5 kN shear force acts on an area of 250 mm². What is the shear stress?",
+  "correct_answer": "20 N/mm²",
+  "incorrect_answers": [
+   "0.05 N/mm²",
+   "50 N/mm²",
+   "1250 N/mm²"
+  ],
+  "explanation": "Shear stress = 5000 ÷ 250 = 20 N/mm².",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.2",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "5000/250",
+   "expected": 20
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-ME-SOM-002",
+  "name": "Mechanical Engineering",
+  "subject": "Mechanical Engineering",
+  "chapter": "Strength of Materials",
+  "question": "A steel bar fully held at both ends is heated by 50 °C. With E = 200,000 N/mm² and α = 12 × 10⁻⁶ per °C, what thermal stress develops?",
+  "correct_answer": "120 N/mm²",
+  "incorrect_answers": [
+   "12 N/mm²",
+   "240 N/mm²",
+   "60 N/mm²"
+  ],
+  "explanation": "Stress = Eαt = 200000 × 0.000012 × 50 = 120 N/mm².",
+  "difficulty": "hard",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.2",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "200000*12/1000000*50",
+   "expected": 120
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-ME-SOM-003",
+  "name": "Mechanical Engineering",
+  "subject": "Mechanical Engineering",
+  "chapter": "Strength of Materials",
+  "question": "A material has an ultimate stress of 400 N/mm² and a working stress of 100 N/mm². What is the factor of safety?",
+  "correct_answer": "4",
+  "incorrect_answers": [
+   "0.25",
+   "300",
+   "40"
+  ],
+  "explanation": "Factor of safety = ultimate stress ÷ working stress = 4.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.2",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "400/100",
+   "expected": 4
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-ME-SOM-004",
+  "name": "Mechanical Engineering",
+  "subject": "Mechanical Engineering",
+  "chapter": "Strength of Materials",
+  "question": "A thin cylinder of diameter 500 mm and wall thickness 10 mm holds an internal pressure of 2 N/mm². What is the hoop stress?",
+  "correct_answer": "50 N/mm²",
+  "incorrect_answers": [
+   "25 N/mm²",
+   "100 N/mm²",
+   "5 N/mm²"
+  ],
+  "explanation": "Hoop stress = pd ÷ 2t = 2 × 500 ÷ 20 = 50 N/mm².",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.2",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "2*500/(2*10)",
+   "expected": 50
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-ME-SOM-005",
+  "name": "Mechanical Engineering",
+  "subject": "Mechanical Engineering",
+  "chapter": "Strength of Materials",
+  "question": "A 1000 mm bar carries a stress of 100 N/mm², with E = 200,000 N/mm². How much does it stretch?",
+  "correct_answer": "0.5 mm",
+  "incorrect_answers": [
+   "5 mm",
+   "0.05 mm",
+   "2 mm"
+  ],
+  "explanation": "Elongation = stress × length ÷ E = 100 × 1000 ÷ 200000 = 0.5 mm.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.2",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "100*1000/200000",
+   "expected": 0.5
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

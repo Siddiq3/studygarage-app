@@ -1,0 +1,137 @@
+[
+ {
+  "id": "SSCJE-CE-STR-001",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Structural Analysis",
+  "question": "A simply supported beam of span 6 m carries a 12 kN point load at mid-span. What is the maximum bending moment?",
+  "correct_answer": "18 kN·m",
+  "incorrect_answers": [
+   "36 kN·m",
+   "72 kN·m",
+   "9 kN·m"
+  ],
+  "explanation": "Maximum BM = WL ÷ 4 = 12 × 6 ÷ 4 = 18 kN·m.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "12*6/4",
+   "expected": 18
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-CE-STR-002",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Structural Analysis",
+  "question": "A simply supported beam of span 6 m carries a uniform load of 5 kN/m. What is the maximum bending moment?",
+  "correct_answer": "22.5 kN·m",
+  "incorrect_answers": [
+   "45 kN·m",
+   "30 kN·m",
+   "90 kN·m"
+  ],
+  "explanation": "Maximum BM = wL² ÷ 8 = 5 × 36 ÷ 8 = 22.5 kN·m.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "5*6**2/8",
+   "expected": 22.5
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-CE-STR-003",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Structural Analysis",
+  "question": "A 3 m cantilever carries a 10 kN load at its free end. What is the bending moment at the fixed end?",
+  "correct_answer": "30 kN·m",
+  "incorrect_answers": [
+   "10 kN·m",
+   "15 kN·m",
+   "3.33 kN·m"
+  ],
+  "explanation": "BM at the fixed end = W × L = 10 × 3 = 30 kN·m.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "10*3",
+   "expected": 30
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-CE-STR-004",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Structural Analysis",
+  "question": "A simply supported beam of span 8 m carries a 20 kN load at mid-span. What is the reaction at each support?",
+  "correct_answer": "10 kN",
+  "incorrect_answers": [
+   "20 kN",
+   "5 kN",
+   "40 kN"
+  ],
+  "explanation": "The load is central, so each support takes half: 10 kN.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "20/2",
+   "expected": 10
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-CE-STR-005",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Structural Analysis",
+  "question": "A simply supported beam of span 4 m carries a uniform load of 6 kN/m. What is the maximum shear force?",
+  "correct_answer": "12 kN",
+  "incorrect_answers": [
+   "24 kN",
+   "6 kN",
+   "48 kN"
+  ],
+  "explanation": "Maximum SF = wL ÷ 2 = 6 × 4 ÷ 2 = 12 kN.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "6*4/2",
+   "expected": 12
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

@@ -1,0 +1,577 @@
+[
+ {
+  "id": "SSCCGL-EC-ENG-001",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Find the part with an error: (A) Each of the boys / (B) have brought / (C) his own lunch / (D) No error",
+  "correct_answer": "(B) have brought",
+  "incorrect_answers": [
+   "(A) Each of the boys",
+   "(C) his own lunch",
+   "(D) No error"
+  ],
+  "explanation": "'Each' takes a singular verb, so it should be 'has brought'.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-EC-ENG-002",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Find the part with an error: (A) She is senior / (B) than me / (C) by two years / (D) No error",
+  "correct_answer": "(B) than me",
+  "incorrect_answers": [
+   "(A) She is senior",
+   "(C) by two years",
+   "(D) No error"
+  ],
+  "explanation": "'Senior' is followed by 'to', not 'than': 'senior to me'.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-EC-ENG-003",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Find the part with an error: (A) Neither Ravi nor his friends / (B) was present / (C) at the meeting / (D) No error",
+  "correct_answer": "(B) was present",
+  "incorrect_answers": [
+   "(A) Neither Ravi nor his friends",
+   "(C) at the meeting",
+   "(D) No error"
+  ],
+  "explanation": "With 'neither…nor', the verb agrees with the nearer subject, 'friends', so it should be 'were present'.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-EC-ENG-004",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Find the part with an error: (A) I have been living / (B) in Guntur / (C) since five years / (D) No error",
+  "correct_answer": "(C) since five years",
+  "incorrect_answers": [
+   "(A) I have been living",
+   "(B) in Guntur",
+   "(D) No error"
+  ],
+  "explanation": "Use 'for' with a length of time: 'for five years'. 'Since' is used with a starting point.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-EC-ENG-005",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Find the part with an error: (A) The news / (B) are very good / (C) today / (D) No error",
+  "correct_answer": "(B) are very good",
+  "incorrect_answers": [
+   "(A) The news",
+   "(C) today",
+   "(D) No error"
+  ],
+  "explanation": "'News' is uncountable and takes a singular verb: 'The news is very good'.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-EC-ENG-006",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Find the part with an error: (A) He told that / (B) he would come / (C) the next day / (D) No error",
+  "correct_answer": "(A) He told that",
+  "incorrect_answers": [
+   "(B) he would come",
+   "(C) the next day",
+   "(D) No error"
+  ],
+  "explanation": "'Told' needs an object ('told me that'), or use 'said that'.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-EC-ENG-007",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Find the part with an error: (A) One of my friend / (B) lives in / (C) Vijayawada / (D) No error",
+  "correct_answer": "(A) One of my friend",
+  "incorrect_answers": [
+   "(B) lives in",
+   "(C) Vijayawada",
+   "(D) No error"
+  ],
+  "explanation": "'One of' is followed by a plural noun: 'one of my friends'.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-EC-ENG-008",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Find the part with an error: (A) The furniture / (B) in the room / (C) are new / (D) No error",
+  "correct_answer": "(C) are new",
+  "incorrect_answers": [
+   "(A) The furniture",
+   "(B) in the room",
+   "(D) No error"
+  ],
+  "explanation": "'Furniture' is uncountable and takes a singular verb: 'is new'.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-EC-ENG-009",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Fill in the blank: She is good ___ mathematics.",
+  "correct_answer": "at",
+  "incorrect_answers": [
+   "in",
+   "on",
+   "with"
+  ],
+  "explanation": "We say 'good at' a subject or skill.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-EC-ENG-010",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Fill in the blank: The train had left ___ we reached the station.",
+  "correct_answer": "before",
+  "incorrect_answers": [
+   "after",
+   "until",
+   "since"
+  ],
+  "explanation": "The train left first, so 'before' fits.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-EC-ENG-011",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Fill in the blank: He is the ___ student in the class.",
+  "correct_answer": "tallest",
+  "incorrect_answers": [
+   "taller",
+   "tall",
+   "most tall"
+  ],
+  "explanation": "With 'the' and a group, use the superlative: tallest.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-EC-ENG-012",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Fill in the blank: I look forward to ___ you soon.",
+  "correct_answer": "meeting",
+  "incorrect_answers": [
+   "meet",
+   "met",
+   "have met"
+  ],
+  "explanation": "'Look forward to' is followed by the -ing form.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-EC-ENG-013",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Fill in the blank: Despite ___ hard, he failed the exam.",
+  "correct_answer": "working",
+  "incorrect_answers": [
+   "work",
+   "he worked",
+   "to work"
+  ],
+  "explanation": "'Despite' is followed by a noun or -ing form.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-EC-ENG-014",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Fill in the blank: The committee ___ its decision yesterday.",
+  "correct_answer": "announced",
+  "incorrect_answers": [
+   "announces",
+   "will announce",
+   "has been announcing"
+  ],
+  "explanation": "'Yesterday' marks the simple past: announced.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-EC-ENG-015",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Fill in the blank: Hardly had he reached home ___ it started raining.",
+  "correct_answer": "when",
+  "incorrect_answers": [
+   "than",
+   "then",
+   "while"
+  ],
+  "explanation": "The pair is 'hardly … when'.",
+  "difficulty": "hard",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-EC-ENG-016",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Fill in the blank: Please make ___ that the door is locked.",
+  "correct_answer": "sure",
+  "incorrect_answers": [
+   "certain of",
+   "surety",
+   "assure"
+  ],
+  "explanation": "The phrase is 'make sure that'.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-EC-ENG-017",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Fill in the blank: She has been working here ___ 2020.",
+  "correct_answer": "since",
+  "incorrect_answers": [
+   "for",
+   "from",
+   "by"
+  ],
+  "explanation": "Use 'since' with a starting point in time.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-EC-ENG-018",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Choose the word closest in meaning to ABUNDANT.",
+  "correct_answer": "Plentiful",
+  "incorrect_answers": [
+   "Scarce",
+   "Absent",
+   "Tiny"
+  ],
+  "explanation": "Abundant means existing in large amounts, so plentiful is closest.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-EC-ENG-019",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Choose the word opposite in meaning to ANCIENT.",
+  "correct_answer": "Modern",
+  "incorrect_answers": [
+   "Old",
+   "Historic",
+   "Antique"
+  ],
+  "explanation": "Ancient means very old. Its opposite is modern.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-EC-ENG-020",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Choose the word closest in meaning to DILIGENT.",
+  "correct_answer": "Hard-working",
+  "incorrect_answers": [
+   "Lazy",
+   "Clever",
+   "Careless"
+  ],
+  "explanation": "Diligent means showing steady effort, so hard-working is closest.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-EC-ENG-021",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Choose the word opposite in meaning to TRANSPARENT.",
+  "correct_answer": "Opaque",
+  "incorrect_answers": [
+   "Clear",
+   "Bright",
+   "Shiny"
+  ],
+  "explanation": "Transparent means see-through. Opaque means light cannot pass through.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-EC-ENG-022",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Choose the word closest in meaning to CANDID.",
+  "correct_answer": "Frank",
+  "incorrect_answers": [
+   "Secret",
+   "Rude",
+   "Shy"
+  ],
+  "explanation": "Candid means honest and direct, so frank is closest.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-EC-ENG-023",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Choose the word opposite in meaning to EXPAND.",
+  "correct_answer": "Contract",
+  "incorrect_answers": [
+   "Grow",
+   "Extend",
+   "Spread"
+  ],
+  "explanation": "Expand means become larger. Contract means become smaller.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-EC-ENG-024",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Choose the word closest in meaning to OBSOLETE.",
+  "correct_answer": "Outdated",
+  "incorrect_answers": [
+   "Useful",
+   "Popular",
+   "Recent"
+  ],
+  "explanation": "Obsolete means no longer in use, so outdated is closest.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-EC-ENG-025",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Correct English",
+  "question": "Choose the word opposite in meaning to BENEVOLENT.",
+  "correct_answer": "Cruel",
+  "incorrect_answers": [
+   "Kind",
+   "Generous",
+   "Gentle"
+  ],
+  "explanation": "Benevolent means kind and well-meaning. Its opposite is cruel.",
+  "difficulty": "hard",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

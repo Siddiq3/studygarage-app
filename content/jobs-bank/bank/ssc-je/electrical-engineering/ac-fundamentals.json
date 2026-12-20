@@ -1,0 +1,137 @@
+[
+ {
+  "id": "SSCJE-EE-ACF-001",
+  "name": "Electrical Engineering",
+  "subject": "Electrical Engineering",
+  "chapter": "A.C. Fundamentals",
+  "question": "A sine wave has a peak value of 100 V. What is its RMS value?",
+  "correct_answer": "About 70.7 V",
+  "incorrect_answers": [
+   "100 V",
+   "63.7 V",
+   "141.4 V"
+  ],
+  "explanation": "RMS = peak ÷ √2 = 100 ÷ 1.414 ≈ 70.7 V.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "100/2**0.5",
+   "expected": 70.71067811865474
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-EE-ACF-002",
+  "name": "Electrical Engineering",
+  "subject": "Electrical Engineering",
+  "chapter": "A.C. Fundamentals",
+  "question": "An a.c. supply has a frequency of 50 Hz. What is its time period?",
+  "correct_answer": "0.02 s",
+  "incorrect_answers": [
+   "50 s",
+   "0.2 s",
+   "0.002 s"
+  ],
+  "explanation": "T = 1 ÷ f = 1 ÷ 50 = 0.02 s.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "1/50",
+   "expected": 0.02
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-EE-ACF-003",
+  "name": "Electrical Engineering",
+  "subject": "Electrical Engineering",
+  "chapter": "A.C. Fundamentals",
+  "question": "What is the reactance of a 0.1 H inductor at 50 Hz? (Take π = 3.14)",
+  "correct_answer": "31.4 Ω",
+  "incorrect_answers": [
+   "5 Ω",
+   "15.7 Ω",
+   "314 Ω"
+  ],
+  "explanation": "XL = 2πfL = 2 × 3.14 × 50 × 0.1 = 31.4 Ω.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "2*3.14*50*0.1",
+   "expected": 31.4
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-EE-ACF-004",
+  "name": "Electrical Engineering",
+  "subject": "Electrical Engineering",
+  "chapter": "A.C. Fundamentals",
+  "question": "A load takes 800 W of real power and 1000 VA of apparent power. What is its power factor?",
+  "correct_answer": "0.8",
+  "incorrect_answers": [
+   "1.25",
+   "0.2",
+   "1.8"
+  ],
+  "explanation": "Power factor = real power ÷ apparent power = 0.8.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "800/1000",
+   "expected": 0.8
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-EE-ACF-005",
+  "name": "Electrical Engineering",
+  "subject": "Electrical Engineering",
+  "chapter": "A.C. Fundamentals",
+  "question": "A circuit has a resistance of 3 Ω and a reactance of 4 Ω in series. What is its impedance?",
+  "correct_answer": "5 Ω",
+  "incorrect_answers": [
+   "7 Ω",
+   "1 Ω",
+   "12 Ω"
+  ],
+  "explanation": "Z = √(3² + 4²) = 5 Ω.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(3**2+4**2)**0.5",
+   "expected": 5
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

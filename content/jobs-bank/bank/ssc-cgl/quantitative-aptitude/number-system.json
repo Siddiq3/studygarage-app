@@ -1,0 +1,83 @@
+[
+ {
+  "id": "SSCCGL-QA-NUM-001",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Number system",
+  "question": "Which of these numbers is divisible by 9?",
+  "correct_answer": "738",
+  "incorrect_answers": [
+   "745",
+   "812",
+   "931"
+  ],
+  "explanation": "A number is divisible by 9 when its digit sum is divisible by 9. 7 + 3 + 8 = 18, which is divisible by 9.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(7+3+8)/9",
+   "expected": 2
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-NUM-002",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Number system",
+  "question": "The sum of three consecutive even numbers is 78. What is the largest of them?",
+  "correct_answer": "28",
+  "incorrect_answers": [
+   "26",
+   "24",
+   "30"
+  ],
+  "explanation": "Let the numbers be x, x + 2 and x + 4. 3x + 6 = 78, so x = 24 and the largest is 28.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(78-6)/3+4",
+   "expected": 28
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-NUM-003",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Number system",
+  "question": "What is the smallest two-digit number that leaves remainder 3 when divided by 4, 6 and 9?",
+  "correct_answer": "39",
+  "incorrect_answers": [
+   "36",
+   "33",
+   "75"
+  ],
+  "explanation": "LCM of 4, 6 and 9 is 36. The number is 36 + 3 = 39.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "4*9+3",
+   "expected": 39
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

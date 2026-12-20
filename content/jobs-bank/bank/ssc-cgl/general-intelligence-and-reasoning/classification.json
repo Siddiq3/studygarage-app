@@ -1,0 +1,186 @@
+[
+ {
+  "id": "SSCCGL-GIR-CLS-001",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Classification",
+  "question": "Which word does not belong with the others: Mango, Rose, Banana, Guava?",
+  "correct_answer": "Rose",
+  "incorrect_answers": [
+   "Mango",
+   "Banana",
+   "Guava"
+  ],
+  "explanation": "Mango, banana and guava are fruits. Rose is a flower.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-CLS-002",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Classification",
+  "question": "Which number does not belong with the others: 2, 3, 5, 9, 11?",
+  "correct_answer": "9",
+  "incorrect_answers": [
+   "2",
+   "5",
+   "11"
+  ],
+  "explanation": "All the others are prime numbers. 9 = 3 × 3.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-CLS-003",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Classification",
+  "question": "Which word does not belong with the others: Godavari, Krishna, Himalaya, Kaveri?",
+  "correct_answer": "Himalaya",
+  "incorrect_answers": [
+   "Godavari",
+   "Krishna",
+   "Kaveri"
+  ],
+  "explanation": "Godavari, Krishna and Kaveri are rivers. The Himalaya is a mountain range.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-CLS-004",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Classification",
+  "question": "Which number does not belong with the others: 16, 25, 36, 48, 64?",
+  "correct_answer": "48",
+  "incorrect_answers": [
+   "16",
+   "36",
+   "64"
+  ],
+  "explanation": "The others are perfect squares. 48 is not.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-CLS-005",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Classification",
+  "question": "Which word does not belong with the others: Metre, Kilogram, Kilometre, Centimetre?",
+  "correct_answer": "Kilogram",
+  "incorrect_answers": [
+   "Metre",
+   "Kilometre",
+   "Centimetre"
+  ],
+  "explanation": "The others measure length. A kilogram measures mass.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-CLS-006",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Classification",
+  "question": "Which letter group does not belong with the others: BD, FH, JL, NQ?",
+  "correct_answer": "NQ",
+  "incorrect_answers": [
+   "BD",
+   "FH",
+   "JL"
+  ],
+  "explanation": "In the others the two letters are 2 apart. N and Q are 3 apart.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-CLS-007",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Classification",
+  "question": "Which word does not belong with the others: Keyboard, Mouse, Microscope, Monitor?",
+  "correct_answer": "Microscope",
+  "incorrect_answers": [
+   "Keyboard",
+   "Mouse",
+   "Monitor"
+  ],
+  "explanation": "Keyboard, mouse and monitor are parts of a computer. A microscope is not.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-CLS-008",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Classification",
+  "question": "Which number does not belong with the others: 121, 143, 165, 187, 198?",
+  "correct_answer": "198",
+  "incorrect_answers": [
+   "121",
+   "143",
+   "187"
+  ],
+  "explanation": "121, 143, 165 and 187 are 11 × 11, 13, 15 and 17, all odd multiples. 198 = 11 × 18 is even.",
+  "difficulty": "hard",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

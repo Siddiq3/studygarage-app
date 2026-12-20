@@ -17,6 +17,8 @@
     "@expo/vector-icons": "^14.1.0",
     "@heroicons/react": "^2.0.18",
     "@react-native-async-storage/async-storage": "2.1.2",
+    "@react-native-firebase/analytics": "^22.4.0",
+    "@react-native-firebase/app": "^22.4.0",
     "@react-native-google-signin/google-signin": "^10.0.1",
     "@react-navigation/bottom-tabs": "^6.5.8",
     "@react-navigation/native": "^6.1.10",
@@ -53,6 +55,7 @@
     "react-native": "0.79.5",
     "react-native-element-dropdown": "^2.10.1",
     "react-native-gesture-handler": "~2.24.0",
+    "react-native-google-mobile-ads": "15.8.3",
     "react-native-gradle-plugin": "^0.71.16",
     "react-native-heroicons": "^3.2.0",
     "react-native-onesignal": "^5.2.13",
@@ -70,8 +73,7 @@
     "react-native-vector-icons": "^10.0.2",
     "react-native-webview": "13.13.5",
     "react-native-worklets": "^0.5.2",
-    "react-redux": "^8.1.2",
-    "unity-levelplay-mediation": "^9.0.0"
+    "react-redux": "^8.1.2"
   },
   "devDependencies": {
     "@babel/core": "^7.20.0",

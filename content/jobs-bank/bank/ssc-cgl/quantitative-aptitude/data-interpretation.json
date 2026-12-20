@@ -1,0 +1,164 @@
+[
+ {
+  "id": "SSCCGL-QA-DIN-001",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Data interpretation",
+  "question": "A shop sold these units: January 120, February 150, March 90, April 180, May 160. What were its average monthly sales?",
+  "correct_answer": "140 units",
+  "incorrect_answers": [
+   "150 units",
+   "130 units",
+   "160 units"
+  ],
+  "explanation": "Total = 700. Average = 700 ÷ 5 = 140.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(120+150+90+180+160)/5",
+   "expected": 140
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-DIN-002",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Data interpretation",
+  "question": "A shop sold these units: January 120, February 150, March 90, April 180, May 160. By what percentage did sales rise from January to April?",
+  "correct_answer": "50%",
+  "incorrect_answers": [
+   "60%",
+   "33.33%",
+   "150%"
+  ],
+  "explanation": "(180 − 120) ÷ 120 × 100 = 50%.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(180-120)/120*100",
+   "expected": 50
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-DIN-003",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Data interpretation",
+  "question": "A shop sold these units: January 120, February 150, March 90, April 180, May 160. What is the ratio of February's sales to May's?",
+  "correct_answer": "15 : 16",
+  "incorrect_answers": [
+   "16 : 15",
+   "3 : 4",
+   "5 : 6"
+  ],
+  "explanation": "150 : 160 = 15 : 16.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "150/160 == 15/16",
+   "expected": true
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-DIN-004",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Data interpretation",
+  "question": "A shop sold these units: January 120, February 150, March 90, April 180, May 160. What share of the five months' total was sold in March?",
+  "correct_answer": "About 12.9%",
+  "incorrect_answers": [
+   "About 15%",
+   "About 9%",
+   "About 18%"
+  ],
+  "explanation": "90 ÷ 700 × 100 ≈ 12.86%.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "90/700*100",
+   "expected": 12.857142857142856
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-DIN-005",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Data interpretation",
+  "question": "A college has 400 Science, 250 Arts and 350 Commerce students. In a pie chart of these students, what angle does Arts take?",
+  "correct_answer": "90°",
+  "incorrect_answers": [
+   "100°",
+   "72°",
+   "120°"
+  ],
+  "explanation": "250 ÷ 1000 × 360° = 90°.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "250/(400+250+350)*360",
+   "expected": 90
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-DIN-006",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Data interpretation",
+  "question": "A college has 400 Science, 250 Arts and 350 Commerce students. By what percentage does Commerce exceed Arts?",
+  "correct_answer": "40%",
+  "incorrect_answers": [
+   "28.57%",
+   "100%",
+   "35%"
+  ],
+  "explanation": "(350 − 250) ÷ 250 × 100 = 40%.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(350-250)/250*100",
+   "expected": 40
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

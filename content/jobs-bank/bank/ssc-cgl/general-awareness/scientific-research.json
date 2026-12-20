@@ -1,0 +1,140 @@
+[
+ {
+  "id": "SSCCGL-GA-SCI-001",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "Scientific research",
+  "question": "What is the SI unit of force?",
+  "correct_answer": "Newton",
+  "incorrect_answers": [
+   "Joule",
+   "Watt",
+   "Pascal"
+  ],
+  "explanation": "Force is measured in newtons. Joule is energy, watt is power and pascal is pressure. Source: NCERT Class 9 Science, 'Force and Laws of Motion'.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GA-SCI-002",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "Scientific research",
+  "question": "What is the chemical formula of water?",
+  "correct_answer": "H2O",
+  "incorrect_answers": [
+   "CO2",
+   "O2",
+   "H2O2"
+  ],
+  "explanation": "Water has two hydrogen atoms and one oxygen atom. Source: NCERT Class 9 Science, 'Atoms and Molecules'.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GA-SCI-003",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "Scientific research",
+  "question": "Which gas do plants absorb from the air during photosynthesis?",
+  "correct_answer": "Carbon dioxide",
+  "incorrect_answers": [
+   "Oxygen",
+   "Nitrogen",
+   "Hydrogen"
+  ],
+  "explanation": "Plants take in carbon dioxide and release oxygen. Source: NCERT Class 10 Science, 'Life Processes'.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GA-SCI-004",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "Scientific research",
+  "question": "Which organ in the human body produces insulin?",
+  "correct_answer": "Pancreas",
+  "incorrect_answers": [
+   "Liver",
+   "Kidney",
+   "Heart"
+  ],
+  "explanation": "Insulin is made by beta cells in the pancreas. Source: NCERT Class 10 Science, 'Control and Coordination'.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GA-SCI-005",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "Scientific research",
+  "question": "What is the pH of pure water at room temperature?",
+  "correct_answer": "7",
+  "incorrect_answers": [
+   "0",
+   "14",
+   "5"
+  ],
+  "explanation": "Pure water is neutral, with a pH of 7. Source: NCERT Class 10 Science, 'Acids, Bases and Salts'.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GA-SCI-006",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "Scientific research",
+  "question": "Which is the hardest natural substance?",
+  "correct_answer": "Diamond",
+  "incorrect_answers": [
+   "Gold",
+   "Iron",
+   "Quartz"
+  ],
+  "explanation": "Diamond, a form of carbon, is the hardest natural material. Source: NCERT Class 10 Science, 'Carbon and its Compounds'.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

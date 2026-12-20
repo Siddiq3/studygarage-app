@@ -1,0 +1,133 @@
+[
+ {
+  "id": "SSCJE-CE-EMC-001",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Engineering Mechanics",
+  "question": "Two forces of 3 N and 4 N act at right angles on a point. What is their resultant?",
+  "correct_answer": "5 N",
+  "incorrect_answers": [
+   "7 N",
+   "1 N",
+   "12 N"
+  ],
+  "explanation": "Resultant = √(3² + 4²) = 5 N.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(3**2+4**2)**0.5",
+   "expected": 5
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-CE-EMC-002",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Engineering Mechanics",
+  "question": "A 20 N force acts at a perpendicular distance of 0.5 m from a point. What is its moment about the point?",
+  "correct_answer": "10 N·m",
+  "incorrect_answers": [
+   "40 N·m",
+   "20.5 N·m",
+   "0.025 N·m"
+  ],
+  "explanation": "Moment = force × perpendicular distance = 20 × 0.5 = 10 N·m.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "20*0.5",
+   "expected": 10
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-CE-EMC-003",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Engineering Mechanics",
+  "question": "What is the weight of a 10 kg mass? (Take g = 9.8 m/s²)",
+  "correct_answer": "98 N",
+  "incorrect_answers": [
+   "10 N",
+   "9.8 N",
+   "980 N"
+  ],
+  "explanation": "Weight = mg = 10 × 9.8 = 98 N.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "10*9.8",
+   "expected": 98
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-CE-EMC-004",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Engineering Mechanics",
+  "question": "A block just starts to slide when a plane is tilted to 45°. What is the coefficient of static friction?",
+  "correct_answer": "1",
+  "incorrect_answers": [
+   "0.5",
+   "0.707",
+   "0"
+  ],
+  "explanation": "At the angle of repose, μ = tan θ = tan 45° = 1. Source: NCERT Class 11 Physics, Laws of Motion.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-CE-EMC-005",
+  "name": "Civil Engineering",
+  "subject": "Civil Engineering",
+  "chapter": "Engineering Mechanics",
+  "question": "A 5 kg body accelerates at 2 m/s². What net force acts on it?",
+  "correct_answer": "10 N",
+  "incorrect_answers": [
+   "2.5 N",
+   "7 N",
+   "3 N"
+  ],
+  "explanation": "F = ma = 5 × 2 = 10 N.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "5*2",
+   "expected": 10
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

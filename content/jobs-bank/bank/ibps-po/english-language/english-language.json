@@ -1,0 +1,370 @@
+[
+ {
+  "id": "IBPSPO-EL-ENG-001",
+  "name": "English Language",
+  "subject": "English Language",
+  "chapter": "English Language",
+  "question": "What does 'to break the ice' mean?",
+  "correct_answer": "To start a conversation in an awkward situation",
+  "incorrect_answers": [
+   "To break something by mistake",
+   "To end a friendship",
+   "To feel very cold"
+  ],
+  "explanation": "Breaking the ice means easing tension so people start talking.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-EL-ENG-002",
+  "name": "English Language",
+  "subject": "English Language",
+  "chapter": "English Language",
+  "question": "What does 'a piece of cake' mean?",
+  "correct_answer": "Something very easy",
+  "incorrect_answers": [
+   "A sweet reward",
+   "A small share",
+   "Something expensive"
+  ],
+  "explanation": "A piece of cake means a very easy task.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-EL-ENG-003",
+  "name": "English Language",
+  "subject": "English Language",
+  "chapter": "English Language",
+  "question": "What does 'to burn the midnight oil' mean?",
+  "correct_answer": "To work or study late into the night",
+  "incorrect_answers": [
+   "To waste money",
+   "To cause a fire",
+   "To get angry"
+  ],
+  "explanation": "It means staying up late to work or study.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-EL-ENG-004",
+  "name": "English Language",
+  "subject": "English Language",
+  "chapter": "English Language",
+  "question": "What does 'once in a blue moon' mean?",
+  "correct_answer": "Very rarely",
+  "incorrect_answers": [
+   "Every month",
+   "At night",
+   "Never"
+  ],
+  "explanation": "It means something that happens very rarely.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-EL-ENG-005",
+  "name": "English Language",
+  "subject": "English Language",
+  "chapter": "English Language",
+  "question": "What does 'to hit the nail on the head' mean?",
+  "correct_answer": "To describe something exactly right",
+  "incorrect_answers": [
+   "To hurt yourself",
+   "To fail badly",
+   "To work with tools"
+  ],
+  "explanation": "It means saying exactly the right thing.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-EL-ENG-006",
+  "name": "English Language",
+  "subject": "English Language",
+  "chapter": "English Language",
+  "question": "What does 'to turn a deaf ear' mean?",
+  "correct_answer": "To ignore a request",
+  "incorrect_answers": [
+   "To be unable to hear",
+   "To listen carefully",
+   "To speak loudly"
+  ],
+  "explanation": "It means deliberately not paying attention to something.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-EL-ENG-007",
+  "name": "English Language",
+  "subject": "English Language",
+  "chapter": "English Language",
+  "question": "What does 'to bite off more than you can chew' mean?",
+  "correct_answer": "To take on more than you can manage",
+  "incorrect_answers": [
+   "To eat too fast",
+   "To speak rudely",
+   "To save for later"
+  ],
+  "explanation": "It means taking on a task that is too big for you.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-EL-ENG-008",
+  "name": "English Language",
+  "subject": "English Language",
+  "chapter": "English Language",
+  "question": "What does 'at the eleventh hour' mean?",
+  "correct_answer": "At the last possible moment",
+  "incorrect_answers": [
+   "At 11 o'clock",
+   "Very early",
+   "After a long delay"
+  ],
+  "explanation": "It means just before it is too late.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-EL-ENG-009",
+  "name": "English Language",
+  "subject": "English Language",
+  "chapter": "English Language",
+  "question": "One word for: a person who can speak two languages",
+  "correct_answer": "Bilingual",
+  "incorrect_answers": [
+   "Linguist",
+   "Translator",
+   "Polyglot"
+  ],
+  "explanation": "Bilingual means able to speak two languages. A polyglot speaks many.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-EL-ENG-010",
+  "name": "English Language",
+  "subject": "English Language",
+  "chapter": "English Language",
+  "question": "One word for: a place where birds are kept",
+  "correct_answer": "Aviary",
+  "incorrect_answers": [
+   "Aquarium",
+   "Apiary",
+   "Kennel"
+  ],
+  "explanation": "An aviary holds birds. An apiary holds bees, and an aquarium holds fish.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-EL-ENG-011",
+  "name": "English Language",
+  "subject": "English Language",
+  "chapter": "English Language",
+  "question": "One word for: a person who does not eat meat",
+  "correct_answer": "Vegetarian",
+  "incorrect_answers": [
+   "Carnivore",
+   "Herbivore",
+   "Vegan"
+  ],
+  "explanation": "A vegetarian does not eat meat. A vegan also avoids all animal products.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-EL-ENG-012",
+  "name": "English Language",
+  "subject": "English Language",
+  "chapter": "English Language",
+  "question": "One word for: a speech made without preparation",
+  "correct_answer": "Extempore",
+  "incorrect_answers": [
+   "Lecture",
+   "Sermon",
+   "Monologue"
+  ],
+  "explanation": "Extempore means spoken without preparation.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-EL-ENG-013",
+  "name": "English Language",
+  "subject": "English Language",
+  "chapter": "English Language",
+  "question": "One word for: a person who loves his or her country",
+  "correct_answer": "Patriot",
+  "incorrect_answers": [
+   "Pilgrim",
+   "Traitor",
+   "Citizen"
+  ],
+  "explanation": "A patriot loves and supports their country.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-EL-ENG-014",
+  "name": "English Language",
+  "subject": "English Language",
+  "chapter": "English Language",
+  "question": "One word for: something that cannot be read",
+  "correct_answer": "Illegible",
+  "incorrect_answers": [
+   "Invisible",
+   "Illiterate",
+   "Incomplete"
+  ],
+  "explanation": "Illegible writing cannot be read.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-EL-ENG-015",
+  "name": "English Language",
+  "subject": "English Language",
+  "chapter": "English Language",
+  "question": "One word for: a list of items to be discussed at a meeting",
+  "correct_answer": "Agenda",
+  "incorrect_answers": [
+   "Minutes",
+   "Schedule",
+   "Catalogue"
+  ],
+  "explanation": "An agenda lists what a meeting will discuss. Minutes record what was said.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-EL-ENG-016",
+  "name": "English Language",
+  "subject": "English Language",
+  "chapter": "English Language",
+  "question": "One word for: a government by the people",
+  "correct_answer": "Democracy",
+  "incorrect_answers": [
+   "Monarchy",
+   "Autocracy",
+   "Bureaucracy"
+  ],
+  "explanation": "In a democracy, the people choose their government.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]
