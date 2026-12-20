@@ -15,7 +15,19 @@ const GROUPS = {
   "English Language": "English",
   "General Awareness": "General awareness",
 };
-export const COMMON_GROUPS = ["Maths", "Reasoning", "English", "General awareness"];
+// State general knowledge comes from that state's Group 2 bank and is shown only for jobs in that state.
+const STATE_SOURCES = [
+  { examId: "appsc-group2", state: "Andhra Pradesh", group: "Andhra Pradesh general knowledge" },
+  { examId: "tgpsc-group2", state: "Telangana", group: "Telangana general knowledge" },
+];
+export const COMMON_GROUPS = [
+  ...STATE_SOURCES.map((source) => source.group),
+  "Maths",
+  "Reasoning",
+  "English",
+  "General awareness",
+];
+const stateSourcesFor = (job) => STATE_SOURCES.filter((source) => job?.states?.includes(source.state));
 
 // The goal a job's results are saved under: its exam when it has a verified exam page, otherwise the job itself.
 export const goalIdForJob = (job) => {
@@ -29,11 +41,18 @@ const fetchIndex = (examId) =>
     .then((data) => (Array.isArray(data?.results) ? data.results : []))
     .catch(() => []);
 
-// Every common topic once, with the exam whose files hold its questions.
-export const loadCommonTopics = async () => {
-  const lists = await Promise.all(SOURCES.map(fetchIndex));
+// Every common topic once, with the exam whose files hold its questions, then the job's state topics.
+export const loadCommonTopics = async (job) => {
+  const states = stateSourcesFor(job);
+  const [lists, stateLists] = await Promise.all([
+    Promise.all(SOURCES.map(fetchIndex)),
+    Promise.all(states.map((source) => fetchIndex(source.examId))),
+  ]);
   const seen = new Set();
   const topics = [];
+  stateLists.forEach((list, at) => {
+    for (const topic of list) topics.push({ ...topic, group: states[at].group, examId: states[at].examId });
+  });
   lists.forEach((list, at) => {
     for (const topic of list) {
       const group = GROUPS[topic.subject];
@@ -46,22 +65,30 @@ export const loadCommonTopics = async () => {
   return topics;
 };
 
-let cache = null;
-export function useCommonTopics() {
-  const [topics, setTopics] = useState(cache);
+// Cached per state mix, since jobs in different states get different topics.
+const cache = {};
+const cacheKey = (job) => stateSourcesFor(job).map((source) => source.examId).join(",") || "none";
+export function useCommonTopics(job) {
+  const key = cacheKey(job);
+  const [loaded, setLoaded] = useState(() => ({ key, topics: cache[key] || null }));
   useEffect(() => {
-    if (cache) return undefined;
+    if (cache[key]) {
+      setLoaded({ key, topics: cache[key] });
+      return undefined;
+    }
     let active = true;
-    loadCommonTopics().then((list) => {
+    loadCommonTopics(job).then((list) => {
       // An empty list may be a network failure, so it is not kept.
-      if (list.length) cache = list;
-      if (active) setTopics(list);
+      if (list.length) cache[key] = list;
+      if (active) setLoaded({ key, topics: list });
     });
     return () => {
       active = false;
     };
-  }, []);
-  return topics;
+    // The key holds everything about the job that changes the topics.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [key]);
+  return loaded.key === key ? loaded.topics : null;
 }
 
 export const startCommonQuiz = (navigation, topic, goalId, stateBoard) =>

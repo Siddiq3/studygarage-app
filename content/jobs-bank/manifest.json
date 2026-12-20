@@ -36,5 +36,22 @@
       "Electrical Engineering": { "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.1", "topics": ["Fundamentals of Electrical Engineering", "Magnetic Circuits", "A.C. Fundamentals", "Electrical Machines"] },
       "Mechanical Engineering": { "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.2", "topics": ["Engineering Mechanics", "Strength of Materials", "Theory of Machines", "Thermal Engineering"] }
     }
+  },
+  "appsc-group2": {
+    "name": "APPSC Group 2",
+    "source": "APPSC Group II syllabus dated 27 Apr 2023, listed on the APPSC syllabus page and read from a copy published by Eenadu. Only the Andhra Pradesh topics are here; general studies come from the other exams.",
+    "subjects": {
+      "Social and Cultural History of Andhra Pradesh": { "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Main Paper I, Section A", "topics": ["Ancient Andhra", "Andhradesa, 11th to 16th century", "Freedom movement in Andhra", "Formation of Andhra Pradesh", "Art and culture of Andhra Pradesh"] },
+      "Geography": { "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Screening Test, Geography", "topics": ["Geography of Andhra Pradesh"] }
+    }
+  },
+  "tgpsc-group2": {
+    "name": "TGPSC Group 2",
+    "source": "TSPSC Group II scheme and syllabus, Annexure III of Notification 28/2022, read from a copy because the TGPSC site could not be opened. Only the Telangana topics are here; general studies come from the other exams.",
+    "subjects": {
+      "Socio-Cultural History of Telangana": { "syllabus_ref": "TSPSC Group II syllabus, Notification 28/2022, Paper II, Section I, items 4 and 5", "topics": ["Ancient and medieval Telangana", "Asaf Jahi period"] },
+      "Telangana Movement and State Formation": { "syllabus_ref": "TSPSC Group II syllabus, Notification 28/2022, Paper IV", "topics": ["Telangana Movement and State Formation"] },
+      "General Studies": { "syllabus_ref": "TSPSC Group II syllabus, Notification 28/2022, Paper I, item 7", "topics": ["Society, culture and heritage of Telangana"] }
+    }
   }
 }

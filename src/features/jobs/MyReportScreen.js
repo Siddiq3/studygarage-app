@@ -81,7 +81,7 @@ export default function MyReportScreen({ navigation, route }) {
   const goalId = job ? goalIdForJob(job) : examId;
   const exam = JOB_EXAMS.find((item) => item.id === goalId);
   const common = Boolean(job && !exam);
-  const commonTopics = useCommonTopics();
+  const commonTopics = useCommonTopics(job);
   const [examTopics, setTopics] = useState(null);
   const topics = common ? commonTopics : examTopics;
   const header = common ? { icon: "briefcase-outline", name: t(job.name) } : exam;

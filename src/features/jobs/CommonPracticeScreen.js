@@ -31,8 +31,8 @@ export default function CommonPracticeScreen({ navigation, route }) {
   const { jobId, stateBoard } = route?.params || {};
   const { t } = useCareerLanguage(stateBoard);
   const { goals } = useJobStore();
-  const topics = useCommonTopics();
   const job = JOBS.find((item) => item.id === jobId);
+  const topics = useCommonTopics(job);
   const goalId = job ? goalIdForJob(job) : null;
   const goal = goalId ? goals[goalId] : null;
   const history = goal?.quizHistory || [];

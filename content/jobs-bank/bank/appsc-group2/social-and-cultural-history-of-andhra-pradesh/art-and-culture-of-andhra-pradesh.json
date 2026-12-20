@@ -1,0 +1,90 @@
+[
+ {
+  "id": "APPSC2-HIS-ART-001",
+  "name": "Social and Cultural History of Andhra Pradesh",
+  "subject": "Social and Cultural History of Andhra Pradesh",
+  "chapter": "Art and culture of Andhra Pradesh",
+  "question": "The Kuchipudi dance form takes its name from a village in which district of Andhra Pradesh?",
+  "correct_answer": "Krishna",
+  "incorrect_answers": [
+   "Guntur",
+   "Kurnool",
+   "Srikakulam"
+  ],
+  "explanation": "Kuchipudi is a village in the Krishna district of Andhra Pradesh. Source: CCRT (Ministry of Culture), Kuchipudi.",
+  "difficulty": "medium",
+  "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Main Paper I, Section A",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSC2-HIS-ART-002",
+  "name": "Social and Cultural History of Andhra Pradesh",
+  "subject": "Social and Cultural History of Andhra Pradesh",
+  "chapter": "Art and culture of Andhra Pradesh",
+  "question": "Who composed the Bhamakalapam, still the central piece of Kuchipudi?",
+  "correct_answer": "Siddhendra Yogi",
+  "incorrect_answers": [
+   "Annamacharya",
+   "Tyagaraja",
+   "Potana"
+  ],
+  "explanation": "Siddhendra Yogi, a 17th-century Vaishnava poet, composed the Bhamakalapam. Source: CCRT (Ministry of Culture), Kuchipudi.",
+  "difficulty": "medium",
+  "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Main Paper I, Section A",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSC2-HIS-ART-003",
+  "name": "Social and Cultural History of Andhra Pradesh",
+  "subject": "Social and Cultural History of Andhra Pradesh",
+  "chapter": "Art and culture of Andhra Pradesh",
+  "question": "Which of these registered Geographical Indications is from Andhra Pradesh?",
+  "correct_answer": "Etikoppaka toys",
+  "incorrect_answers": [
+   "Nirmal toys",
+   "Pochampalli Ikat",
+   "Gadwal sarees"
+  ],
+  "explanation": "Etikoppaka toys are from Andhra Pradesh. Nirmal toys, Pochampalli Ikat and Gadwal sarees are from Telangana. Source: NIFT Hyderabad list of registered Geographical Indications from Telangana and Andhra Pradesh.",
+  "difficulty": "easy",
+  "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Main Paper I, Section A",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSC2-HIS-ART-004",
+  "name": "Social and Cultural History of Andhra Pradesh",
+  "subject": "Social and Cultural History of Andhra Pradesh",
+  "chapter": "Art and culture of Andhra Pradesh",
+  "question": "Kondapalli Bommalu, a registered Geographical Indication of Andhra Pradesh, are what kind of craft?",
+  "correct_answer": "Wooden toys",
+  "incorrect_answers": [
+   "Brass bells",
+   "Silk sarees",
+   "Stone carvings"
+  ],
+  "explanation": "Kondapalli Bommalu are wooden toys and handicrafts. Source: NIFT Hyderabad list of registered Geographical Indications from Telangana and Andhra Pradesh.",
+  "difficulty": "easy",
+  "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Main Paper I, Section A",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ }
+]
