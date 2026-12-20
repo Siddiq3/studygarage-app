@@ -20,9 +20,10 @@
    "expected": 2
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -46,9 +47,10 @@
    "expected": 28
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -72,9 +74,10 @@
    "expected": 39
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  }
 ]
