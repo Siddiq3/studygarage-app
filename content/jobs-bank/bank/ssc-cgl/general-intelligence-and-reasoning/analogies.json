@@ -1,0 +1,194 @@
+[
+ {
+  "id": "SSCCGL-GIR-ANA-001",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Analogies",
+  "question": "Doctor : Hospital :: Teacher : ?",
+  "correct_answer": "School",
+  "incorrect_answers": [
+   "Book",
+   "Student",
+   "Class test"
+  ],
+  "explanation": "A doctor works in a hospital, and a teacher works in a school.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-ANA-002",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Analogies",
+  "question": "Bird : Nest :: Bee : ?",
+  "correct_answer": "Hive",
+  "incorrect_answers": [
+   "Honey",
+   "Flower",
+   "Den"
+  ],
+  "explanation": "A bird lives in a nest, and a bee lives in a hive.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-ANA-003",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Analogies",
+  "question": "4 : 16 :: 7 : ?",
+  "correct_answer": "49",
+  "incorrect_answers": [
+   "28",
+   "14",
+   "56"
+  ],
+  "explanation": "16 is 4 squared, so the answer is 7 squared, 49.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "7**2",
+   "expected": 49
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-ANA-004",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Analogies",
+  "question": "Pen : Write :: Knife : ?",
+  "correct_answer": "Cut",
+  "incorrect_answers": [
+   "Sharp",
+   "Steel",
+   "Kitchen"
+  ],
+  "explanation": "A pen is used to write, and a knife is used to cut.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-ANA-005",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Analogies",
+  "question": "ACE : BDF :: GIK : ?",
+  "correct_answer": "HJL",
+  "incorrect_answers": [
+   "HIJ",
+   "IKM",
+   "GHI"
+  ],
+  "explanation": "Each letter moves one place forward: G→H, I→J, K→L.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-ANA-006",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Analogies",
+  "question": "3 : 28 :: 4 : ?",
+  "correct_answer": "65",
+  "incorrect_answers": [
+   "64",
+   "56",
+   "48"
+  ],
+  "explanation": "28 is 3 cubed plus 1, so the answer is 4 cubed plus 1, 65.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "4**3+1",
+   "expected": 65
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-ANA-007",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Analogies",
+  "question": "Cricket : Bat :: Badminton : ?",
+  "correct_answer": "Racket",
+  "incorrect_answers": [
+   "Net",
+   "Court",
+   "Ball"
+  ],
+  "explanation": "Cricket is played with a bat, and badminton with a racket.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-ANA-008",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Analogies",
+  "question": "Thermometer : Temperature :: Barometer : ?",
+  "correct_answer": "Air pressure",
+  "incorrect_answers": [
+   "Height",
+   "Humidity",
+   "Rainfall"
+  ],
+  "explanation": "A thermometer measures temperature, and a barometer measures air pressure.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

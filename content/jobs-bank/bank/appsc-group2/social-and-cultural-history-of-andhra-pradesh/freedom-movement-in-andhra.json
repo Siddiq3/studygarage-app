@@ -1,0 +1,71 @@
+[
+ {
+  "id": "APPSC2-HIS-FRE-001",
+  "name": "Social and Cultural History of Andhra Pradesh",
+  "subject": "Social and Cultural History of Andhra Pradesh",
+  "chapter": "Freedom movement in Andhra",
+  "question": "In the early 1920s, Alluri Sitarama Raju led a guerrilla movement in which hills of Andhra Pradesh?",
+  "correct_answer": "Gudem Hills",
+  "incorrect_answers": [
+   "Nallamala Hills",
+   "Nilgiri Hills",
+   "Garo Hills"
+  ],
+  "explanation": "The movement spread in the Gudem Hills of Andhra Pradesh. Source: NCERT Class 10 History, Nationalism in India.",
+  "difficulty": "easy",
+  "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Main Paper I, Section A",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSC2-HIS-FRE-002",
+  "name": "Social and Cultural History of Andhra Pradesh",
+  "subject": "Social and Cultural History of Andhra Pradesh",
+  "chapter": "Freedom movement in Andhra",
+  "question": "Alluri Sitarama Raju said he was inspired by which movement, though he believed force was needed to free India?",
+  "correct_answer": "The Non-Cooperation Movement",
+  "incorrect_answers": [
+   "The Quit India Movement",
+   "The Civil Disobedience Movement",
+   "The Revolt of 1857"
+  ],
+  "explanation": "He praised Gandhi and said he drew inspiration from the Non-Cooperation Movement. Source: NCERT Class 10 History, Nationalism in India.",
+  "difficulty": "medium",
+  "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Main Paper I, Section A",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSC2-HIS-FRE-003",
+  "name": "Social and Cultural History of Andhra Pradesh",
+  "subject": "Social and Cultural History of Andhra Pradesh",
+  "chapter": "Freedom movement in Andhra",
+  "question": "In which year was Alluri Sitarama Raju captured and executed?",
+  "correct_answer": "1924",
+  "incorrect_answers": [
+   "1922",
+   "1931",
+   "1942"
+  ],
+  "explanation": "He was captured and executed in 1924. Source: NCERT Class 10 History, Nationalism in India.",
+  "difficulty": "medium",
+  "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Main Paper I, Section A",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

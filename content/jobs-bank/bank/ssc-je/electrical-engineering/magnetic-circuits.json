@@ -1,0 +1,133 @@
+[
+ {
+  "id": "SSCJE-EE-MAG-001",
+  "name": "Electrical Engineering",
+  "subject": "Electrical Engineering",
+  "chapter": "Magnetic Circuits",
+  "question": "A coil of 200 turns carries 3 A. What magnetomotive force does it produce?",
+  "correct_answer": "600 AT",
+  "incorrect_answers": [
+   "66.7 AT",
+   "203 AT",
+   "1200 AT"
+  ],
+  "explanation": "MMF = N × I = 200 × 3 = 600 ampere-turns.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "200*3",
+   "expected": 600
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-EE-MAG-002",
+  "name": "Electrical Engineering",
+  "subject": "Electrical Engineering",
+  "chapter": "Magnetic Circuits",
+  "question": "A magnetic circuit has an MMF of 600 AT and a flux of 0.002 Wb. What is its reluctance?",
+  "correct_answer": "300,000 AT/Wb",
+  "incorrect_answers": [
+   "1.2 AT/Wb",
+   "3,000 AT/Wb",
+   "0.0000033 AT/Wb"
+  ],
+  "explanation": "Reluctance = MMF ÷ flux = 600 ÷ 0.002 = 300,000 AT/Wb.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "600/0.002",
+   "expected": 300000
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-EE-MAG-003",
+  "name": "Electrical Engineering",
+  "subject": "Electrical Engineering",
+  "chapter": "Magnetic Circuits",
+  "question": "A flux of 0.01 Wb passes through an area of 0.05 m². What is the flux density?",
+  "correct_answer": "0.2 T",
+  "incorrect_answers": [
+   "5 T",
+   "0.0005 T",
+   "0.5 T"
+  ],
+  "explanation": "B = Φ ÷ A = 0.01 ÷ 0.05 = 0.2 tesla.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "0.01/0.05",
+   "expected": 0.2
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-EE-MAG-004",
+  "name": "Electrical Engineering",
+  "subject": "Electrical Engineering",
+  "chapter": "Magnetic Circuits",
+  "question": "What is the SI unit of magnetic flux?",
+  "correct_answer": "Weber",
+  "incorrect_answers": [
+   "Tesla",
+   "Henry",
+   "Ampere-turn"
+  ],
+  "explanation": "Magnetic flux is measured in weber (Wb). Source: NCERT Class 12 Physics, Electromagnetic Induction.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-EE-MAG-005",
+  "name": "Electrical Engineering",
+  "subject": "Electrical Engineering",
+  "chapter": "Magnetic Circuits",
+  "question": "The flux through a 100-turn coil changes by 0.02 Wb in 0.1 s. What emf is induced?",
+  "correct_answer": "20 V",
+  "incorrect_answers": [
+   "0.2 V",
+   "2 V",
+   "200 V"
+  ],
+  "explanation": "By Faraday's law, e = N × ΔΦ ÷ Δt = 100 × 0.02 ÷ 0.1 = 20 V.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "100*0.02/0.1",
+   "expected": 20
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

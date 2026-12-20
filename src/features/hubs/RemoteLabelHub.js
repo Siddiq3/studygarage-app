@@ -16,6 +16,9 @@ const safeDecode = (value) => {
   }
 };
 
+// Module-level so the effect below does not refetch on every render.
+const firstResult = (payload) => payload?.results?.[0] || {};
+
 export default function RemoteLabelHub({
   navigation,
   title,
@@ -24,7 +27,7 @@ export default function RemoteLabelHub({
   items,
   variant = 'home',
   contentClassName = 'px-4',
-  extractData = (payload) => payload?.results?.[0] || {},
+  extractData = firstResult,
   footer = null,
   emptyLabel = 'No data available',
 }) {

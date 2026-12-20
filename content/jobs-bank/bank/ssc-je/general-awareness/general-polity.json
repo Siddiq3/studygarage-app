@@ -1,0 +1,186 @@
+[
+ {
+  "id": "SSCJE-GA-POL-001",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "General polity",
+  "question": "On which date did the Constitution of India come into force?",
+  "correct_answer": "26 January 1950",
+  "incorrect_answers": [
+   "15 August 1947",
+   "26 November 1949",
+   "2 October 1950"
+  ],
+  "explanation": "It was adopted on 26 November 1949 and came into force on 26 January 1950, now Republic Day. Source: Constitution of India, Article 394.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-GA-POL-002",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "General polity",
+  "question": "Who chaired the Drafting Committee of the Constituent Assembly?",
+  "correct_answer": "Dr B. R. Ambedkar",
+  "incorrect_answers": [
+   "Dr Rajendra Prasad",
+   "Jawaharlal Nehru",
+   "Sardar Vallabhbhai Patel"
+  ],
+  "explanation": "Dr B. R. Ambedkar chaired the Drafting Committee. Dr Rajendra Prasad was President of the Constituent Assembly. Source: NCERT Class 11 Political Science, Indian Constitution at Work, chapter 1.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-GA-POL-003",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "General polity",
+  "question": "Which part of the Constitution deals with Fundamental Rights?",
+  "correct_answer": "Part III",
+  "incorrect_answers": [
+   "Part IV",
+   "Part II",
+   "Part V"
+  ],
+  "explanation": "Fundamental Rights are in Part III (Articles 12 to 35). Directive Principles are in Part IV. Source: Constitution of India, Part III.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-GA-POL-004",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "General polity",
+  "question": "Which article of the Constitution abolishes untouchability?",
+  "correct_answer": "Article 17",
+  "incorrect_answers": [
+   "Article 14",
+   "Article 21",
+   "Article 32"
+  ],
+  "explanation": "Article 17 abolishes untouchability. Article 14 is equality before law. Source: Constitution of India, Article 17.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-GA-POL-005",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "General polity",
+  "question": "What is the minimum age to become a member of the Lok Sabha?",
+  "correct_answer": "25 years",
+  "incorrect_answers": [
+   "21 years",
+   "30 years",
+   "35 years"
+  ],
+  "explanation": "Article 84 sets 25 years for the Lok Sabha and 30 years for the Rajya Sabha. Source: Constitution of India, Article 84.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-GA-POL-006",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "General polity",
+  "question": "Who appoints the Governor of a state?",
+  "correct_answer": "The President",
+  "incorrect_answers": [
+   "The Chief Minister",
+   "The Prime Minister",
+   "The Chief Justice of India"
+  ],
+  "explanation": "Under Article 155, the President appoints the Governor. Source: Constitution of India, Article 155.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-GA-POL-007",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "General polity",
+  "question": "Which article lets a citizen go directly to the Supreme Court to protect Fundamental Rights?",
+  "correct_answer": "Article 32",
+  "incorrect_answers": [
+   "Article 226",
+   "Article 19",
+   "Article 44"
+  ],
+  "explanation": "Article 32 is the right to constitutional remedies. Article 226 gives similar power to High Courts. Source: Constitution of India, Article 32.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-GA-POL-008",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "General polity",
+  "question": "Which body conducts elections to Parliament and state legislatures?",
+  "correct_answer": "Election Commission of India",
+  "incorrect_answers": [
+   "Supreme Court",
+   "Union Public Service Commission",
+   "Ministry of Home Affairs"
+  ],
+  "explanation": "Article 324 gives this job to the Election Commission of India. Source: Constitution of India, Article 324.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

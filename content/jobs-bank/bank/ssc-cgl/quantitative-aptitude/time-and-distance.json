@@ -1,0 +1,218 @@
+[
+ {
+  "id": "SSCCGL-QA-TD-001",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Time and distance",
+  "question": "Convert 72 km/h into metres per second.",
+  "correct_answer": "20 m/s",
+  "incorrect_answers": [
+   "25 m/s",
+   "18 m/s",
+   "72 m/s"
+  ],
+  "explanation": "Multiply by 5/18: 72 × 5 ÷ 18 = 20 m/s.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "72*5/18",
+   "expected": 20
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-TD-002",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Time and distance",
+  "question": "A train 150 m long passes a pole in 10 seconds. What is its speed in km/h?",
+  "correct_answer": "54 km/h",
+  "incorrect_answers": [
+   "15 km/h",
+   "50 km/h",
+   "45 km/h"
+  ],
+  "explanation": "Speed = 150 ÷ 10 = 15 m/s = 15 × 18 ÷ 5 = 54 km/h.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "150/10*18/5",
+   "expected": 54
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-TD-003",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Time and distance",
+  "question": "A train 200 m long at 72 km/h crosses a 300 m platform. How long does it take?",
+  "correct_answer": "25 seconds",
+  "incorrect_answers": [
+   "20 seconds",
+   "15 seconds",
+   "10 seconds"
+  ],
+  "explanation": "Distance = 200 + 300 = 500 m and speed = 20 m/s, so time = 25 seconds.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(200+300)/(72*5/18)",
+   "expected": 25
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-TD-004",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Time and distance",
+  "question": "A man walks at 5 km/h and reaches his office 6 minutes late. At 6 km/h he is 4 minutes early. How far is the office?",
+  "correct_answer": "5 km",
+  "incorrect_answers": [
+   "6 km",
+   "4 km",
+   "3 km"
+  ],
+  "explanation": "Time difference = 10 minutes = 1/6 hour. d/5 − d/6 = 1/6 gives d/30 = 1/6, so d = 5 km.",
+  "difficulty": "hard",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(10/60)/(1/5-1/6)",
+   "expected": 5
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-TD-005",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Time and distance",
+  "question": "Two trains 120 m and 180 m long run in opposite directions at 40 km/h and 50 km/h. How long do they take to cross each other?",
+  "correct_answer": "12 seconds",
+  "incorrect_answers": [
+   "10 seconds",
+   "15 seconds",
+   "30 seconds"
+  ],
+  "explanation": "Relative speed = 90 km/h = 25 m/s. Distance = 300 m. Time = 12 seconds.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(120+180)/((40+50)*5/18)",
+   "expected": 12
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-TD-006",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Time and distance",
+  "question": "A boat goes 24 km downstream in 2 hours and the same distance upstream in 3 hours. What is the speed of the stream?",
+  "correct_answer": "2 km/h",
+  "incorrect_answers": [
+   "4 km/h",
+   "10 km/h",
+   "3 km/h"
+  ],
+  "explanation": "Downstream speed = 12 and upstream = 8 km/h. Stream speed = (12 − 8) ÷ 2 = 2 km/h.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(24/2-24/3)/2",
+   "expected": 2
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-TD-007",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Time and distance",
+  "question": "A cyclist covers 45 km in 2 hours 30 minutes. What is his speed?",
+  "correct_answer": "18 km/h",
+  "incorrect_answers": [
+   "20 km/h",
+   "15 km/h",
+   "22.5 km/h"
+  ],
+  "explanation": "45 ÷ 2.5 = 18 km/h.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "45/2.5",
+   "expected": 18
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-TD-008",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Time and distance",
+  "question": "A thief runs at 8 km/h. A policeman starts 15 minutes later at 10 km/h. How long after he starts does he catch the thief?",
+  "correct_answer": "1 hour",
+  "incorrect_answers": [
+   "0.5 hours",
+   "1.5 hours",
+   "2 hours"
+  ],
+  "explanation": "Head start = 8 × 0.25 = 2 km. Relative speed = 2 km/h, so it takes 1 hour.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "8*15/60/(10-8)",
+   "expected": 1
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

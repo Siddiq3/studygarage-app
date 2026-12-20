@@ -53,6 +53,8 @@ import ScreenLayoutContainer, {
 import SGSectionHeader from "./src/design-system/components/SGSectionHeader";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import SGEmptyState from "./src/design-system/components/SGEmptyState";
+import { CollegeBody, CollegeHero } from "./src/features/jobs/CollegeHome";
+import { FollowedCountdowns } from "./src/features/jobs/ExamCountdown";
 import PressableScale from "./src/components/ui/PressableScale";
 import { useStreak } from "./src/services/streak/useStreak";
 import useActiveStudyTimer from "./src/hooks/useActiveStudyTimer";
@@ -72,6 +74,7 @@ import { useDailyCheckIn } from "./src/hooks/useDailyCheckIn";
 import useDailyClaimGate from "./src/hooks/useDailyClaimGate";
 import { localStore } from "./src/services/storage/localStore";
 import { toLocalDateKey } from "./src/utils/dateKey";
+import { getSocialLink, openSocialLink } from "./src/utils/socialLinks";
 import useAppSound from "./src/hooks/useAppSound";
 import useReviewPrompt from "./src/hooks/useReviewPrompt";
 import { useIsFocused } from "@react-navigation/native";
@@ -86,19 +89,19 @@ const dockItems = [
   { key: "library", label: "Library", icon: "library-outline" },
   { key: "profile", label: "Profile", icon: "person-outline" },
 ];
+// College students only get what they use: no textbooks, modules or school quizzes.
+const collegeDockItems = [
+  { key: "home", label: "Home", icon: "home-outline" },
+  { key: "jobs", label: "Jobs", icon: "briefcase-outline" },
+  { key: "rewards", label: "Rewards", icon: "wallet-outline" },
+  { key: "profile", label: "Profile", icon: "person-outline" },
+];
 const PROFILE_DRAWER_WIDTH = 280;
 const PROFILE_DRAWER_TAP_GUARD_MS = 180;
 const DAILY_CHECKIN_COINS = 10;
 const DAILY_CLAIM_POPUP_FIRST_INSTALL_DELAY_MS = 3600;
 const DAILY_CLAIM_POPUP_RETURN_DELAY_MS = 2800;
 const DAILY_POPUP_SCROLL_IDLE_MS = 1200;
-const WHATSAPP_CHANNEL_ID = "0029VaAYOji89inaJs4Jhq3U";
-const WHATSAPP_CHANNEL_WEB_URL = `https://www.whatsapp.com/channel/${WHATSAPP_CHANNEL_ID}`;
-const WHATSAPP_CHANNEL_ALT_WEB_URL = `https://whatsapp.com/channel/${WHATSAPP_CHANNEL_ID}`;
-const WHATSAPP_CHANNEL_DEEP_LINK = `whatsapp://channel/${WHATSAPP_CHANNEL_ID}`;
-const WHATSAPP_CHANNEL_INTENT_URL = `intent://channel/${WHATSAPP_CHANNEL_ID}#Intent;scheme=whatsapp;package=com.whatsapp;S.browser_fallback_url=${encodeURIComponent(
-  WHATSAPP_CHANNEL_WEB_URL
-)};end`;
 
 const ACTION_TONES = {
   quiz: { bg: "#F2B632", ink: "#14342A", hint: "#3A3A22" },
@@ -205,6 +208,7 @@ const SecondPage = ({ route, navigation }) => {
   const userName = routeParams?.userName || "Student";
   const stateBoard = routeParams?.stateBoard || "Andhra Pradesh";
   const classValue = routeParams?.classValue || "10thClass";
+  const isCollege = classValue === "Degree" || classValue === "BTech";
   const avatar = routeParams?.avatar || "boy";
   const walletPulseOnce = routeParams?.walletPulseOnce === true;
   const { playSound } = useAppSound();
@@ -754,39 +758,31 @@ const SecondPage = ({ route, navigation }) => {
   }, []);
 
   const openWhatsApp = useCallback(async () => {
+    // Channel URL comes from links.json; try the WhatsApp app first, then the web page.
+    const webUrl = await getSocialLink("whatsappChannel");
+    const channelId = webUrl.split("/").filter(Boolean).pop();
+    const deepLink = `whatsapp://channel/${channelId}`;
+    const intentUrl = `intent://channel/${channelId}#Intent;scheme=whatsapp;package=com.whatsapp;S.browser_fallback_url=${encodeURIComponent(
+      webUrl
+    )};end`;
     const urls =
       Platform.OS === "android"
-        ? [
-            WHATSAPP_CHANNEL_INTENT_URL,
-            WHATSAPP_CHANNEL_DEEP_LINK,
-            WHATSAPP_CHANNEL_WEB_URL,
-            WHATSAPP_CHANNEL_ALT_WEB_URL,
-          ]
-        : [
-            WHATSAPP_CHANNEL_DEEP_LINK,
-            WHATSAPP_CHANNEL_WEB_URL,
-            WHATSAPP_CHANNEL_ALT_WEB_URL,
-          ];
+        ? [intentUrl, deepLink, webUrl]
+        : [deepLink, webUrl];
 
     await openExternalWithFallback(
       urls,
       "Unable to open WhatsApp channel right now."
     );
   }, [openExternalWithFallback]);
-  const openInstagram = () =>
-    Linking.openURL("https://www.instagram.com/siddiqkolimi");
-  const openYouTube = () =>
-    Linking.openURL("https://www.youtube.com/@StudyGarage03");
-  const openLinkedIn = () =>
-    Linking.openURL("https://www.linkedin.com/in/siddiq-kolimi-a371a9192/");
-  const openTelegram = () => Linking.openURL("https://t.me/studygarageapp");
 
   const openTodayMission = useCallback(() => {
-    navigation.navigate("QuizZoneScreen", {
+    // College students have no school quiz data; job quizzes live under their job goals.
+    navigation.navigate(isCollege ? "JobsHomeScreen" : "QuizZoneScreen", {
       stateBoard,
       classValue,
     });
-  }, [classValue, navigation, stateBoard]);
+  }, [classValue, isCollege, navigation, stateBoard]);
 
   const animateWalletCount = useCallback((fromValue, toValue) => {
     if (scoreRafRef.current) {
@@ -1051,6 +1047,10 @@ const SecondPage = ({ route, navigation }) => {
   const openQuizZoneScreen = openTodayMission;
 
   const handleLibraryOpen = () => {
+    if (isCollege) {
+      openTodayMission();
+      return;
+    }
     const routeName = libraryRouteMap[lookupKey];
     if (!routeName) return;
     navigation.navigate(routeName);
@@ -1159,6 +1159,15 @@ const SecondPage = ({ route, navigation }) => {
 
     if (drawerOpen) {
       closeProfileDrawer(false);
+    }
+
+    if (key === "jobs") {
+      navigation.navigate("JobsHomeScreen", { stateBoard, classValue });
+      return;
+    }
+    if (key === "rewards") {
+      navigation.navigate("TotalScorePage");
+      return;
     }
 
     setActiveDock(key);
@@ -1279,7 +1288,7 @@ const SecondPage = ({ route, navigation }) => {
                   numberOfLines={1}
                   className="text-[13px] font-sg-medium text-[#B5C6BB]"
                 >
-                  {stateBoard} · {classValue.replace("Class", " class")}
+                  {stateBoard} · {classValue === "BTech" ? "B.Tech" : classValue.replace("Class", " class")}
                 </Text>
               </View>
 
@@ -1342,6 +1351,9 @@ const SecondPage = ({ route, navigation }) => {
               </Animated.View>
             </Animated.View>
 
+            {isCollege ? (
+              <CollegeHero navigation={navigation} stateBoard={stateBoard} classValue={classValue} />
+            ) : (
             <Animated.View
               className="mt-1"
             >
@@ -1395,9 +1407,27 @@ const SecondPage = ({ route, navigation }) => {
                 {tomorrowTeaser.rewardHint}
               </Text>
             </Animated.View>
+            )}
 
             </View>
 
+            {isCollege ? (
+              <CollegeBody
+                navigation={navigation}
+                stateBoard={stateBoard}
+                classValue={classValue}
+                onCommunity={openWhatsApp}
+                promo={
+                  <PromoCard
+                    sectionTitle="Featured Tools"
+                    sectionSubtitle="Partner picks from outside StudyGarage"
+                    stateBoard={stateBoard}
+                    classValue={classValue}
+                  />
+                }
+              />
+            ) : (
+              <>
             <Animated.View
               className="mb-5 flex-row gap-2.5"
             >
@@ -1424,6 +1454,8 @@ const SecondPage = ({ route, navigation }) => {
                 onPress={() => navigation.navigate("TotalScorePage")}
               />
             </Animated.View>
+
+            <FollowedCountdowns navigation={navigation} stateBoard={stateBoard} />
 
             {classValue === "10thClass" || classValue === "Inter" ? (
               <PressableScale
@@ -1505,31 +1537,33 @@ const SecondPage = ({ route, navigation }) => {
                   <CommunityIconButton
                     icon="logo-instagram"
                     label="Instagram"
-                    onPress={openInstagram}
+                    onPress={() => openSocialLink("instagram")}
                   />
                   <CommunityIconButton
                     icon="logo-youtube"
                     label="YouTube"
-                    onPress={openYouTube}
+                    onPress={() => openSocialLink("youtube")}
                   />
                   <CommunityIconButton
                     icon="logo-linkedin"
                     label="LinkedIn"
-                    onPress={openLinkedIn}
+                    onPress={() => openSocialLink("linkedin")}
                   />
                   <CommunityIconButton
                     icon="paper-plane-outline"
                     label="Telegram"
-                    onPress={openTelegram}
+                    onPress={() => openSocialLink("telegram")}
                   />
                 </View>
               </View>
             </Animated.View>
+              </>
+            )}
           </ScreenLayoutContainer>
 
           <View className="pointer-events-box-none absolute bottom-0 left-0 right-0 border-t border-sg-border bg-sg-surface px-2 pb-3 pt-2" style={{ paddingBottom: Math.max(insets.bottom, 10) }}>
             <View className="flex-row items-center justify-between">
-              {dockItems.map((item) => {
+              {(isCollege ? collegeDockItems : dockItems).map((item) => {
                 const active = activeDock === item.key;
                 return (
                   <Pressable

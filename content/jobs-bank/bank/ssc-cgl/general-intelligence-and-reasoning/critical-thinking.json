@@ -1,0 +1,94 @@
+[
+ {
+  "id": "SSCCGL-GIR-CRT-001",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Critical thinking",
+  "question": "An advert says, 'Use our toothpaste for whiter teeth.' What does the advert assume?",
+  "correct_answer": "People want whiter teeth",
+  "incorrect_answers": [
+   "Other toothpastes are harmful",
+   "Everyone buys toothpaste every week",
+   "Teeth cannot be made whiter"
+  ],
+  "explanation": "The advert only works if people want whiter teeth. It says nothing about other brands or how often people buy.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-CRT-002",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Critical thinking",
+  "question": "Statement 1: Heavy rain fell in the city for three days. Statement 2: Many low-lying areas were flooded. How are they related?",
+  "correct_answer": "Statement 1 is the cause and statement 2 is its effect",
+  "incorrect_answers": [
+   "Statement 2 is the cause and statement 1 is its effect",
+   "Both are effects of a common cause",
+   "They are unrelated"
+  ],
+  "explanation": "Three days of heavy rain explains the flooding.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-CRT-003",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Critical thinking",
+  "question": "The government asks citizens to save water during summer. What does the request assume?",
+  "correct_answer": "Water may run short in summer",
+  "incorrect_answers": [
+   "People never waste water",
+   "It never rains in summer",
+   "Water is free"
+  ],
+  "explanation": "Asking people to save water makes sense only if water may be scarce.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GIR-CRT-004",
+  "name": "General Intelligence and Reasoning",
+  "subject": "General Intelligence and Reasoning",
+  "chapter": "Critical thinking",
+  "question": "A notice says, 'The library will close at 5 pm on Saturday for cleaning.' Which of these follows?",
+  "correct_answer": "The library is usually open after 5 pm on Saturdays",
+  "incorrect_answers": [
+   "The library is dirty every day",
+   "The library is closed on Sundays",
+   "The library opens late on Monday"
+  ],
+  "explanation": "Announcing a 5 pm closing only makes sense if it usually stays open later. The other options are not supported.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

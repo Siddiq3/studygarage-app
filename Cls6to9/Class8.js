@@ -120,7 +120,7 @@ const Class8 = ({ navigation }) => {
     { id: 'fa38', label: decodeText(questions?.fa38), onPress: () => handleNavigate('8thclass fa3') },
     { id: 'fa48', label: decodeText(questions?.fa48), onPress: () => handleNavigate('8thclass fa4') },
     { id: 'sa28', label: decodeText(questions?.sa28), onPress: () => handleNavigate('8thclass sa2') },
-    { id: 'nmms', label: decodeText(questions?.nmms), onPress: () => handleNavigate('nmms') },
+    { id: 'nmms', label: decodeText(questions?.nmms) || 'NMMS EXAM PREP', onPress: () => handleNavigate('nmms') },
   ];
 
   const remainingLabel = 'Or Try After 24 hours Remaining Time:' + ' ' + formatRemainingTime(remainingTime);

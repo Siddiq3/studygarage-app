@@ -1,0 +1,137 @@
+[
+ {
+  "id": "IBPSPO-DA-DAI-001",
+  "name": "Data Analysis and Interpretation",
+  "subject": "Data Analysis and Interpretation",
+  "chapter": "Data Analysis and Interpretation",
+  "question": "A bank lent these amounts (₹ crore): 2021: 400, 2022: 500, 2023: 450, 2024: 600. By what percentage did lending grow from 2023 to 2024?",
+  "correct_answer": "33.33%",
+  "incorrect_answers": [
+   "25%",
+   "50%",
+   "15%"
+  ],
+  "explanation": "(600 − 450) ÷ 450 × 100 ≈ 33.33%.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(600-450)/450*100",
+   "expected": 33.33333333333333
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-DA-DAI-002",
+  "name": "Data Analysis and Interpretation",
+  "subject": "Data Analysis and Interpretation",
+  "chapter": "Data Analysis and Interpretation",
+  "question": "A bank lent these amounts (₹ crore): 2021: 400, 2022: 500, 2023: 450, 2024: 600. What was the average lending per year?",
+  "correct_answer": "₹487.5 crore",
+  "incorrect_answers": [
+   "₹500 crore",
+   "₹475 crore",
+   "₹450 crore"
+  ],
+  "explanation": "Total = 1950. Average = 1950 ÷ 4 = 487.5.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(400+500+450+600)/4",
+   "expected": 487.5
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-DA-DAI-003",
+  "name": "Data Analysis and Interpretation",
+  "subject": "Data Analysis and Interpretation",
+  "chapter": "Data Analysis and Interpretation",
+  "question": "A bank lent these amounts (₹ crore): 2021: 400, 2022: 500, 2023: 450, 2024: 600. What was 2022's share of the four-year total?",
+  "correct_answer": "About 25.6%",
+  "incorrect_answers": [
+   "About 20%",
+   "About 30%",
+   "About 22.5%"
+  ],
+  "explanation": "500 ÷ 1950 × 100 ≈ 25.64%.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "500/1950*100",
+   "expected": 25.64102564102564
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-DA-DAI-004",
+  "name": "Data Analysis and Interpretation",
+  "subject": "Data Analysis and Interpretation",
+  "chapter": "Data Analysis and Interpretation",
+  "question": "A bank lent these amounts (₹ crore): 2021: 400, 2022: 500, 2023: 450, 2024: 600. What is the ratio of 2021 lending to 2024 lending?",
+  "correct_answer": "2 : 3",
+  "incorrect_answers": [
+   "3 : 2",
+   "4 : 5",
+   "3 : 4"
+  ],
+  "explanation": "400 : 600 = 2 : 3.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "400/600 == 2/3",
+   "expected": true
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-DA-DAI-005",
+  "name": "Data Analysis and Interpretation",
+  "subject": "Data Analysis and Interpretation",
+  "chapter": "Data Analysis and Interpretation",
+  "question": "A bank lent these amounts (₹ crore): 2021: 400, 2022: 500, 2023: 450, 2024: 600. If lending in 2025 is 10% more than in 2024, how much will it be?",
+  "correct_answer": "₹660 crore",
+  "incorrect_answers": [
+   "₹610 crore",
+   "₹700 crore",
+   "₹640 crore"
+  ],
+  "explanation": "600 × 1.1 = 660.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "600*1.1",
+   "expected": 660
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

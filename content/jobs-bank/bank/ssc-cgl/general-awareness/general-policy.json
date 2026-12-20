@@ -1,0 +1,163 @@
+[
+ {
+  "id": "SSCCGL-GA-POL-001",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "General policy",
+  "question": "Which part of the Constitution of India lists the Fundamental Rights?",
+  "correct_answer": "Part III",
+  "incorrect_answers": [
+   "Part IV",
+   "Part II",
+   "Part V"
+  ],
+  "explanation": "Fundamental Rights are in Part III, Articles 12 to 35. Source: Constitution of India.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GA-POL-002",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "General policy",
+  "question": "The Directive Principles of State Policy are in which part of the Constitution?",
+  "correct_answer": "Part IV",
+  "incorrect_answers": [
+   "Part III",
+   "Part IVA",
+   "Part V"
+  ],
+  "explanation": "Directive Principles are in Part IV, Articles 36 to 51. Source: Constitution of India.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GA-POL-003",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "General policy",
+  "question": "Which Article of the Constitution lists the Fundamental Duties?",
+  "correct_answer": "Article 51A",
+  "incorrect_answers": [
+   "Article 21",
+   "Article 32",
+   "Article 14"
+  ],
+  "explanation": "Fundamental Duties are in Article 51A, Part IVA. Source: Constitution of India.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GA-POL-004",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "General policy",
+  "question": "Which Article gives the right to move the Supreme Court to enforce Fundamental Rights?",
+  "correct_answer": "Article 32",
+  "incorrect_answers": [
+   "Article 19",
+   "Article 21",
+   "Article 51A"
+  ],
+  "explanation": "Article 32 is the right to constitutional remedies. Source: Constitution of India.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GA-POL-005",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "General policy",
+  "question": "Under which Article can the President issue ordinances when Parliament is not in session?",
+  "correct_answer": "Article 123",
+  "incorrect_answers": [
+   "Article 356",
+   "Article 352",
+   "Article 72"
+  ],
+  "explanation": "Article 123 gives the President power to promulgate ordinances during recess of Parliament. Source: Constitution of India.",
+  "difficulty": "hard",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GA-POL-006",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "General policy",
+  "question": "What is the minimum age to be elected President of India?",
+  "correct_answer": "35 years",
+  "incorrect_answers": [
+   "25 years",
+   "30 years",
+   "21 years"
+  ],
+  "explanation": "Article 58 requires the President to have completed 35 years of age. Source: Constitution of India.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GA-POL-007",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "General policy",
+  "question": "Who appoints the Chief Election Commissioner of India?",
+  "correct_answer": "The President",
+  "incorrect_answers": [
+   "The Prime Minister",
+   "The Chief Justice of India",
+   "The Lok Sabha Speaker"
+  ],
+  "explanation": "Article 324 says the Chief Election Commissioner is appointed by the President. Source: Constitution of India.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

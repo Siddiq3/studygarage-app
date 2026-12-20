@@ -1,0 +1,140 @@
+[
+ {
+  "id": "SSCCGL-GA-ECO-001",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "Economic scene",
+  "question": "Which institution is India's central bank?",
+  "correct_answer": "Reserve Bank of India",
+  "incorrect_answers": [
+   "State Bank of India",
+   "NABARD",
+   "Ministry of Finance"
+  ],
+  "explanation": "The Reserve Bank of India, set up in 1935, is the central bank. Source: Reserve Bank of India Act, 1934.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GA-ECO-002",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "Economic scene",
+  "question": "What does GDP stand for?",
+  "correct_answer": "Gross Domestic Product",
+  "incorrect_answers": [
+   "General Domestic Price",
+   "Gross Development Plan",
+   "Government Debt Payment"
+  ],
+  "explanation": "GDP is the value of all goods and services produced in a country in a period. Source: NCERT Class 10 Economics, Understanding Economic Development, 'Sectors of the Indian Economy'.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GA-ECO-003",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "Economic scene",
+  "question": "Which tax replaced many indirect taxes in India in July 2017?",
+  "correct_answer": "Goods and Services Tax",
+  "incorrect_answers": [
+   "Income Tax",
+   "Wealth Tax",
+   "Corporation Tax"
+  ],
+  "explanation": "GST came into force on 1 July 2017 and replaced many indirect taxes. Source: Constitution (One Hundred and First Amendment) Act, 2016, and the GST Council.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GA-ECO-004",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "Economic scene",
+  "question": "What does NABARD mainly support?",
+  "correct_answer": "Agriculture and rural development",
+  "incorrect_answers": [
+   "Stock markets",
+   "Foreign trade",
+   "Railways"
+  ],
+  "explanation": "NABARD is the National Bank for Agriculture and Rural Development. Source: NABARD Act, 1981.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GA-ECO-005",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "Economic scene",
+  "question": "Who presents the Union Budget in Parliament?",
+  "correct_answer": "The Finance Minister",
+  "incorrect_answers": [
+   "The Prime Minister",
+   "The RBI Governor",
+   "The President"
+  ],
+  "explanation": "The Union Finance Minister presents the Budget, called the Annual Financial Statement in Article 112. Source: Constitution of India, Article 112.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-GA-ECO-006",
+  "name": "General Awareness",
+  "subject": "General Awareness",
+  "chapter": "Economic scene",
+  "question": "Which body regulates India's stock markets?",
+  "correct_answer": "SEBI",
+  "incorrect_answers": [
+   "RBI",
+   "IRDAI",
+   "NITI Aayog"
+  ],
+  "explanation": "The Securities and Exchange Board of India regulates securities markets. Source: SEBI Act, 1992.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.2",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

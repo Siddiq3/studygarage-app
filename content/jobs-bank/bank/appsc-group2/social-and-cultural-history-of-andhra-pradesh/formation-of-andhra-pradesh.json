@@ -1,0 +1,71 @@
+[
+ {
+  "id": "APPSC2-HIS-FOR-001",
+  "name": "Social and Cultural History of Andhra Pradesh",
+  "subject": "Social and Cultural History of Andhra Pradesh",
+  "chapter": "Formation of Andhra Pradesh",
+  "question": "When did the Prime Minister announce the formation of a separate Andhra state?",
+  "correct_answer": "December 1952",
+  "incorrect_answers": [
+   "October 1953",
+   "November 1956",
+   "August 1947"
+  ],
+  "explanation": "The announcement came in December 1952, after Potti Sriramulu's death. Source: NCERT Class 12 Politics in India since Independence, Challenges of Nation Building.",
+  "difficulty": "medium",
+  "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Main Paper I, Section A",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSC2-HIS-FOR-002",
+  "name": "Social and Cultural History of Andhra Pradesh",
+  "subject": "Social and Cultural History of Andhra Pradesh",
+  "chapter": "Formation of Andhra Pradesh",
+  "question": "In which year was the States Reorganisation Commission appointed?",
+  "correct_answer": "1953",
+  "incorrect_answers": [
+   "1956",
+   "1948",
+   "1950"
+  ],
+  "explanation": "It was appointed in 1953 to look at redrawing state boundaries. Source: NCERT Class 12 Politics in India since Independence, Challenges of Nation Building.",
+  "difficulty": "easy",
+  "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Main Paper I, Section A",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSC2-HIS-FOR-003",
+  "name": "Social and Cultural History of Andhra Pradesh",
+  "subject": "Social and Cultural History of Andhra Pradesh",
+  "chapter": "Formation of Andhra Pradesh",
+  "question": "The States Reorganisation Act, 1956, led to the creation of how many states and union territories?",
+  "correct_answer": "14 states and 6 union territories",
+  "incorrect_answers": [
+   "16 states and 5 union territories",
+   "14 states and 9 union territories",
+   "22 states and 6 union territories"
+  ],
+  "explanation": "The Act was passed in 1956 and created 14 states and six union territories. Source: NCERT Class 12 Politics in India since Independence, Challenges of Nation Building.",
+  "difficulty": "medium",
+  "syllabus_ref": "APPSC Group II syllabus (27 Apr 2023), Main Paper I, Section A",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

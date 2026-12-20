@@ -1,228 +1,92 @@
 import { useCallback, useEffect, useRef } from "react";
-import { Platform } from "react-native";
-import { LevelPlayInterstitialAd } from "unity-levelplay-mediation";
+import { AdEventType, InterstitialAd } from "react-native-google-mobile-ads";
+import { AD_UNITS } from "./src/services/ads/adUnits";
 
-const INTERSTITIAL_AD_UNIT_ID = Platform.select({
-  android: "2limbhk1ojg0pato",
-});
-const INTERSTITIAL_PLACEMENT_NAME = null;
+const MAX_RETRIES = 6;
 
-const MAX_EXPONENTIAL_RETRY_COUNT = 6;
-const INVALID_AD_UNIT_ID_ERROR_CODE = 626;
+// AdMob policy: no interstitial on app open or after every tap. One shared rule for every screen:
+// none in the first minute after launch, then at most one every 3 minutes.
+const APP_STARTED_AT = Date.now();
+const FIRST_AD_AFTER_MS = 60 * 1000;
+const MIN_GAP_MS = 3 * 60 * 1000;
+let lastShownAt = 0;
+export const interstitialAllowed = (now = Date.now()) =>
+  now - APP_STARTED_AT >= FIRST_AD_AFTER_MS && now - lastShownAt >= MIN_GAP_MS;
 
+// Same interface as before: showAd() and showAdAndWaitForClose() resolve false when no ad is ready.
 const useInterstitialAd = () => {
-  const retryAttempt = useRef(0);
-  const retryTimeoutRef = useRef(null);
-  const closeWaitersRef = useRef([]);
-  const adReadyRef = useRef(false);
-  const interstitialAdRef = useRef(
-    INTERSTITIAL_AD_UNIT_ID
-      ? new LevelPlayInterstitialAd(INTERSTITIAL_AD_UNIT_ID)
-      : null
-  );
+  const adRef = useRef(AD_UNITS.interstitial ? InterstitialAd.createForAdRequest(AD_UNITS.interstitial) : null);
+  const retries = useRef(0);
+  const retryTimer = useRef(null);
+  const closeWaiters = useRef([]);
 
-  const clearRetryTimeout = useCallback(() => {
-    if (retryTimeoutRef.current) {
-      clearTimeout(retryTimeoutRef.current);
-      retryTimeoutRef.current = null;
-    }
-  }, []);
-
-  const loadAd = useCallback(async () => {
-    const interstitialAd = interstitialAdRef.current;
-    if (!interstitialAd) {
-      console.log(
-        "LevelPlay interstitial ad unit ID is missing for this platform."
-      );
-      return;
-    }
-
-    try {
-      await interstitialAd.loadAd();
-    } catch (error) {
-      console.log("Interstitial load call failed:", error);
-    }
-  }, []);
-
-  const scheduleReload = useCallback(() => {
-    retryAttempt.current += 1;
-    if (retryAttempt.current > MAX_EXPONENTIAL_RETRY_COUNT) {
-      return;
-    }
-
-    const retryDelaySeconds = Math.pow(
-      2,
-      Math.min(MAX_EXPONENTIAL_RETRY_COUNT, retryAttempt.current)
-    );
-    console.log(`Retrying interstitial load in ${retryDelaySeconds} seconds`);
-
-    clearRetryTimeout();
-    retryTimeoutRef.current = setTimeout(() => {
-      loadAd();
-    }, retryDelaySeconds * 1000);
-  }, [clearRetryTimeout, loadAd]);
-
-  const isInvalidAdUnitIdError = useCallback((error) => {
-    return Number(error?.errorCode) === INVALID_AD_UNIT_ID_ERROR_CODE;
-  }, []);
-
-  const resolveCloseWaiters = useCallback((didClose = false) => {
-    if (!closeWaitersRef.current.length) return;
-    const queue = [...closeWaitersRef.current];
-    closeWaitersRef.current = [];
-    queue.forEach((resolve) => {
-      try {
-        resolve(Boolean(didClose));
-      } catch (_error) {}
-    });
+  const settle = useCallback((closed) => {
+    const waiters = closeWaiters.current;
+    closeWaiters.current = [];
+    waiters.forEach((resolve) => resolve(closed));
   }, []);
 
   useEffect(() => {
-    const interstitialAd = interstitialAdRef.current;
-    if (!interstitialAd) {
-      return;
-    }
-
-    interstitialAd.setListener({
-      onAdLoaded: (adInfo) => {
-        console.log("Interstitial loaded", adInfo);
-        retryAttempt.current = 0;
-        adReadyRef.current = true;
-      },
-      onAdLoadFailed: (error) => {
-        console.log("Interstitial load failed:", error);
-        adReadyRef.current = false;
-        if (isInvalidAdUnitIdError(error)) {
-          console.log(
-            "❌ Interstitial ad unit ID is invalid for this app key/platform. Check LevelPlay dashboard Ad Units and use the Android interstitial ad unit ID for this app key."
-          );
-          clearRetryTimeout();
-          return;
-        }
-        scheduleReload();
-      },
-      onAdInfoChanged: (adInfo) => {
-        console.log("Interstitial ad info changed", adInfo);
-      },
-      onAdDisplayed: (adInfo) => {
-        console.log("Interstitial displayed", adInfo);
-      },
-      onAdDisplayFailed: (error, adInfo) => {
-        console.log("Interstitial display failed:", error, adInfo);
-        adReadyRef.current = false;
-        resolveCloseWaiters(false);
-        if (isInvalidAdUnitIdError(error)) {
-          clearRetryTimeout();
-          return;
-        }
-        scheduleReload();
-      },
-      onAdClicked: (adInfo) => {
-        console.log("Interstitial clicked", adInfo);
-      },
-      onAdClosed: (adInfo) => {
-        console.log("Interstitial closed", adInfo);
-        adReadyRef.current = false;
-        resolveCloseWaiters(true);
-        loadAd();
-      },
-    });
-
-    loadAd();
-
+    const ad = adRef.current;
+    if (!ad) return undefined;
+    const unsubscribe = [
+      ad.addAdEventListener(AdEventType.LOADED, () => {
+        retries.current = 0;
+      }),
+      ad.addAdEventListener(AdEventType.ERROR, (error) => {
+        console.log("Interstitial failed:", error);
+        settle(false);
+        if (retries.current >= MAX_RETRIES) return;
+        retries.current += 1;
+        retryTimer.current = setTimeout(() => ad.load(), 2 ** retries.current * 1000);
+      }),
+      ad.addAdEventListener(AdEventType.CLOSED, () => {
+        settle(true);
+        ad.load();
+      }),
+    ];
+    ad.load();
     return () => {
-      clearRetryTimeout();
-      resolveCloseWaiters(false);
-      interstitialAd.remove().catch((error) => {
-        console.log("Interstitial remove failed:", error);
-      });
+      clearTimeout(retryTimer.current);
+      unsubscribe.forEach((off) => off());
+      settle(false);
     };
-  }, [
-    clearRetryTimeout,
-    loadAd,
-    resolveCloseWaiters,
-    scheduleReload,
-    isInvalidAdUnitIdError,
-  ]);
+  }, [settle]);
 
-  const showAd = useCallback(
-    async (placementName = INTERSTITIAL_PLACEMENT_NAME) => {
-      const interstitialAd = interstitialAdRef.current;
-      if (!interstitialAd) {
-        console.log(
-          "LevelPlay interstitial ad unit ID is missing for this platform."
-        );
-        return;
-      }
-
-      try {
-        const isReady = await interstitialAd.isAdReady();
-        if (isReady) {
-          await interstitialAd.showAd(placementName);
-          return true;
-        }
-        console.log("Interstitial not ready yet");
-        await loadAd();
-      } catch (error) {
-        console.log("Interstitial show failed:", error);
-        if (isInvalidAdUnitIdError(error)) {
-          clearRetryTimeout();
-          return false;
-        }
-        scheduleReload();
-      }
+  const showAdAndWaitForClose = useCallback(async () => {
+    const ad = adRef.current;
+    if (!interstitialAllowed()) return false;
+    if (!ad?.loaded) {
+      ad?.load();
       return false;
-    },
-    [clearRetryTimeout, isInvalidAdUnitIdError, loadAd, scheduleReload]
-  );
+    }
+    const closed = new Promise((resolve) => closeWaiters.current.push(resolve));
+    try {
+      lastShownAt = Date.now();
+      await ad.show();
+    } catch (error) {
+      console.log("Interstitial show failed:", error);
+      settle(false);
+    }
+    return closed;
+  }, [settle]);
 
-  const showAdAndWaitForClose = useCallback(
-    async (placementName = INTERSTITIAL_PLACEMENT_NAME) => {
-      const interstitialAd = interstitialAdRef.current;
-      if (!interstitialAd) {
-        console.log(
-          "LevelPlay interstitial ad unit ID is missing for this platform."
-        );
-        return false;
-      }
-
-      try {
-        const isReady = await interstitialAd.isAdReady();
-        adReadyRef.current = Boolean(isReady);
-
-        if (!isReady) {
-          await loadAd();
-          return false;
-        }
-
-        return await new Promise((resolve) => {
-          closeWaitersRef.current.push(resolve);
-          interstitialAd.showAd(placementName).catch(async (error) => {
-            console.log("Interstitial show failed:", error);
-            if (isInvalidAdUnitIdError(error)) {
-              clearRetryTimeout();
-              resolveCloseWaiters(false);
-              return;
-            }
-
-            scheduleReload();
-            resolveCloseWaiters(false);
-          });
-        });
-      } catch (error) {
-        console.log("Interstitial ready-check failed:", error);
-        scheduleReload();
-        return false;
-      }
-    },
-    [
-      clearRetryTimeout,
-      isInvalidAdUnitIdError,
-      loadAd,
-      resolveCloseWaiters,
-      scheduleReload,
-    ]
-  );
+  const showAd = useCallback(async () => {
+    const ad = adRef.current;
+    if (!interstitialAllowed()) return false;
+    if (!ad?.loaded) {
+      ad?.load();
+      return false;
+    }
+    try {
+      lastShownAt = Date.now();
+      await ad.show();
+      return true;
+    } catch (error) {
+      console.log("Interstitial show failed:", error);
+      return false;
+    }
+  }, []);
 
   return { showAd, showAdAndWaitForClose };
 };

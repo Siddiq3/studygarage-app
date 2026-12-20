@@ -1,0 +1,218 @@
+[
+ {
+  "id": "IBPSPO-QA-QUA-001",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Quantitative Aptitude",
+  "question": "What is the simple interest on ₹12,000 at 8% a year for 3 years?",
+  "correct_answer": "₹2,880",
+  "incorrect_answers": [
+   "₹960",
+   "₹3,240",
+   "₹2,400"
+  ],
+  "explanation": "SI = 12000 × 8 × 3 ÷ 100 = ₹2,880.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "12000*8*3/100",
+   "expected": 2880
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-QA-QUA-002",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Quantitative Aptitude",
+  "question": "A boat goes 15 km/h in still water and the stream flows at 3 km/h. How long does it take to go 54 km downstream?",
+  "correct_answer": "3 hours",
+  "incorrect_answers": [
+   "4.5 hours",
+   "3.6 hours",
+   "2 hours"
+  ],
+  "explanation": "Downstream speed = 15 + 3 = 18 km/h. Time = 54 ÷ 18 = 3 hours.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "54/(15+3)",
+   "expected": 3
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-QA-QUA-003",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Quantitative Aptitude",
+  "question": "A can finish a job in 12 days and B in 18 days. How long will they take working together?",
+  "correct_answer": "7.2 days",
+  "incorrect_answers": [
+   "15 days",
+   "6 days",
+   "9 days"
+  ],
+  "explanation": "Together = 12 × 18 ÷ (12 + 18) = 216 ÷ 30 = 7.2 days.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "12*18/(12+18)",
+   "expected": 7.2
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-QA-QUA-004",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Quantitative Aptitude",
+  "question": "A invests ₹40,000 for 12 months and B invests ₹60,000 for 8 months. Out of a profit of ₹24,000, what is A's share?",
+  "correct_answer": "₹12,000",
+  "incorrect_answers": [
+   "₹9,600",
+   "₹14,400",
+   "₹16,000"
+  ],
+  "explanation": "A : B = 40000 × 12 : 60000 × 8 = 1 : 1, so A gets half, ₹12,000.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "24000*40000*12/(40000*12+60000*8)",
+   "expected": 12000
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-QA-QUA-005",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Quantitative Aptitude",
+  "question": "40 litres of a mixture has milk and water in the ratio 3 : 1. How much water must be added to make the ratio 3 : 2?",
+  "correct_answer": "10 litres",
+  "incorrect_answers": [
+   "20 litres",
+   "5 litres",
+   "15 litres"
+  ],
+  "explanation": "Milk = 30 L, water = 10 L. For 3 : 2, water must be 20 L, so add 10 L.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "30*2/3-10",
+   "expected": 10
+  },
+  "verification": {
+   "status": "rejected",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Near-duplicate of SSCCGL-QA-RAT-012."
+  }
+ },
+ {
+  "id": "IBPSPO-QA-QUA-006",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Quantitative Aptitude",
+  "question": "A 300 m long train runs at 72 km/h. How long does it take to pass a pole?",
+  "correct_answer": "15 seconds",
+  "incorrect_answers": [
+   "25 seconds",
+   "4.17 seconds",
+   "20 seconds"
+  ],
+  "explanation": "72 km/h = 20 m/s. Time = 300 ÷ 20 = 15 seconds.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "300/(72*5/18)",
+   "expected": 15
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-QA-QUA-007",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Quantitative Aptitude",
+  "question": "An item costs ₹800. It is marked at ₹1,200 and sold at a 20% discount. What is the profit percentage?",
+  "correct_answer": "20%",
+  "incorrect_answers": [
+   "50%",
+   "30%",
+   "25%"
+  ],
+  "explanation": "Selling price = 1200 × 0.8 = ₹960. Profit = 160 ÷ 800 × 100 = 20%.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(1200*0.8-800)/800*100",
+   "expected": 20
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-QA-QUA-008",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Quantitative Aptitude",
+  "question": "The ages of P and Q are in the ratio 3 : 5. After 6 years the ratio will be 2 : 3. What are their present ages?",
+  "correct_answer": "18 and 30 years",
+  "incorrect_answers": [
+   "12 and 20 years",
+   "15 and 25 years",
+   "24 and 40 years"
+  ],
+  "explanation": "(3x + 6) ÷ (5x + 6) = 2 ÷ 3 gives x = 6, so 18 and 30.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(3*6+6)*3 == (5*6+6)*2",
+   "expected": true
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

@@ -6,6 +6,7 @@ import {
   checkForAppUpdate,
   markOptionalUpdateDismissed,
 } from '../../services/update/appUpdateService';
+import { PlayUpdates } from '../../../modules/play-updates/src';
 
 export default function AppUpdateGate() {
   const [updateInfo, setUpdateInfo] = useState(null);
@@ -56,6 +57,17 @@ export default function AppUpdateGate() {
     Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(
       () => {}
     );
+
+    if (updateInfo.usePlay) {
+      try {
+        // Google's own update screen; "cancelled" keeps the popup so Later still works.
+        const result = await PlayUpdates.startUpdate();
+        if (result !== 'cancelled' && !updateInfo.forceUpdate) setUpdateInfo(null);
+        return;
+      } catch (_error) {
+        // fall through to the store link
+      }
+    }
 
     const canOpen = await Linking.canOpenURL(updateInfo.storeUrl);
     if (!canOpen) {

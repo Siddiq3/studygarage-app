@@ -1,0 +1,137 @@
+[
+ {
+  "id": "SSCJE-EE-MCH-001",
+  "name": "Electrical Engineering",
+  "subject": "Electrical Engineering",
+  "chapter": "Electrical Machines",
+  "question": "A transformer has 200 primary turns and 50 secondary turns. With 240 V on the primary, what is the secondary voltage?",
+  "correct_answer": "60 V",
+  "incorrect_answers": [
+   "960 V",
+   "48 V",
+   "120 V"
+  ],
+  "explanation": "Vs = Vp × Ns ÷ Np = 240 × 50 ÷ 200 = 60 V.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "240*50/200",
+   "expected": 60
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-EE-MCH-002",
+  "name": "Electrical Engineering",
+  "subject": "Electrical Engineering",
+  "chapter": "Electrical Machines",
+  "question": "What is the synchronous speed of a 4-pole machine on a 50 Hz supply?",
+  "correct_answer": "1500 rpm",
+  "incorrect_answers": [
+   "3000 rpm",
+   "1000 rpm",
+   "750 rpm"
+  ],
+  "explanation": "Ns = 120f ÷ P = 120 × 50 ÷ 4 = 1500 rpm.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "120*50/4",
+   "expected": 1500
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-EE-MCH-003",
+  "name": "Electrical Engineering",
+  "subject": "Electrical Engineering",
+  "chapter": "Electrical Machines",
+  "question": "An induction motor with a synchronous speed of 1500 rpm runs at 1440 rpm. What is its slip?",
+  "correct_answer": "4%",
+  "incorrect_answers": [
+   "6%",
+   "96%",
+   "0.4%"
+  ],
+  "explanation": "Slip = (1500 − 1440) ÷ 1500 × 100 = 4%.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(1500-1440)/1500*100",
+   "expected": 4
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-EE-MCH-004",
+  "name": "Electrical Engineering",
+  "subject": "Electrical Engineering",
+  "chapter": "Electrical Machines",
+  "question": "A transformer gives 950 W of output for 1000 W of input. What is its efficiency?",
+  "correct_answer": "95%",
+  "incorrect_answers": [
+   "105%",
+   "5%",
+   "90%"
+  ],
+  "explanation": "Efficiency = output ÷ input × 100 = 95%.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "950/1000*100",
+   "expected": 95
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-EE-MCH-005",
+  "name": "Electrical Engineering",
+  "subject": "Electrical Engineering",
+  "chapter": "Electrical Machines",
+  "question": "A 220 V DC motor draws 10 A through an armature resistance of 0.5 Ω. What is its back emf?",
+  "correct_answer": "215 V",
+  "incorrect_answers": [
+   "225 V",
+   "220 V",
+   "205 V"
+  ],
+  "explanation": "Eb = V − IaRa = 220 − 5 = 215 V.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "220-10*0.5",
+   "expected": 215
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

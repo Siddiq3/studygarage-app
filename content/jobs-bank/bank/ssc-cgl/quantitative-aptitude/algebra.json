@@ -1,0 +1,218 @@
+[
+ {
+  "id": "SSCCGL-QA-ALG-001",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Algebra",
+  "question": "If x + 1/x = 5, what is x² + 1/x²?",
+  "correct_answer": "23",
+  "incorrect_answers": [
+   "25",
+   "27",
+   "21"
+  ],
+  "explanation": "(x + 1/x)² = x² + 2 + 1/x², so x² + 1/x² = 25 − 2 = 23.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "5**2-2",
+   "expected": 23
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-ALG-002",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Algebra",
+  "question": "If a + b = 10 and ab = 21, what is a² + b²?",
+  "correct_answer": "58",
+  "incorrect_answers": [
+   "79",
+   "100",
+   "121"
+  ],
+  "explanation": "a² + b² = (a + b)² − 2ab = 100 − 42 = 58.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "10**2-2*21",
+   "expected": 58
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-ALG-003",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Algebra",
+  "question": "If a − b = 3 and ab = 10, what is a³ − b³?",
+  "correct_answer": "117",
+  "incorrect_answers": [
+   "27",
+   "90",
+   "63"
+  ],
+  "explanation": "a³ − b³ = (a − b)³ + 3ab(a − b) = 27 + 90 = 117.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "3**3+3*10*3",
+   "expected": 117
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-ALG-004",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Algebra",
+  "question": "If x + 1/x = 3, what is x³ + 1/x³?",
+  "correct_answer": "18",
+  "incorrect_answers": [
+   "27",
+   "24",
+   "9"
+  ],
+  "explanation": "x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x) = 27 − 9 = 18.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "3**3-3*3",
+   "expected": 18
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-ALG-005",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Algebra",
+  "question": "If 3x − 7 = 2x + 5, what is x?",
+  "correct_answer": "12",
+  "incorrect_answers": [
+   "2",
+   "−2",
+   "6"
+  ],
+  "explanation": "Move terms: 3x − 2x = 5 + 7, so x = 12.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "5+7",
+   "expected": 12
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-ALG-006",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Algebra",
+  "question": "If a = 7 and b = 3, what is (a + b)² − (a − b)²?",
+  "correct_answer": "84",
+  "incorrect_answers": [
+   "40",
+   "58",
+   "16"
+  ],
+  "explanation": "(a + b)² − (a − b)² = 4ab = 4 × 7 × 3 = 84.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(7+3)**2-(7-3)**2",
+   "expected": 84
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-ALG-007",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Algebra",
+  "question": "If x = 2 + √3, what is x + 1/x?",
+  "correct_answer": "4",
+  "incorrect_answers": [
+   "2√3",
+   "2",
+   "4 + 2√3"
+  ],
+  "explanation": "1/x = 2 − √3, because (2 + √3)(2 − √3) = 1. So x + 1/x = 4.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(2+3**0.5)+1/(2+3**0.5)",
+   "expected": 4
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-ALG-008",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Algebra",
+  "question": "If a + b + c = 0 and abc = 5, what is a³ + b³ + c³?",
+  "correct_answer": "15",
+  "incorrect_answers": [
+   "0",
+   "5",
+   "125"
+  ],
+  "explanation": "When a + b + c = 0, a³ + b³ + c³ = 3abc = 15.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "3*5",
+   "expected": 15
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

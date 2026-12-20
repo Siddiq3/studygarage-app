@@ -1,0 +1,762 @@
+[
+ {
+  "id": "IBPSPO-RA-REA-001",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "Pointing to a man, Rani says, 'He is the son of my father's only son.' How is the man related to Rani?",
+  "correct_answer": "Nephew",
+  "incorrect_answers": [
+   "Brother",
+   "Son",
+   "Cousin"
+  ],
+  "explanation": "Rani's father's only son is Rani's brother. The man is her brother's son, so he is her nephew.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-002",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "A is the father of B. B is the sister of C. How is A related to C?",
+  "correct_answer": "Father",
+  "incorrect_answers": [
+   "Uncle",
+   "Brother",
+   "Grandfather"
+  ],
+  "explanation": "B and C are siblings, so A is the father of both.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-003",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "P is the brother of Q. Q is the daughter of R. How is R related to P?",
+  "correct_answer": "Parent",
+  "incorrect_answers": [
+   "Sister",
+   "Brother",
+   "Grandparent"
+  ],
+  "explanation": "Q is R's daughter and P is Q's brother, so R is P's parent. R's gender is not given.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-004",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "Introducing a woman, Arjun says, 'Her mother is the only daughter of my mother.' How is Arjun related to the woman?",
+  "correct_answer": "Maternal uncle",
+  "incorrect_answers": [
+   "Father",
+   "Brother",
+   "Cousin"
+  ],
+  "explanation": "The only daughter of Arjun's mother is Arjun's sister. The woman is his sister's daughter, so Arjun is her maternal uncle.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-005",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "X is the husband of Y. Y is the mother of Z. W is Z's sister. How is X related to W?",
+  "correct_answer": "Father",
+  "incorrect_answers": [
+   "Uncle",
+   "Brother",
+   "Grandfather"
+  ],
+  "explanation": "Y is the mother of Z and W, and X is Y's husband, so X is their father.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-006",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "M is the son of N. N is the daughter of O. How is O related to M?",
+  "correct_answer": "Grandparent",
+  "incorrect_answers": [
+   "Parent",
+   "Uncle",
+   "Sibling"
+  ],
+  "explanation": "N is M's mother, and O is N's parent, so O is M's grandparent. O's gender is not given.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-007",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "If A + B means A is the brother of B, and A × B means A is the father of B, what does P × Q + R mean?",
+  "correct_answer": "P is the father of R",
+  "incorrect_answers": [
+   "P is the brother of R",
+   "P is the uncle of R",
+   "R is the father of P"
+  ],
+  "explanation": "P × Q: P is Q's father. Q + R: Q is R's brother. So P is the father of R as well.",
+  "difficulty": "hard",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-008",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "Sunil's mother is the sister of Kavya's father. How is Kavya related to Sunil?",
+  "correct_answer": "Cousin",
+  "incorrect_answers": [
+   "Sister",
+   "Niece",
+   "Aunt"
+  ],
+  "explanation": "Sunil's mother and Kavya's father are siblings, so Sunil and Kavya are cousins.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-009",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "Statements: All cats are animals. All animals are living things. Conclusion I: All cats are living things. Conclusion II: All living things are cats. Which follows?",
+  "correct_answer": "Only I follows",
+  "incorrect_answers": [
+   "Only II follows",
+   "Both follow",
+   "Neither follows"
+  ],
+  "explanation": "Cats sit inside animals, which sit inside living things, so I is certain. II reverses the statement and is not certain.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-010",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "Statements: Some pens are books. All books are papers. Conclusion I: Some pens are papers. Conclusion II: All papers are pens. Which follows?",
+  "correct_answer": "Only I follows",
+  "incorrect_answers": [
+   "Only II follows",
+   "Both follow",
+   "Neither follows"
+  ],
+  "explanation": "The pens that are books are also papers, so I follows. Nothing says all papers are pens.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-011",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "Statements: No dog is a cat. All cats are pets. Conclusion I: No dog is a pet. Conclusion II: Some pets are cats. Which follows?",
+  "correct_answer": "Only II follows",
+  "incorrect_answers": [
+   "Only I follows",
+   "Both follow",
+   "Neither follows"
+  ],
+  "explanation": "Since all cats are pets, some pets are cats, so II follows. Dogs could still be pets outside the cat group, so I is not certain.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-012",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "Statements: All roses are flowers. Some flowers are red. Conclusion I: Some roses are red. Conclusion II: Some red things are flowers. Which follows?",
+  "correct_answer": "Only II follows",
+  "incorrect_answers": [
+   "Only I follows",
+   "Both follow",
+   "Neither follows"
+  ],
+  "explanation": "Some flowers are red, so some red things are flowers. The red flowers may not be roses, so I is not certain.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-013",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "Statements: All students are boys. No boy is lazy. Conclusion I: No student is lazy. Conclusion II: Some boys are students. Which follows?",
+  "correct_answer": "Both follow",
+  "incorrect_answers": [
+   "Only I follows",
+   "Only II follows",
+   "Neither follows"
+  ],
+  "explanation": "All students sit inside boys, and boys and lazy do not overlap, so I follows. Since all students are boys, some boys are students, so II follows.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-014",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "Statements: Some cars are buses. Some buses are trains. Conclusion I: Some cars are trains. Conclusion II: No car is a train. Which follows?",
+  "correct_answer": "Either I or II follows",
+  "incorrect_answers": [
+   "Only I follows",
+   "Only II follows",
+   "Neither follows"
+  ],
+  "explanation": "Neither is certain alone, but one of them must be true, so it is an either-or case.",
+  "difficulty": "hard",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-015",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "Statements: All mangoes are fruits. No fruit is a vegetable. Conclusion I: No mango is a vegetable. Conclusion II: Some fruits are mangoes. Which follows?",
+  "correct_answer": "Both follow",
+  "incorrect_answers": [
+   "Only I follows",
+   "Only II follows",
+   "Neither follows"
+  ],
+  "explanation": "Mangoes are inside fruits, which do not touch vegetables, so I follows. All mangoes are fruits, so some fruits are mangoes.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-016",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "Statements: Some teachers are singers. No singer is a dancer. Conclusion I: Some teachers are not dancers. Conclusion II: All dancers are teachers. Which follows?",
+  "correct_answer": "Only I follows",
+  "incorrect_answers": [
+   "Only II follows",
+   "Both follow",
+   "Neither follows"
+  ],
+  "explanation": "The teachers who are singers cannot be dancers, so some teachers are not dancers. Nothing links all dancers to teachers.",
+  "difficulty": "hard",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-017",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "Ravi walks 6 km north, then 8 km east. How far is he from his starting point?",
+  "correct_answer": "10 km",
+  "incorrect_answers": [
+   "14 km",
+   "2 km",
+   "12 km"
+  ],
+  "explanation": "He forms a right triangle: √(6² + 8²) = √100 = 10 km.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(6**2+8**2)**0.5",
+   "expected": 10
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-018",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "Anu faces north. She turns right, then right again, then left. Which direction does she face now?",
+  "correct_answer": "East",
+  "incorrect_answers": [
+   "West",
+   "North",
+   "South"
+  ],
+  "explanation": "Right from north is east, right again is south, then left from south is east.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-019",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "A man walks 5 km east, turns left and walks 3 km, then turns left and walks 5 km. In which direction is he from the start?",
+  "correct_answer": "North",
+  "incorrect_answers": [
+   "South",
+   "East",
+   "West"
+  ],
+  "explanation": "After east 5 and north 3, walking west 5 brings him back above the start, 3 km north.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-020",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "If south-east is called north, what is west called?",
+  "correct_answer": "South-east",
+  "incorrect_answers": [
+   "North-east",
+   "South-west",
+   "North-west"
+  ],
+  "explanation": "Every direction turns 135° anticlockwise, the same turn that takes south-east to north. West turned 135° anticlockwise is south-east.",
+  "difficulty": "hard",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-021",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "At 6 a.m., Sita stands facing the sun. Her shadow falls on which side of her?",
+  "correct_answer": "Behind her, towards the west",
+  "incorrect_answers": [
+   "In front, towards the east",
+   "To her left, north",
+   "To her right, south"
+  ],
+  "explanation": "The sun rises in the east, so she faces east and the shadow falls behind her, to the west.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-022",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "Kiran goes 10 m south, 10 m west, 10 m north and then 15 m east. Where is he from the start?",
+  "correct_answer": "5 m east",
+  "incorrect_answers": [
+   "5 m west",
+   "10 m east",
+   "At the start"
+  ],
+  "explanation": "South and north cancel. West 10 and east 15 leave him 5 m east.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "15-10",
+   "expected": 5
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-023",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "Point B is 4 km east of A. C is 3 km north of B. In which direction is C from A?",
+  "correct_answer": "North-east",
+  "incorrect_answers": [
+   "North-west",
+   "North",
+   "East"
+  ],
+  "explanation": "C is both east and north of A, so it is north-east.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-024",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "A clock shows 3:00 and the minute hand points north. In which direction does the hour hand point?",
+  "correct_answer": "East",
+  "incorrect_answers": [
+   "West",
+   "South",
+   "North-east"
+  ],
+  "explanation": "At 3:00 the hour hand is a quarter turn clockwise from the minute hand at 12, so it points east.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-025",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "Raju is 7th from the top and 18th from the bottom in his class. How many students are in the class?",
+  "correct_answer": "24",
+  "incorrect_answers": [
+   "25",
+   "23",
+   "26"
+  ],
+  "explanation": "Total = 7 + 18 − 1 = 24.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "7+18-1",
+   "expected": 24
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-026",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "In a row of 30 people, Meena is 12th from the left. What is her position from the right?",
+  "correct_answer": "19th",
+  "incorrect_answers": [
+   "18th",
+   "20th",
+   "17th"
+  ],
+  "explanation": "Position from the right = 30 − 12 + 1 = 19.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "30-12+1",
+   "expected": 19
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-027",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "A is taller than B. C is taller than A. D is shorter than B. Who is the tallest?",
+  "correct_answer": "C",
+  "incorrect_answers": [
+   "A",
+   "B",
+   "D"
+  ],
+  "explanation": "The order is C > A > B > D, so C is the tallest.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-028",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "Five friends sit in a row. P is to the left of Q, R is to the right of Q, S is between P and Q, and T is at the far right. Who is in the middle?",
+  "correct_answer": "Q",
+  "incorrect_answers": [
+   "S",
+   "R",
+   "P"
+  ],
+  "explanation": "The row reads P, S, Q, R, T from left to right, so Q is in the middle.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-029",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "In a row of girls, Lata is 9th from the left and Uma is 15th from the right. They swap places, and Lata is now 18th from the left. How many girls are in the row?",
+  "correct_answer": "32",
+  "incorrect_answers": [
+   "33",
+   "31",
+   "24"
+  ],
+  "explanation": "Lata's new place is Uma's old place: 18th from the left and 15th from the right. Total = 18 + 15 − 1 = 32.",
+  "difficulty": "hard",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "18+15-1",
+   "expected": 32
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-030",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "Among P, Q, R, S and T, Q is heavier than only T. S is heavier than P but lighter than R. Who is the heaviest?",
+  "correct_answer": "R",
+  "incorrect_answers": [
+   "S",
+   "P",
+   "Q"
+  ],
+  "explanation": "Q and T are the two lightest. Among P, S and R, S is heavier than P and lighter than R, so R is heaviest.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-031",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "In an exam, Ravi scored more than Hari but less than Sai. Mohan scored less than Hari. Who scored the least?",
+  "correct_answer": "Mohan",
+  "incorrect_answers": [
+   "Hari",
+   "Ravi",
+   "Sai"
+  ],
+  "explanation": "The order is Sai > Ravi > Hari > Mohan.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "IBPSPO-RA-REA-032",
+  "name": "Reasoning Ability",
+  "subject": "Reasoning Ability",
+  "chapter": "Reasoning Ability",
+  "question": "There are 40 students in a row. Kiran is 15th from the left and Asha is 20th from the right. How many students are between them?",
+  "correct_answer": "5",
+  "incorrect_answers": [
+   "4",
+   "6",
+   "3"
+  ],
+  "explanation": "Asha is 40 − 20 + 1 = 21st from the left. Between 15th and 21st are positions 16, 17, 18, 19 and 20: 5 students.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(40-20+1)-15-1",
+   "expected": 5
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

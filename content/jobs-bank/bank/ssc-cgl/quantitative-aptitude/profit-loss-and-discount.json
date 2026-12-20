@@ -1,0 +1,191 @@
+[
+ {
+  "id": "SSCCGL-QA-PLD-001",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Profit, loss and discount",
+  "question": "An article bought for Rs 400 is sold for Rs 460. What is the profit percent?",
+  "correct_answer": "15%",
+  "incorrect_answers": [
+   "12%",
+   "18%",
+   "60%"
+  ],
+  "explanation": "Profit = 60. Profit % = 60 ÷ 400 × 100 = 15%.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(460-400)/400*100",
+   "expected": 15
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-PLD-002",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Profit, loss and discount",
+  "question": "A shopkeeper marks an item at Rs 1,200 and gives a 15% discount. What is the selling price?",
+  "correct_answer": "Rs 1,020",
+  "incorrect_answers": [
+   "Rs 1,050",
+   "Rs 1,000",
+   "Rs 1,080"
+  ],
+  "explanation": "SP = 1,200 × 0.85 = Rs 1,020.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "1200*85/100",
+   "expected": 1020
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-PLD-003",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Profit, loss and discount",
+  "question": "By selling a watch for Rs 720, a man loses 10%. What was the cost price?",
+  "correct_answer": "Rs 800",
+  "incorrect_answers": [
+   "Rs 792",
+   "Rs 780",
+   "Rs 820"
+  ],
+  "explanation": "SP = 90% of CP, so CP = 720 ÷ 0.9 = Rs 800.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "720*100/90",
+   "expected": 800
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-PLD-004",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Profit, loss and discount",
+  "question": "A trader buys 12 pens for Rs 10 and sells 10 pens for Rs 12. What is his profit percent?",
+  "correct_answer": "44%",
+  "incorrect_answers": [
+   "20%",
+   "40%",
+   "24%"
+  ],
+  "explanation": "CP of one pen = 10/12 and SP = 12/10. Profit % = (1.2 ÷ 0.8333 − 1) × 100 = 44%.",
+  "difficulty": "hard",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(12/10)/(10/12)*100-100",
+   "expected": 44
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-PLD-005",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Profit, loss and discount",
+  "question": "The cost price of 15 items equals the selling price of 12 items. What is the profit percent?",
+  "correct_answer": "25%",
+  "incorrect_answers": [
+   "20%",
+   "30%",
+   "15%"
+  ],
+  "explanation": "Let each item cost Rs 1. SP of 12 = 15, so the profit on 12 = 3. Profit % = 3 ÷ 12 × 100 = 25%.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(15-12)/12*100",
+   "expected": 25
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-PLD-006",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Profit, loss and discount",
+  "question": "A shopkeeper marks goods 40% above cost and gives a 25% discount. What is his profit percent?",
+  "correct_answer": "5%",
+  "incorrect_answers": [
+   "15%",
+   "10%",
+   "0%"
+  ],
+  "explanation": "1.4 × 0.75 = 1.05, so profit = 5%.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "140*75/100-100",
+   "expected": 5
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCCGL-QA-PLD-007",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Profit, loss and discount",
+  "question": "An item sold at a 20% profit gives Rs 60 more than selling it at a 10% profit. What is the cost price?",
+  "correct_answer": "Rs 600",
+  "incorrect_answers": [
+   "Rs 500",
+   "Rs 300",
+   "Rs 720"
+  ],
+  "explanation": "20% − 10% = 10% of CP = Rs 60, so CP = Rs 600.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "60*100/(20-10)",
+   "expected": 600
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

@@ -1,0 +1,140 @@
+[
+ {
+  "id": "TGPSC2-GS-CUL-001",
+  "name": "General Studies",
+  "subject": "General Studies",
+  "chapter": "Society, culture and heritage of Telangana",
+  "question": "What is the state bird of Telangana?",
+  "correct_answer": "Palapitta (Indian roller)",
+  "incorrect_answers": [
+   "Rama Chiluka (rose-ringed parakeet)",
+   "Indian peafowl",
+   "Common myna"
+  ],
+  "explanation": "Palapitta, the Indian roller, is Telangana's state bird. Source: Government of Telangana, State symbols.",
+  "difficulty": "easy",
+  "syllabus_ref": "TSPSC Group II syllabus, Notification 28/2022, Paper I, item 7",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "TGPSC2-GS-CUL-002",
+  "name": "General Studies",
+  "subject": "General Studies",
+  "chapter": "Society, culture and heritage of Telangana",
+  "question": "Tangedu, Telangana's state flower, is used to arrange flowers for which festival?",
+  "correct_answer": "Bathukamma",
+  "incorrect_answers": [
+   "Ugadi",
+   "Sankranti",
+   "Onam"
+  ],
+  "explanation": "Tangedu flowers are used in arranging flowers for Bathukamma. Source: Government of Telangana, State symbols.",
+  "difficulty": "easy",
+  "syllabus_ref": "TSPSC Group II syllabus, Notification 28/2022, Paper I, item 7",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "TGPSC2-GS-CUL-003",
+  "name": "General Studies",
+  "subject": "General Studies",
+  "chapter": "Society, culture and heritage of Telangana",
+  "question": "People in Telangana worship the Jammi Chettu, the state tree, on which festival?",
+  "correct_answer": "Dasara",
+  "incorrect_answers": [
+   "Diwali",
+   "Ugadi",
+   "Holi"
+  ],
+  "explanation": "The Jammi Chettu is worshipped on Dasara. Source: Government of Telangana, State symbols.",
+  "difficulty": "medium",
+  "syllabus_ref": "TSPSC Group II syllabus, Notification 28/2022, Paper I, item 7",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "TGPSC2-GS-CUL-004",
+  "name": "General Studies",
+  "subject": "General Studies",
+  "chapter": "Society, culture and heritage of Telangana",
+  "question": "Which of these registered Geographical Indications is from Telangana?",
+  "correct_answer": "Pochampalli Ikat",
+  "incorrect_answers": [
+   "Uppada Jamdani sarees",
+   "Etikoppaka toys",
+   "Mangalagiri sarees"
+  ],
+  "explanation": "Pochampalli Ikat is from Telangana. The other three are from Andhra Pradesh. Source: NIFT Hyderabad list of registered Geographical Indications from Telangana and Andhra Pradesh.",
+  "difficulty": "easy",
+  "syllabus_ref": "TSPSC Group II syllabus, Notification 28/2022, Paper I, item 7",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "TGPSC2-GS-CUL-005",
+  "name": "General Studies",
+  "subject": "General Studies",
+  "chapter": "Society, culture and heritage of Telangana",
+  "question": "Adilabad Dokra, a registered Geographical Indication of Telangana, is what kind of craft?",
+  "correct_answer": "Brass metal craft",
+  "incorrect_answers": [
+   "Wooden toys",
+   "Scroll painting",
+   "Silk weaving"
+  ],
+  "explanation": "Adilabad Dokra is a brass metal craft. Source: NIFT Hyderabad list of registered Geographical Indications from Telangana and Andhra Pradesh.",
+  "difficulty": "medium",
+  "syllabus_ref": "TSPSC Group II syllabus, Notification 28/2022, Paper I, item 7",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "TGPSC2-GS-CUL-006",
+  "name": "General Studies",
+  "subject": "General Studies",
+  "chapter": "Society, culture and heritage of Telangana",
+  "question": "Warangal Durries, a registered Geographical Indication, are what?",
+  "correct_answer": "Floor coverings",
+  "incorrect_answers": [
+   "Wooden toys",
+   "Silver jewellery",
+   "Brass lamps"
+  ],
+  "explanation": "Warangal Durries are durries and rugs used as floor coverings. Source: NIFT Hyderabad list of registered Geographical Indications from Telangana and Andhra Pradesh.",
+  "difficulty": "easy",
+  "syllabus_ref": "TSPSC Group II syllabus, Notification 28/2022, Paper I, item 7",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

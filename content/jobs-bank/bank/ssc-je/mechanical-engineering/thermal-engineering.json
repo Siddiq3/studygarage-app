@@ -1,0 +1,137 @@
+[
+ {
+  "id": "SSCJE-ME-THE-001",
+  "name": "Mechanical Engineering",
+  "subject": "Mechanical Engineering",
+  "chapter": "Thermal Engineering",
+  "question": "A Carnot engine works between 600 K and 300 K. What is its efficiency?",
+  "correct_answer": "50%",
+  "incorrect_answers": [
+   "100%",
+   "33%",
+   "200%"
+  ],
+  "explanation": "Efficiency = 1 − T2 ÷ T1 = 1 − 300 ÷ 600 = 50%.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.2",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(1-300/600)*100",
+   "expected": 50
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-ME-THE-002",
+  "name": "Mechanical Engineering",
+  "subject": "Mechanical Engineering",
+  "chapter": "Thermal Engineering",
+  "question": "What is 27 °C in kelvin?",
+  "correct_answer": "300 K",
+  "incorrect_answers": [
+   "246 K",
+   "27 K",
+   "327 K"
+  ],
+  "explanation": "K = °C + 273 = 300 K.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.2",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "27+273",
+   "expected": 300
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-ME-THE-003",
+  "name": "Mechanical Engineering",
+  "subject": "Mechanical Engineering",
+  "chapter": "Thermal Engineering",
+  "question": "How much heat raises 2 kg of water by 10 °C? (Specific heat = 4.2 kJ/kg·K)",
+  "correct_answer": "84 kJ",
+  "incorrect_answers": [
+   "42 kJ",
+   "21 kJ",
+   "8.4 kJ"
+  ],
+  "explanation": "Q = mcΔT = 2 × 4.2 × 10 = 84 kJ.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.2",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "2*4.2*10",
+   "expected": 84
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-ME-THE-004",
+  "name": "Mechanical Engineering",
+  "subject": "Mechanical Engineering",
+  "chapter": "Thermal Engineering",
+  "question": "A gas at 100 kPa fills 2 m³. At the same temperature, what volume does it fill at 200 kPa?",
+  "correct_answer": "1 m³",
+  "incorrect_answers": [
+   "4 m³",
+   "2 m³",
+   "0.5 m³"
+  ],
+  "explanation": "At constant temperature, P1V1 = P2V2, so V2 = 100 × 2 ÷ 200 = 1 m³.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.2",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "100*2/200",
+   "expected": 1
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "SSCJE-ME-THE-005",
+  "name": "Mechanical Engineering",
+  "subject": "Mechanical Engineering",
+  "chapter": "Thermal Engineering",
+  "question": "A refrigerator removes 300 kJ of heat using 100 kJ of work. What is its coefficient of performance?",
+  "correct_answer": "3",
+  "incorrect_answers": [
+   "4",
+   "0.33",
+   "2"
+  ],
+  "explanation": "COP = heat removed ÷ work = 300 ÷ 100 = 3.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.2",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "300/100",
+   "expected": 3
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]
