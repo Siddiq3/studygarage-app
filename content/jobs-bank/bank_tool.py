@@ -6,6 +6,7 @@
   import-review FILE.csv NAME      apply the reviewer's decisions, signed with NAME
   publish QUIZDATA_CLONE           write approved questions into a QuizData clone
   test-fixture EMPTY_DIR           build a local-only copy to test the app. Never publish this.
+  coverage                         list every manifest topic with its question count, fewest first
 """
 import ast, csv, json, operator, re, shutil, sys
 from datetime import date
@@ -207,8 +208,28 @@ def import_review(csv_path, reviewer):
     print(changed, "decisions applied.")
 
 
+def coverage():
+    """Every manifest topic with its question count, fewest first, so a run knows what to fill next."""
+    rows = []
+    for exam_id, exam in MANIFEST.items():
+        if exam.get("syllabus_unverified"):
+            print(f"skip {exam_id}: syllabus_unverified")
+            continue
+        for subject, entry in exam["subjects"].items():
+            for topic in entry["topics"]:
+                path = BANK / exam_id / slug(subject) / f"{slug(topic)}.json"
+                questions = load(path) if path.exists() else []
+                drafts = sum(q["verification"]["status"] == "draft" for q in questions)
+                rows.append((len(questions), drafts, exam_id, subject, topic))
+    for total, drafts, exam_id, subject, topic in sorted(rows, key=lambda row: (row[0], row[2], row[4])):
+        print(f"{total:4d} total {drafts:4d} draft | {exam_id} | {subject} | {topic}")
+
+
 if __name__ == "__main__":
     command = sys.argv[1] if len(sys.argv) > 1 else ""
+    if command == "coverage" and len(sys.argv) == 2:
+        coverage()
+        sys.exit(0)
     if command == "validate":
         problems = validate()
         print("\n".join(problems) or f"OK: {sum(len(load(p)) for p in bank_files())} questions")
