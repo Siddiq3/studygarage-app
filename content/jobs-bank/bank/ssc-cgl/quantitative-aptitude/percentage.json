@@ -20,9 +20,10 @@
    "expected": 224
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -46,9 +47,10 @@
    "expected": 300
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -72,9 +74,10 @@
    "expected": 20
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -98,9 +101,10 @@
    "expected": 1
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -124,9 +128,10 @@
    "expected": 15000
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -150,9 +155,10 @@
    "expected": 500
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -176,9 +182,10 @@
    "expected": 20
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -202,9 +209,10 @@
    "expected": 15
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -228,9 +236,10 @@
    "expected": 60500
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -254,9 +263,10 @@
    "expected": 8
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -280,9 +290,10 @@
    "expected": 18
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -306,9 +317,10 @@
    "expected": 24000
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -332,9 +344,10 @@
    "expected": 600
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -358,9 +371,10 @@
    "expected": 10
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -384,9 +398,10 @@
    "expected": 28
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -410,9 +425,10 @@
    "expected": 37.5
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -436,9 +452,10 @@
    "expected": 15
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -462,9 +479,10 @@
    "expected": 33
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -488,9 +506,10 @@
    "expected": 0.6666666666666666
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -514,9 +533,10 @@
    "expected": 462
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  }
 ]

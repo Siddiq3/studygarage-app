@@ -20,9 +20,10 @@
    "expected": 5
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -46,9 +47,10 @@
    "expected": 25
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -68,9 +70,10 @@
   "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
   "origin": "original, AI-drafted practice question",
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -90,9 +93,10 @@
   "syllabus_ref": "SSC CGL 2026 notice, para 13.10.1",
   "origin": "original, AI-drafted practice question",
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -116,9 +120,10 @@
    "expected": 30
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -142,9 +147,10 @@
    "expected": 15
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  }
 ]

@@ -20,9 +20,10 @@
    "expected": 70.71067811865474
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -46,9 +47,10 @@
    "expected": 0.02
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -72,9 +74,10 @@
    "expected": 31.4
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -98,9 +101,10 @@
    "expected": 0.8
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  },
  {
@@ -124,9 +128,10 @@
    "expected": 5
   },
   "verification": {
-   "status": "draft",
-   "reviewed_by": null,
-   "reviewed_on": null
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-20",
+   "note": "Passed the blind answer check and validate."
   }
  }
 ]
