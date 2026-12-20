@@ -315,9 +315,9 @@ export const INTER_GROUP_CHOICES = [
   { id: "other", label: "Other" },
 ];
 
-// Quiz and preparation come in a later release; the Practice code stays ready behind this.
-// A development build pointed at a local question copy shows Practice so it can be tested.
-export const PRACTICE_ENABLED = typeof __DEV__ !== "undefined" && __DEV__ && Boolean(process.env.EXPO_PUBLIC_DEV_QUIZ_DATA_URL);
+// Practice, the mock test, common practice and the strengths report are live from 3.4.0.
+// Questions load from QuizData, and only approved questions are published there.
+export const PRACTICE_ENABLED = true;
 
 export const STAGES = [
   { id: "early", label: "Before final year" },
