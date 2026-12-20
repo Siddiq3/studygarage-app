@@ -1,0 +1,132 @@
+[
+ {
+  "id": "SSCJE-ME-TOM-001",
+  "name": "Mechanical Engineering",
+  "subject": "Mechanical Engineering",
+  "chapter": "Theory of Machines",
+  "question": "A 20-tooth gear turning at 300 rpm drives a 60-tooth gear. How fast does the 60-tooth gear turn?",
+  "correct_answer": "100 rpm",
+  "incorrect_answers": [
+   "900 rpm",
+   "300 rpm",
+   "60 rpm"
+  ],
+  "explanation": "N2 = N1 × T1 ÷ T2 = 300 × 20 ÷ 60 = 100 rpm.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.2",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "300*20/60",
+   "expected": 100
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCJE-ME-TOM-002",
+  "name": "Mechanical Engineering",
+  "subject": "Mechanical Engineering",
+  "chapter": "Theory of Machines",
+  "question": "A 300 mm pulley turning at 600 rpm drives a 150 mm pulley by a belt. How fast does the 150 mm pulley turn, ignoring slip?",
+  "correct_answer": "1200 rpm",
+  "incorrect_answers": [
+   "300 rpm",
+   "600 rpm",
+   "900 rpm"
+  ],
+  "explanation": "N2 = N1 × D1 ÷ D2 = 600 × 300 ÷ 150 = 1200 rpm.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.2",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "600*300/150",
+   "expected": 1200
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCJE-ME-TOM-003",
+  "name": "Mechanical Engineering",
+  "subject": "Mechanical Engineering",
+  "chapter": "Theory of Machines",
+  "question": "A wheel turns at 60 rpm. What is its angular speed? (Take π = 3.14)",
+  "correct_answer": "6.28 rad/s",
+  "incorrect_answers": [
+   "60 rad/s",
+   "1 rad/s",
+   "3.14 rad/s"
+  ],
+  "explanation": "ω = 2πN ÷ 60 = 2 × 3.14 × 60 ÷ 60 = 6.28 rad/s.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.2",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "2*3.14*60/60",
+   "expected": 6.28
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCJE-ME-TOM-004",
+  "name": "Mechanical Engineering",
+  "subject": "Mechanical Engineering",
+  "chapter": "Theory of Machines",
+  "question": "A 2 kg mass moves in a circle of radius 2 m at 4 m/s. What centripetal force acts on it?",
+  "correct_answer": "16 N",
+  "incorrect_answers": [
+   "8 N",
+   "4 N",
+   "32 N"
+  ],
+  "explanation": "F = mv² ÷ r = 2 × 16 ÷ 2 = 16 N.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.2",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "2*4**2/2",
+   "expected": 16
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCJE-ME-TOM-005",
+  "name": "Mechanical Engineering",
+  "subject": "Mechanical Engineering",
+  "chapter": "Theory of Machines",
+  "question": "What is the time period of a simple pendulum 1 m long? (Take g = 9.8 m/s² and π = 3.14)",
+  "correct_answer": "About 2.0 s",
+  "incorrect_answers": [
+   "About 1.0 s",
+   "About 3.1 s",
+   "About 0.5 s"
+  ],
+  "explanation": "T = 2π√(L ÷ g) = 6.28 × √(0.102) ≈ 2.0 s.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.2",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "2*3.14*(1/9.8)**0.5",
+   "expected": 2.006072414099811
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ }
+]

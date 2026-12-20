@@ -1,0 +1,132 @@
+[
+ {
+  "id": "SSCJE-EE-FUN-001",
+  "name": "Electrical Engineering",
+  "subject": "Electrical Engineering",
+  "chapter": "Fundamentals of Electrical Engineering",
+  "question": "A 12 V supply is connected across a 4 Ω resistor. What current flows?",
+  "correct_answer": "3 A",
+  "incorrect_answers": [
+   "48 A",
+   "0.33 A",
+   "16 A"
+  ],
+  "explanation": "I = V ÷ R = 12 ÷ 4 = 3 A.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "12/4",
+   "expected": 3
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCJE-EE-FUN-002",
+  "name": "Electrical Engineering",
+  "subject": "Electrical Engineering",
+  "chapter": "Fundamentals of Electrical Engineering",
+  "question": "What is the combined resistance of 6 Ω and 3 Ω in parallel?",
+  "correct_answer": "2 Ω",
+  "incorrect_answers": [
+   "9 Ω",
+   "4.5 Ω",
+   "18 Ω"
+  ],
+  "explanation": "R = 6 × 3 ÷ (6 + 3) = 2 Ω.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "6*3/(6+3)",
+   "expected": 2
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCJE-EE-FUN-003",
+  "name": "Electrical Engineering",
+  "subject": "Electrical Engineering",
+  "chapter": "Fundamentals of Electrical Engineering",
+  "question": "What is the total resistance of 4 Ω, 6 Ω and 10 Ω in series?",
+  "correct_answer": "20 Ω",
+  "incorrect_answers": [
+   "1.94 Ω",
+   "10 Ω",
+   "240 Ω"
+  ],
+  "explanation": "In series, resistances add: 4 + 6 + 10 = 20 Ω.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "4+6+10",
+   "expected": 20
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCJE-EE-FUN-004",
+  "name": "Electrical Engineering",
+  "subject": "Electrical Engineering",
+  "chapter": "Fundamentals of Electrical Engineering",
+  "question": "A current of 2 A flows through a 10 Ω resistor. What power does it use?",
+  "correct_answer": "40 W",
+  "incorrect_answers": [
+   "20 W",
+   "5 W",
+   "200 W"
+  ],
+  "explanation": "P = I²R = 4 × 10 = 40 W.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "2**2*10",
+   "expected": 40
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCJE-EE-FUN-005",
+  "name": "Electrical Engineering",
+  "subject": "Electrical Engineering",
+  "chapter": "Fundamentals of Electrical Engineering",
+  "question": "A 1000 W heater runs for 3 hours. How many units of energy does it use?",
+  "correct_answer": "3 kWh",
+  "incorrect_answers": [
+   "3000 kWh",
+   "0.3 kWh",
+   "30 kWh"
+  ],
+  "explanation": "Energy = 1 kW × 3 h = 3 kWh, which is 3 units.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC JE 2026 notice, para 14.2.3.1",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "1000/1000*3",
+   "expected": 3
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ }
+]

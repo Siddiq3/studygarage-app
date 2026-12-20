@@ -14,7 +14,17 @@ const GROUPS = {
   "English Comprehension": "English",
   "English Language": "English",
   "General Awareness": "General awareness",
+  "Data Analysis and Interpretation": "Maths",
+  "General, Economy and Banking Awareness": "General awareness",
 };
+// Engineering subjects come from the SSC JE bank and are shown only to engineering jobs.
+const ENGINEERING_GROUPS = {
+  "Civil Engineering": "Civil engineering",
+  "Electrical Engineering": "Electrical engineering",
+  "Mechanical Engineering": "Mechanical engineering",
+};
+const ENGINEERING_JOBS = ["rrb-je", "rrb-alp-tech", "ap-power-aee", "ap-power-other", "tg-power", "ka-power", "ceptam", "isro-sc", "gate"];
+const isEngineeringJob = (job) => job?.category === "engineering" || ENGINEERING_JOBS.includes(job?.id);
 // State general knowledge comes from that state's Group 2 bank and is shown only for jobs in that state.
 const STATE_SOURCES = [
   { examId: "appsc-group2", state: "Andhra Pradesh", group: "Andhra Pradesh general knowledge" },
@@ -26,6 +36,7 @@ export const COMMON_GROUPS = [
   "Reasoning",
   "English",
   "General awareness",
+  ...Object.values(ENGINEERING_GROUPS),
 ];
 const stateSourcesFor = (job) => STATE_SOURCES.filter((source) => job?.states?.includes(source.state));
 
@@ -53,9 +64,10 @@ export const loadCommonTopics = async (job) => {
   stateLists.forEach((list, at) => {
     for (const topic of list) topics.push({ ...topic, group: states[at].group, examId: states[at].examId });
   });
+  const engineering = isEngineeringJob(job);
   lists.forEach((list, at) => {
     for (const topic of list) {
-      const group = GROUPS[topic.subject];
+      const group = GROUPS[topic.subject] || (engineering ? ENGINEERING_GROUPS[topic.subject] : undefined);
       const id = `${group}|${topic.chapter}`;
       if (!group || seen.has(id)) continue;
       seen.add(id);
@@ -67,7 +79,8 @@ export const loadCommonTopics = async (job) => {
 
 // Cached per state mix, since jobs in different states get different topics.
 const cache = {};
-const cacheKey = (job) => stateSourcesFor(job).map((source) => source.examId).join(",") || "none";
+const cacheKey = (job) =>
+  [...stateSourcesFor(job).map((source) => source.examId), isEngineeringJob(job) ? "engineering" : ""].filter(Boolean).join(",") || "none";
 export function useCommonTopics(job) {
   const key = cacheKey(job);
   const [loaded, setLoaded] = useState(() => ({ key, topics: cache[key] || null }));

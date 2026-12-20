@@ -1,0 +1,210 @@
+[
+ {
+  "id": "SSCCGL-QA-MEN-001",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Mensuration",
+  "question": "What is the area of a circle of radius 7 cm? (Take π = 22/7)",
+  "correct_answer": "154 cm²",
+  "incorrect_answers": [
+   "44 cm²",
+   "49 cm²",
+   "308 cm²"
+  ],
+  "explanation": "Area = πr² = 22/7 × 7 × 7 = 154 cm².",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "22/7*7*7",
+   "expected": 154
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-MEN-002",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Mensuration",
+  "question": "What is the volume of a cube with a side of 6 cm?",
+  "correct_answer": "216 cm³",
+  "incorrect_answers": [
+   "36 cm³",
+   "144 cm³",
+   "72 cm³"
+  ],
+  "explanation": "Volume = side³ = 6³ = 216 cm³.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "6**3",
+   "expected": 216
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-MEN-003",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Mensuration",
+  "question": "What is the volume of a cylinder of radius 7 cm and height 10 cm? (Take π = 22/7)",
+  "correct_answer": "1540 cm³",
+  "incorrect_answers": [
+   "440 cm³",
+   "154 cm³",
+   "3080 cm³"
+  ],
+  "explanation": "Volume = πr²h = 22/7 × 49 × 10 = 1540 cm³.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "22/7*7*7*10",
+   "expected": 1540
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-MEN-004",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Mensuration",
+  "question": "A rectangle is 12 cm long and 5 cm wide. How long is its diagonal?",
+  "correct_answer": "13 cm",
+  "incorrect_answers": [
+   "17 cm",
+   "60 cm",
+   "11 cm"
+  ],
+  "explanation": "Diagonal = √(12² + 5²) = √169 = 13 cm.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(12**2+5**2)**0.5",
+   "expected": 13
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-MEN-005",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Mensuration",
+  "question": "What is the total surface area of a cuboid 4 cm × 3 cm × 2 cm?",
+  "correct_answer": "52 cm²",
+  "incorrect_answers": [
+   "24 cm²",
+   "26 cm²",
+   "48 cm²"
+  ],
+  "explanation": "2(lb + bh + hl) = 2(12 + 6 + 8) = 52 cm².",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "2*(4*3+3*2+2*4)",
+   "expected": 52
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-MEN-006",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Mensuration",
+  "question": "What is the volume of a sphere of radius 3 cm?",
+  "correct_answer": "36π cm³",
+  "incorrect_answers": [
+   "12π cm³",
+   "27π cm³",
+   "108π cm³"
+  ],
+  "explanation": "Volume = 4/3 πr³ = 4/3 × π × 27 = 36π cm³.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "4/3*3**3",
+   "expected": 36
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-MEN-007",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Mensuration",
+  "question": "A square has a perimeter of 48 cm. What is its area?",
+  "correct_answer": "144 cm²",
+  "incorrect_answers": [
+   "96 cm²",
+   "48 cm²",
+   "192 cm²"
+  ],
+  "explanation": "Side = 48 ÷ 4 = 12 cm. Area = 12² = 144 cm².",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(48/4)**2",
+   "expected": 144
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-QA-MEN-008",
+  "name": "Quantitative Aptitude",
+  "subject": "Quantitative Aptitude",
+  "chapter": "Mensuration",
+  "question": "What is the area of a triangle with sides 13 cm, 14 cm and 15 cm?",
+  "correct_answer": "84 cm²",
+  "incorrect_answers": [
+   "91 cm²",
+   "78 cm²",
+   "105 cm²"
+  ],
+  "explanation": "s = 21. Area = √(21 × 8 × 7 × 6) = √7056 = 84 cm² (Heron's formula).",
+  "difficulty": "hard",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.3",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(21*8*7*6)**0.5",
+   "expected": 84
+  },
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ }
+]

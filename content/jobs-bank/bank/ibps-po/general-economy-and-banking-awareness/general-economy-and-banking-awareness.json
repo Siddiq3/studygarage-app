@@ -1,0 +1,156 @@
+[
+ {
+  "id": "IBPSPO-GA-BNK-001",
+  "name": "General, Economy and Banking Awareness",
+  "subject": "General, Economy and Banking Awareness",
+  "chapter": "General, Economy and Banking Awareness",
+  "question": "When did the Reserve Bank of India start operations?",
+  "correct_answer": "1 April 1935",
+  "incorrect_answers": [
+   "15 August 1947",
+   "26 January 1950",
+   "1 April 1949"
+  ],
+  "explanation": "The RBI was set up on 1 April 1935 under the RBI Act, 1934. Source: Reserve Bank of India, About us.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "IBPSPO-GA-BNK-002",
+  "name": "General, Economy and Banking Awareness",
+  "subject": "General, Economy and Banking Awareness",
+  "chapter": "General, Economy and Banking Awareness",
+  "question": "Under which law was the Reserve Bank of India set up?",
+  "correct_answer": "The Reserve Bank of India Act, 1934",
+  "incorrect_answers": [
+   "The Banking Regulation Act, 1949",
+   "The Companies Act, 1956",
+   "The Constitution of India"
+  ],
+  "explanation": "It was established under the RBI Act, 1934. Source: Reserve Bank of India, About us.",
+  "difficulty": "easy",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "IBPSPO-GA-BNK-003",
+  "name": "General, Economy and Banking Awareness",
+  "subject": "General, Economy and Banking Awareness",
+  "chapter": "General, Economy and Banking Awareness",
+  "question": "Where was the RBI's Central Office first set up, before it moved to Mumbai in 1937?",
+  "correct_answer": "Kolkata",
+  "incorrect_answers": [
+   "Delhi",
+   "Chennai",
+   "Shimla"
+  ],
+  "explanation": "The Central Office was first in Kolkata and moved permanently to Mumbai in 1937. Source: Reserve Bank of India, About us.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "IBPSPO-GA-BNK-004",
+  "name": "General, Economy and Banking Awareness",
+  "subject": "General, Economy and Banking Awareness",
+  "chapter": "General, Economy and Banking Awareness",
+  "question": "In which year was the Reserve Bank of India nationalised?",
+  "correct_answer": "1949",
+  "incorrect_answers": [
+   "1935",
+   "1969",
+   "1980"
+  ],
+  "explanation": "The RBI was privately owned at first and was nationalised in 1949. Source: Reserve Bank of India, About us.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "IBPSPO-GA-BNK-005",
+  "name": "General, Economy and Banking Awareness",
+  "subject": "General, Economy and Banking Awareness",
+  "chapter": "General, Economy and Banking Awareness",
+  "question": "Who mints coins in India?",
+  "correct_answer": "The Government of India",
+  "incorrect_answers": [
+   "The Reserve Bank of India",
+   "The State Bank of India",
+   "NABARD"
+  ],
+  "explanation": "Coins are minted by the Government of India, and the RBI puts them into circulation. Source: Reserve Bank of India, About us.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "IBPSPO-GA-BNK-006",
+  "name": "General, Economy and Banking Awareness",
+  "subject": "General, Economy and Banking Awareness",
+  "chapter": "General, Economy and Banking Awareness",
+  "question": "When did NABARD come into existence?",
+  "correct_answer": "12 July 1982",
+  "incorrect_answers": [
+   "1 April 1935",
+   "19 July 1969",
+   "2 April 1990"
+  ],
+  "explanation": "NABARD came into existence on 12 July 1982. Source: Department of Financial Services, Government of India.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "IBPSPO-GA-BNK-007",
+  "name": "General, Economy and Banking Awareness",
+  "subject": "General, Economy and Banking Awareness",
+  "chapter": "General, Economy and Banking Awareness",
+  "question": "What is the repo rate?",
+  "correct_answer": "The rate at which the RBI lends money to banks for short periods against securities",
+  "incorrect_answers": [
+   "The rate at which banks lend to their best customers",
+   "The rate banks pay on savings accounts",
+   "The share of deposits banks must keep with the RBI"
+  ],
+  "explanation": "Repo is the RBI's short-term lending to banks against government securities. Source: Arthapedia, Indian Economic Service.",
+  "difficulty": "medium",
+  "syllabus_ref": "CRP PO/MT-XVI, section D",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ }
+]

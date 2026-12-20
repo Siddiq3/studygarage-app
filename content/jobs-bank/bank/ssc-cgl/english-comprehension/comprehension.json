@@ -1,0 +1,134 @@
+[
+ {
+  "id": "SSCCGL-EC-CMP-001",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Comprehension",
+  "question": "Read the passage: 'Meena started a small vegetable garden on her terrace. In the first month, most of her tomato plants died because she watered them too much. She then learnt to water only when the soil felt dry. By the third month, the garden gave her enough tomatoes for her family.' Why did most of the tomato plants die at first?",
+  "correct_answer": "They were watered too much",
+  "incorrect_answers": [
+   "They got too little sun",
+   "The soil was dry",
+   "Insects ate them"
+  ],
+  "explanation": "The passage says they died because she watered them too much.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-EC-CMP-002",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Comprehension",
+  "question": "Read the passage: 'Meena started a small vegetable garden on her terrace. In the first month, most of her tomato plants died because she watered them too much. She then learnt to water only when the soil felt dry. By the third month, the garden gave her enough tomatoes for her family.' What did Meena change?",
+  "correct_answer": "She watered only when the soil felt dry",
+  "incorrect_answers": [
+   "She moved the garden indoors",
+   "She planted different vegetables",
+   "She bought new soil"
+  ],
+  "explanation": "She learnt to water only when the soil felt dry.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-EC-CMP-003",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Comprehension",
+  "question": "Read the passage: 'Meena started a small vegetable garden on her terrace. In the first month, most of her tomato plants died because she watered them too much. She then learnt to water only when the soil felt dry. By the third month, the garden gave her enough tomatoes for her family.' Which title suits the passage best?",
+  "correct_answer": "Learning from mistakes in a terrace garden",
+  "incorrect_answers": [
+   "Why tomatoes are expensive",
+   "How to build a terrace",
+   "The dangers of gardening"
+  ],
+  "explanation": "The passage is about how Meena fixed her watering mistake and succeeded.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-EC-CMP-004",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Comprehension",
+  "question": "Read the passage: 'Many villages now have solar street lights. They store sunlight as electricity during the day and switch on at dusk. Because they do not need wires from the grid, they can be put up quickly, even in remote places. Their batteries, however, must be replaced every few years.' When do the solar street lights switch on?",
+  "correct_answer": "At dusk",
+  "incorrect_answers": [
+   "At noon",
+   "At midnight",
+   "When it rains"
+  ],
+  "explanation": "The passage says they switch on at dusk.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-EC-CMP-005",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Comprehension",
+  "question": "Read the passage: 'Many villages now have solar street lights. They store sunlight as electricity during the day and switch on at dusk. Because they do not need wires from the grid, they can be put up quickly, even in remote places. Their batteries, however, must be replaced every few years.' Why can these lights be put up quickly in remote places?",
+  "correct_answer": "They do not need wires from the grid",
+  "incorrect_answers": [
+   "They are very cheap",
+   "They never need repairs",
+   "They are made in villages"
+  ],
+  "explanation": "The passage gives the lack of grid wires as the reason.",
+  "difficulty": "easy",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "SSCCGL-EC-CMP-006",
+  "name": "English Comprehension",
+  "subject": "English Comprehension",
+  "chapter": "Comprehension",
+  "question": "Read the passage: 'Many villages now have solar street lights. They store sunlight as electricity during the day and switch on at dusk. Because they do not need wires from the grid, they can be put up quickly, even in remote places. Their batteries, however, must be replaced every few years.' Which drawback does the passage mention?",
+  "correct_answer": "Their batteries must be replaced every few years",
+  "incorrect_answers": [
+   "They work only in summer",
+   "They are too dim",
+   "They need grid electricity at night"
+  ],
+  "explanation": "The passage says the batteries must be replaced every few years.",
+  "difficulty": "medium",
+  "syllabus_ref": "SSC CGL 2026 notice, para 13.10.4",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ }
+]
