@@ -16,14 +16,24 @@ import useJobStore from "./useJobStore";
 // One clear next step: set up, pick a target job, or carry on preparing for it.
 export function CollegeHero({ navigation, stateBoard, classValue }) {
   const { lang, t, setLanguage } = useCareerLanguage(stateBoard);
-  const { ready, profile } = useJobStore();
+  const { ready, profile, goals, addGoal } = useJobStore();
   const hasProfile = profile && !isProfileOutdated(profile, classValue);
   const target = useTargetJob();
   const job = hasProfile ? target.job : null;
   const { plans } = usePrepPlans();
   const hasPlan = Boolean(job && findPrepPlan(plans, job.id));
-  const progress = job && target.exam && target.goal ? goalProgress(target.exam, target.goal, profile) : null;
-  const canPractise = Boolean(job && target.exam && target.goal && PRACTICE_ENABLED);
+  const examGoal = target.exam ? goals[target.exam.id] : null;
+  const progress = job && target.exam && examGoal ? goalProgress(target.exam, examGoal, profile) : null;
+  // Every target job can practise: on its exam page when it has a verified one, otherwise on the common topics.
+  const canPractise = Boolean(job && PRACTICE_ENABLED);
+  const practise = () => {
+    if (target.picked) addGoal(target.goalId);
+    if (target.exam?.verified) {
+      navigation.navigate("JobDetailScreen", { examId: target.exam.id, stateBoard, initialTab: "practice" });
+    } else {
+      navigation.navigate("CommonPracticeScreen", { jobId: job.id, stateBoard });
+    }
+  };
 
   const open = () => {
     if (!job) {
@@ -79,12 +89,10 @@ export function CollegeHero({ navigation, stateBoard, classValue }) {
         <Ionicons name="arrow-forward" size={18} color="#14342A" style={{ marginLeft: 8 }} />
       </Pressable>
       {canPractise
-        ? smallButton("Practice quiz and earn coins", "flash", () =>
-            navigation.navigate("JobDetailScreen", { examId: target.exam.id, stateBoard, initialTab: "practice" })
-          )
+        ? smallButton("Practice quiz and earn coins", "flash", practise)
         : null}
-      {canPractise
-        ? smallButton("My strengths and weak topics", "analytics", () => navigation.navigate("MyReportScreen", { examId: target.exam.id, stateBoard }))
+      {canPractise && target.goal
+        ? smallButton("My strengths and weak topics", "analytics", () => navigation.navigate("MyReportScreen", { jobId: job.id, stateBoard }))
         : null}
       {job ? (
         <Pressable onPress={() => navigation.navigate("JobsHomeScreen", { stateBoard, classValue })} accessibilityRole="button" className="mt-1 min-h-[44px] items-center justify-center">

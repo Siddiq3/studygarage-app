@@ -5,7 +5,7 @@ import ScreenHeader from "../../design-system/components/ScreenHeader";
 import SGEmptyState from "../../design-system/components/SGEmptyState";
 import useCareerLanguage from "../career/careerI18n";
 import { CareerPage, GoodToKnow } from "../career/careerUi";
-import { PRACTICE_ENABLED } from "./jobsData";
+import { JOB_EXAMS, PRACTICE_ENABLED } from "./jobsData";
 import usePrepPlans, { findPrepPlan } from "./prepStart";
 
 function Card({ title, children, accent }) {
@@ -79,6 +79,12 @@ export default function PrepStartScreen({ navigation, route }) {
   }
 
   const source = plan.source;
+  // A verified exam page has the exam's own topics. Every other job practises the common topics.
+  const examPage = plan.examId && JOB_EXAMS.find((exam) => exam.id === plan.examId && exam.verified);
+  const practise = () =>
+    examPage
+      ? navigation.navigate("JobDetailScreen", { examId: examPage.id, stateBoard, initialTab: "practice" })
+      : navigation.navigate("CommonPracticeScreen", { jobId, stateBoard });
   return (
     <CareerPage>
       <ScreenHeader tone="teal" icon="rocket" eyebrow={t("Where to start")} title={t(plan.name)} subtitle={t(plan.level)} />
@@ -128,9 +134,9 @@ export default function PrepStartScreen({ navigation, route }) {
         </Card>
       ))}
 
-      {PRACTICE_ENABLED && plan.examId ? (
+      {PRACTICE_ENABLED ? (
         <Pressable
-          onPress={() => navigation.navigate("JobDetailScreen", { examId: plan.examId, stateBoard, initialTab: "practice" })}
+          onPress={practise}
           accessibilityRole="button"
           className="mb-4 min-h-[52px] flex-row items-center justify-center rounded-[16px] bg-[#F2B632] px-4 active:opacity-90"
         >

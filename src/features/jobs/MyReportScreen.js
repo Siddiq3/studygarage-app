@@ -6,6 +6,8 @@ import SGEmptyState from "../../design-system/components/SGEmptyState";
 import { buildJobsIndexUrl } from "../../utils/quizDataUrl";
 import useCareerLanguage from "../career/careerI18n";
 import { CareerPage, GoodToKnow } from "../career/careerUi";
+import { goalIdForJob, startCommonQuiz, useCommonTopics } from "./commonPractice";
+import { JOBS } from "./jobsCatalog";
 import { JOB_EXAMS } from "./jobsData";
 import { buildStudyReport, buildWeekPlan, MIN_ANSWERED } from "./studyReport";
 import useJobStore from "./useJobStore";
@@ -48,12 +50,15 @@ function TopicRow({ row, level, onPractice, t }) {
   );
 }
 
-export function MyReportButton({ examId, stateBoard, navigation, t }) {
+// Pass examId for a job with its own exam page, or jobId for any other job.
+export function MyReportButton({ examId, jobId, stateBoard, navigation, t }) {
   const { goals } = useJobStore();
-  if (!goals[examId]) return null;
+  const job = jobId ? JOBS.find((item) => item.id === jobId) : null;
+  const goalId = job ? goalIdForJob(job) : examId;
+  if (!goalId || !goals[goalId]) return null;
   return (
     <Pressable
-      onPress={() => navigation.navigate("MyReportScreen", { examId, stateBoard })}
+      onPress={() => navigation.navigate("MyReportScreen", job ? { jobId: job.id, stateBoard } : { examId, stateBoard })}
       accessibilityRole="button"
       className="mb-5 min-h-[56px] flex-row items-center rounded-[16px] bg-sg-surface px-4 active:bg-sg-bg2"
     >
@@ -68,11 +73,18 @@ export function MyReportButton({ examId, stateBoard, navigation, t }) {
 }
 
 export default function MyReportScreen({ navigation, route }) {
-  const { examId, stateBoard } = route?.params || {};
+  const { examId, jobId, stateBoard } = route?.params || {};
   const { t } = useCareerLanguage(stateBoard);
   const { goals } = useJobStore();
-  const exam = JOB_EXAMS.find((item) => item.id === examId);
-  const [topics, setTopics] = useState(null);
+  // A job without a verified exam page is reported on the common topics it practised.
+  const job = jobId ? JOBS.find((item) => item.id === jobId) : null;
+  const goalId = job ? goalIdForJob(job) : examId;
+  const exam = JOB_EXAMS.find((item) => item.id === goalId);
+  const common = Boolean(job && !exam);
+  const commonTopics = useCommonTopics();
+  const [examTopics, setTopics] = useState(null);
+  const topics = common ? commonTopics : examTopics;
+  const header = common ? { icon: "briefcase-outline", name: t(job.name) } : exam;
 
   useEffect(() => {
     if (!exam) return undefined;
@@ -86,8 +98,8 @@ export default function MyReportScreen({ navigation, route }) {
     };
   }, [exam]);
 
-  const history = goals[examId]?.quizHistory || [];
-  if (!exam) {
+  const history = goals[goalId]?.quizHistory || [];
+  if (!header) {
     return (
       <CareerPage contentClassName="px-4">
         <ScreenHeader tone="teal" title={t("My strengths and weak topics")} />
@@ -98,27 +110,28 @@ export default function MyReportScreen({ navigation, route }) {
   if (!topics) {
     return (
       <CareerPage contentClassName="px-4">
-        <ScreenHeader tone="teal" icon={exam.icon} title={exam.name} subtitle={t("My strengths and weak topics")} />
+        <ScreenHeader tone="teal" icon={header.icon} title={header.name} subtitle={t("My strengths and weak topics")} />
         <ActivityIndicator color="#0F6E78" style={{ marginVertical: 24 }} />
       </CareerPage>
     );
   }
 
   const report = buildStudyReport(history, topics);
-  const plan = buildWeekPlan(report, { hasMock: Boolean(exam.mockTests?.length) });
+  const plan = buildWeekPlan(report, { hasMock: Boolean(!common && exam.mockTests?.length) });
   const fileFor = Object.fromEntries(topics.map((topic) => [key(topic.subject, topic.chapter), topic]));
   const practise = (row) => {
     const topic = fileFor[key(row.subject, row.chapter)];
     if (!topic) return null;
+    if (common) return () => startCommonQuiz(navigation, topic, goalId, stateBoard);
     return () =>
       navigation.navigate("Quiz", { stateBoard, subject: topic.subject, chapter: topic.chapter, chapterSlug: topic.slug, chapterFile: topic.file, jobExamId: exam.id });
   };
-  const openMock = () => navigation.navigate("MockTestScreen", { examId: exam.id, testId: exam.mockTests[0].id, stateBoard });
+  const openMock = () => !common && navigation.navigate("MockTestScreen", { examId: exam.id, testId: exam.mockTests[0].id, stateBoard });
   const rated = report.weak.length + report.okay.length + report.strong.length;
 
   return (
     <CareerPage>
-      <ScreenHeader tone="teal" icon={exam.icon} title={exam.name} subtitle={t("My strengths and weak topics")} />
+      <ScreenHeader tone="teal" icon={header.icon} title={header.name} subtitle={t("My strengths and weak topics")} />
 
       {!rated ? (
         <GoodToKnow

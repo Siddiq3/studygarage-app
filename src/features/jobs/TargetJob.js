@@ -1,6 +1,7 @@
 import React from "react";
 import { Pressable, Text, View } from "react-native";
 import Ionicons from "@expo/vector-icons/Ionicons";
+import { goalIdForJob } from "./commonPractice";
 import { JOBS } from "./jobsCatalog";
 import { JOB_EXAMS } from "./jobsData";
 import useJobStore from "./useJobStore";
@@ -14,7 +15,8 @@ export function useTargetJob() {
     (firstGoalExam ? JOBS.find((item) => item.examId === firstGoalExam.id) : null) ||
     null;
   const exam = job?.examId ? JOB_EXAMS.find((item) => item.id === job.examId) : null;
-  return { job, exam, goal: exam ? goals[exam.id] : null, picked: Boolean(job && job.id === targetJobId) };
+  const goalId = job ? goalIdForJob(job) : null;
+  return { job, exam, goalId, goal: goalId ? goals[goalId] : null, picked: Boolean(job && job.id === targetJobId) };
 }
 
 export const openJob = (navigation, job, stateBoard) =>
@@ -35,8 +37,9 @@ export function TargetJobButton({ job, exam, t }) {
   }
   return (
     <Pressable
-      // A job with a verified exam page also becomes a goal, so its quiz and mock results are kept.
-      onPress={() => setTargetJob(job.id, exam?.verified ? exam.id : undefined)}
+      // The target job also becomes a goal, so its quiz and mock results are kept:
+      // under its exam when it has a verified exam page, otherwise under the job itself.
+      onPress={() => setTargetJob(job.id, goalIdForJob(job))}
       accessibilityRole="button"
       className="mb-4 min-h-[52px] flex-row items-center justify-center rounded-[16px] border border-sg-border bg-sg-surface px-4 active:bg-sg-bg2"
     >
