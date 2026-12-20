@@ -1,12 +1,12 @@
 import React from "react";
-import { Linking, Pressable, Text, View } from "react-native";
+import { ActivityIndicator, Linking, Pressable, Text, View } from "react-native";
 import Ionicons from "@expo/vector-icons/Ionicons";
 import ScreenHeader from "../../design-system/components/ScreenHeader";
 import SGEmptyState from "../../design-system/components/SGEmptyState";
 import useCareerLanguage from "../career/careerI18n";
 import { CareerPage, GoodToKnow } from "../career/careerUi";
 import { PRACTICE_ENABLED } from "./jobsData";
-import { PREP_CHECKED, prepPlanFor } from "./prepStart";
+import usePrepPlans, { findPrepPlan } from "./prepStart";
 
 function Card({ title, children, accent }) {
   return (
@@ -27,7 +27,8 @@ function Line({ text, number }) {
 }
 
 export function PrepStartButton({ jobId, stateBoard, navigation, t }) {
-  if (!prepPlanFor(jobId)) return null;
+  const { plans } = usePrepPlans();
+  if (!findPrepPlan(plans, jobId)) return null;
   return (
     <Pressable
       onPress={() => navigation.navigate("PrepStartScreen", { jobId, stateBoard })}
@@ -47,13 +48,20 @@ export function PrepStartButton({ jobId, stateBoard, navigation, t }) {
 export default function PrepStartScreen({ navigation, route }) {
   const { jobId, stateBoard } = route?.params || {};
   const { t } = useCareerLanguage(stateBoard);
-  const plan = prepPlanFor(jobId);
+  const { status, plans, checked } = usePrepPlans();
+  const plan = findPrepPlan(plans, jobId);
 
   if (!plan) {
     return (
       <CareerPage contentClassName="px-4">
         <ScreenHeader tone="teal" title={t("Where to start")} />
-        <SGEmptyState title={t("No plan yet")} subtitle={t("Go back and pick another job.")} />
+        {status === "loading" ? (
+          <ActivityIndicator color="#0F6E78" style={{ marginVertical: 24 }} />
+        ) : status === "offline" ? (
+          <SGEmptyState title={t("Could not load the plan")} subtitle={t("Connect to the internet once, then open this page again.")} />
+        ) : (
+          <SGEmptyState title={t("No plan yet")} subtitle={t("Go back and pick another job.")} />
+        )}
       </CareerPage>
     );
   }
@@ -137,7 +145,7 @@ export default function PrepStartScreen({ navigation, route }) {
       </Card>
 
       <GoodToKnow title={t("Tip")} text={t(plan.tip)} />
-      <Text className="mb-2 text-[13px] leading-[19px] font-sg-medium text-sg-muted">{t("Last checked: {date}", { date: PREP_CHECKED })}</Text>
+      {checked ? <Text className="mb-2 text-[13px] leading-[19px] font-sg-medium text-sg-muted">{t("Last checked: {date}", { date: checked })}</Text> : null}
     </CareerPage>
   );
 }
