@@ -63,12 +63,12 @@ export default function CommonPracticeScreen({ navigation, route }) {
         <GoodToKnow title={t("Save your results")} text={t("Make this your target job to keep your scores and see your strong and weak topics.")} />
       )}
       <Text className="mb-3 text-[14px] leading-[21px] font-sg-medium text-sg-muted">
-        {t("Original practice questions checked by a person. These are not past exam questions. Check your notice for topics only your exam has.")}
+        {t("Original practice questions, written and checked by AI. These are not past exam questions. Check your notice for topics only your exam has.")}
       </Text>
 
       {!topics ? <ActivityIndicator color="#0F6E78" style={{ marginVertical: 24 }} /> : null}
       {topics && !topics.length ? (
-        <SGEmptyState title={t("Practice questions are coming soon")} subtitle={t("We publish questions only after a person has checked them.")} />
+        <SGEmptyState title={t("Practice questions are coming soon")} subtitle={t("We publish questions only after their answers pass a check.")} />
       ) : null}
 
       {(topics || []).length
