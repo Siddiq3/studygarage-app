@@ -53,5 +53,13 @@
       "Telangana Movement and State Formation": { "syllabus_ref": "TSPSC Group II syllabus, Notification 28/2022, Paper IV", "topics": ["Telangana Movement and State Formation"] },
       "General Studies": { "syllabus_ref": "TSPSC Group II syllabus, Notification 28/2022, Paper I, item 7", "topics": ["Society, culture and heritage of Telangana"] }
     }
+  },
+  "ap-police-si": {
+    "name": "AP Police SI",
+    "source": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, read from Adda247's copy because slprb.ap.gov.in could not be opened. These are the 60-day plan's topics under the board's headings: Clocks and Calendars is named in the Arithmetic syllabus; the reasoning topics fall under its verbal reasoning, problem solving and analysis headings.",
+    "subjects": {
+      "Arithmetic": { "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic", "topics": ["Clocks", "Calendars"] },
+      "Reasoning and Mental Ability": { "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability", "topics": ["Blood relations", "Direction sense", "Order and ranking", "Seating arrangement", "Data sufficiency", "Symbols and mathematical operations"] }
+    }
   }
 }

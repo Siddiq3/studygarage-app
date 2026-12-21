@@ -1,0 +1,354 @@
+[
+ {
+  "id": "APPSI-RMA-BLR-001",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Blood relations",
+  "question": "Pointing to a man, Rekha said, \"He is the son of my grandfather's only son.\" How is the man related to Rekha?",
+  "correct_answer": "Brother",
+  "incorrect_answers": [
+   "Cousin",
+   "Father",
+   "Uncle"
+  ],
+  "explanation": "Her grandfather's only son is her father, and her father's son is her brother.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-BLR-002",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Blood relations",
+  "question": "Ravi's mother is the only daughter of Sita's father. How is Sita related to Ravi?",
+  "correct_answer": "Mother",
+  "incorrect_answers": [
+   "Aunt",
+   "Grandmother",
+   "Sister"
+  ],
+  "explanation": "The only daughter of Sita's father is Sita herself, so Sita is Ravi's mother.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-BLR-003",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Blood relations",
+  "question": "Kiran is the brother of Meena. Meena is the daughter of Ramesh. Ramesh is the son of Govind. How is Kiran related to Govind?",
+  "correct_answer": "Grandson",
+  "incorrect_answers": [
+   "Son",
+   "Nephew",
+   "Granddaughter"
+  ],
+  "explanation": "Kiran is a son of Ramesh, and Ramesh is Govind's son, so Kiran is Govind's grandson.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-BLR-004",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Blood relations",
+  "question": "Anil's father is Bhaskar. Bhaskar's sister is Chitra. How is Chitra related to Anil?",
+  "correct_answer": "Aunt",
+  "incorrect_answers": [
+   "Mother",
+   "Grandmother",
+   "Cousin"
+  ],
+  "explanation": "Chitra is the sister of Anil's father, so she is his aunt.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-BLR-005",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Blood relations",
+  "question": "Introducing a woman, Suresh said, \"Her mother is the only daughter of my mother.\" How is the woman related to Suresh?",
+  "correct_answer": "Niece",
+  "incorrect_answers": [
+   "Daughter",
+   "Sister",
+   "Cousin"
+  ],
+  "explanation": "The only daughter of Suresh's mother is his sister. The woman is his sister's daughter, his niece.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-BLR-006",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Blood relations",
+  "question": "In a code, A + B means A is the father of B, A − B means A is the wife of B, A × B means A is the brother of B, and A ÷ B means A is the daughter of B. If P ÷ Q + R × S, how is P related to S?",
+  "correct_answer": "Sister",
+  "incorrect_answers": [
+   "Daughter",
+   "Mother",
+   "Aunt"
+  ],
+  "explanation": "P is Q's daughter, Q is R's father and R is S's brother, so S is also Q's child and P is S's sister.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-BLR-007",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Blood relations",
+  "question": "In a code, A + B means A is the father of B, A − B means A is the wife of B, A × B means A is the brother of B, and A ÷ B means A is the daughter of B. If M − N + O, how is M related to O?",
+  "correct_answer": "Mother",
+  "incorrect_answers": [
+   "Sister",
+   "Daughter",
+   "Grandmother"
+  ],
+  "explanation": "M is N's wife and N is O's father, so M is O's mother.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-BLR-008",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Blood relations",
+  "question": "Pointing to a girl, Arjun said, \"She is the daughter of the only son of my father.\" How is the girl related to Arjun?",
+  "correct_answer": "Daughter",
+  "incorrect_answers": [
+   "Sister",
+   "Niece",
+   "Granddaughter"
+  ],
+  "explanation": "The only son of Arjun's father is Arjun himself, so the girl is his daughter.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-BLR-009",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Blood relations",
+  "question": "Lata is the mother of Mohan. Mohan is the brother of Nisha. Om is Nisha's husband. How is Om related to Lata?",
+  "correct_answer": "Son-in-law",
+  "incorrect_answers": [
+   "Son",
+   "Nephew",
+   "Brother-in-law"
+  ],
+  "explanation": "Nisha is Lata's daughter, and Nisha's husband is Lata's son-in-law.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-BLR-010",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Blood relations",
+  "question": "Hema is the wife of Deepa's husband's brother. How is Hema related to Deepa?",
+  "correct_answer": "Sister-in-law",
+  "incorrect_answers": [
+   "Sister",
+   "Mother-in-law",
+   "Cousin"
+  ],
+  "explanation": "Hema is married to Deepa's brother-in-law, so Hema is Deepa's sister-in-law.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-BLR-011",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Blood relations",
+  "question": "Vinay is the son of Usha. Usha's father is Ramu. How is Vinay's father related to Ramu?",
+  "correct_answer": "Son-in-law",
+  "incorrect_answers": [
+   "Son",
+   "Brother",
+   "Father-in-law"
+  ],
+  "explanation": "Vinay's father is Usha's husband, and Usha is Ramu's daughter, so he is Ramu's son-in-law.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-BLR-012",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Blood relations",
+  "question": "Pointing to a photograph, Gopal said, \"His father is the son of my father, and I have no brother.\" Whose photograph is it?",
+  "correct_answer": "Gopal's son",
+  "incorrect_answers": [
+   "Gopal himself",
+   "Gopal's nephew",
+   "Gopal's brother"
+  ],
+  "explanation": "With no brother, the son of Gopal's father is Gopal, so the person in the photograph is Gopal's son.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-BLR-013",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Blood relations",
+  "question": "Rani is the sister of Sunil. Tarun is Rani's son. Kamala is the mother of Tarun's mother. How is Kamala related to Sunil?",
+  "correct_answer": "Mother",
+  "incorrect_answers": [
+   "Grandmother",
+   "Aunt",
+   "Mother-in-law"
+  ],
+  "explanation": "Tarun's mother is Rani, so Kamala is Rani's mother, and also the mother of Rani's brother Sunil.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-BLR-014",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Blood relations",
+  "question": "In a code, A @ B means A is the son of B, A # B means A is the sister of B, and A $ B means A is the husband of B. If K @ L $ M # N, how is K related to N?",
+  "correct_answer": "Nephew",
+  "incorrect_answers": [
+   "Son",
+   "Brother",
+   "Cousin"
+  ],
+  "explanation": "K is the son of L, L is M's husband so M is K's mother, and M is N's sister. K is the son of N's sister, so K is N's nephew.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-BLR-015",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Blood relations",
+  "question": "Priya has one brother and no other siblings. She said, \"This boy's mother is my mother's daughter-in-law.\" How is the boy related to Priya?",
+  "correct_answer": "Nephew",
+  "incorrect_answers": [
+   "Son",
+   "Brother",
+   "Cousin"
+  ],
+  "explanation": "Her mother's daughter-in-law is her only brother's wife, so the boy is her brother's son, her nephew.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-BLR-016",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Blood relations",
+  "question": "E is the brother of F, a girl. G is the father of E. H is the sister of G. How is F related to H?",
+  "correct_answer": "Niece",
+  "incorrect_answers": [
+   "Daughter",
+   "Sister",
+   "Cousin"
+  ],
+  "explanation": "F is a daughter of G, and H is G's sister, so F is H's niece.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ }
+]

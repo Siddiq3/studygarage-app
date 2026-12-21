@@ -1,0 +1,244 @@
+[
+ {
+  "id": "APPSI-RMA-SEA-001",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Seating arrangement",
+  "question": "Five friends A, B, C, D and E sit in a row facing north. B sits at the left end. C sits in the middle. A sits second to the right of C. D sits immediately to the left of A. Who sits between B and C?",
+  "correct_answer": "E",
+  "incorrect_answers": [
+   "D",
+   "A",
+   "No one"
+  ],
+  "explanation": "The order from left is B, E, C, D, A, so E sits between B and C.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-SEA-002",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Seating arrangement",
+  "question": "Five friends A, B, C, D and E sit in a row facing north. B sits at the left end. C sits in the middle. A sits second to the right of C. D sits immediately to the left of A. Who sits at the right end?",
+  "correct_answer": "A",
+  "incorrect_answers": [
+   "D",
+   "E",
+   "C"
+  ],
+  "explanation": "The order from left is B, E, C, D, A.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-SEA-003",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Seating arrangement",
+  "question": "Five friends A, B, C, D and E sit in a row facing north. B sits at the left end. C sits in the middle. A sits second to the right of C. D sits immediately to the left of A. Who sits immediately to the right of C?",
+  "correct_answer": "D",
+  "incorrect_answers": [
+   "E",
+   "A",
+   "B"
+  ],
+  "explanation": "The order from left is B, E, C, D, A, so D is to the right of C.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-SEA-004",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Seating arrangement",
+  "question": "Six people P, Q, R, S, T and U sit around a round table facing the centre. P sits opposite S. Q sits immediately to the right of P. R sits second to the left of P. T is not an immediate neighbour of Q. Who sits opposite Q?",
+  "correct_answer": "R",
+  "incorrect_answers": [
+   "T",
+   "U",
+   "P"
+  ],
+  "explanation": "Clockwise from P the order is P, T, R, S, U, Q. Q is opposite R.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-SEA-005",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Seating arrangement",
+  "question": "Six people P, Q, R, S, T and U sit around a round table facing the centre. P sits opposite S. Q sits immediately to the right of P. R sits second to the left of P. T is not an immediate neighbour of Q. Who sits immediately to the left of S?",
+  "correct_answer": "U",
+  "incorrect_answers": [
+   "R",
+   "Q",
+   "T"
+  ],
+  "explanation": "Clockwise from P the order is P, T, R, S, U, Q. Facing the centre, S's left neighbour is U.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-SEA-006",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Seating arrangement",
+  "question": "Six people P, Q, R, S, T and U sit around a round table facing the centre. P sits opposite S. Q sits immediately to the right of P. R sits second to the left of P. T is not an immediate neighbour of Q. Who sits between P and R?",
+  "correct_answer": "T",
+  "incorrect_answers": [
+   "U",
+   "Q",
+   "S"
+  ],
+  "explanation": "Clockwise from P the order is P, T, R, S, U, Q, so T sits between P and R.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-SEA-007",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Seating arrangement",
+  "question": "Six people J, K, L, M, N and O sit in a row facing south. K sits at the right end. L sits third to the left of K. M sits immediately to the right of L. N sits at the other end. J sits immediately to the right of N. Who sits immediately to the left of K?",
+  "correct_answer": "O",
+  "incorrect_answers": [
+   "M",
+   "J",
+   "L"
+  ],
+  "explanation": "Facing south, a person's left is to the east. From the west end the seats are K, O, M, L, J, N, so O is to K's left.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-SEA-008",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Seating arrangement",
+  "question": "Six people J, K, L, M, N and O sit in a row facing south. K sits at the right end. L sits third to the left of K. M sits immediately to the right of L. N sits at the other end. J sits immediately to the right of N. Who sits second to the left of M?",
+  "correct_answer": "J",
+  "incorrect_answers": [
+   "K",
+   "L",
+   "N"
+  ],
+  "explanation": "From the west end the seats are K, O, M, L, J, N. Facing south, M's left is to the east, and two seats that way is J.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-SEA-009",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Seating arrangement",
+  "question": "Six people J, K, L, M, N and O sit in a row facing south. K sits at the right end. L sits third to the left of K. M sits immediately to the right of L. N sits at the other end. J sits immediately to the right of N. How many people sit between K and L?",
+  "correct_answer": "2",
+  "incorrect_answers": [
+   "3",
+   "1",
+   "4"
+  ],
+  "explanation": "L is third to the left of K, so two people (O and M) sit between them.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-SEA-010",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Seating arrangement",
+  "question": "Four friends W, X, Y and Z sit around a square table, one on each side, facing the centre. W sits opposite X. Y sits immediately to the left of W. Who sits immediately to the right of X?",
+  "correct_answer": "Y",
+  "incorrect_answers": [
+   "Z",
+   "W",
+   "No one"
+  ],
+  "explanation": "Clockwise from W the order is W, Y, X, Z. Facing the centre, X's right is anticlockwise, which is Y.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ },
+ {
+  "id": "APPSI-RMA-SEA-011",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Seating arrangement",
+  "question": "Four friends W, X, Y and Z sit around a square table, one on each side, facing the centre. W sits opposite X. Y sits immediately to the left of W. Who sits opposite Y?",
+  "correct_answer": "Z",
+  "incorrect_answers": [
+   "W",
+   "X",
+   "No one"
+  ],
+  "explanation": "Clockwise from W the order is W, Y, X, Z, so Z is opposite Y.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "draft",
+   "reviewed_by": null,
+   "reviewed_on": null
+  }
+ }
+]
