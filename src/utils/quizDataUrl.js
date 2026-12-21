@@ -74,6 +74,9 @@ export const buildNmmsUrl = (file) => `${QUIZ_DATA_BASE_URL}/nmms/andhra-pradesh
 // Kept outside quizdata/jobs, which bank_tool.py publish replaces in full.
 export const buildPrepStartUrl = () => `${QUIZ_DATA_BASE_URL}/careers/prep-start.json`;
 
+// Day-by-day exam plans (DayPlanScreen), beside prep-start.json for the same reason.
+export const buildDayPlansUrl = () => `${QUIZ_DATA_BASE_URL}/careers/day-plans.json`;
+
 export const buildSsc100Url = (file) => `${QUIZ_DATA_BASE_URL}/ssc100/${file}`;
 
 export const buildQuizQuestionsUrl = ({

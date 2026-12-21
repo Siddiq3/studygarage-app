@@ -915,6 +915,7 @@ import CoursesScreen from "./src/features/jobs/CoursesScreen";
 import SavedJobsScreen from "./src/features/jobs/SavedJobsScreen";
 import MockTestScreen from "./src/features/jobs/MockTestScreen";
 import PrepStartScreen from "./src/features/jobs/PrepStartScreen";
+import DayPlanScreen from "./src/features/jobs/DayPlanScreen";
 import MyReportScreen from "./src/features/jobs/MyReportScreen";
 import CommonPracticeScreen from "./src/features/jobs/CommonPracticeScreen";
 import NmmsExamScreen from "./src/features/nmms/NmmsExamScreen";
@@ -1060,6 +1061,11 @@ const MainStackNavigator1 = () => {
       <Stack.Screen
         name="PrepStartScreen"
         component={PrepStartScreen}
+        options={{ headerShown: false }}
+      />
+      <Stack.Screen
+        name="DayPlanScreen"
+        component={DayPlanScreen}
         options={{ headerShown: false }}
       />
       <Stack.Screen

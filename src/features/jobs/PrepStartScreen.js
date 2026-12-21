@@ -6,6 +6,7 @@ import SGEmptyState from "../../design-system/components/SGEmptyState";
 import useCareerLanguage from "../career/careerI18n";
 import { CareerPage, GoodToKnow } from "../career/careerUi";
 import { JOB_EXAMS, PRACTICE_ENABLED } from "./jobsData";
+import { DayPlanButton } from "./DayPlanScreen";
 import usePrepPlans, { findPrepPlan } from "./prepStart";
 
 function Card({ title, children, accent }) {
@@ -89,6 +90,7 @@ export default function PrepStartScreen({ navigation, route }) {
     <CareerPage>
       <ScreenHeader tone="teal" icon="rocket" eyebrow={t("Where to start")} title={t(plan.name)} subtitle={t(plan.level)} />
       <Text className="mb-4 text-[15px] leading-[22px] font-sg-medium text-sg-muted">{t(plan.intro)}</Text>
+      <DayPlanButton jobId={jobId} stateBoard={stateBoard} navigation={navigation} t={t} />
 
       <Card title={t("Start here")}>
         {plan.firstSteps.map((step, index) => (

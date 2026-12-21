@@ -13,6 +13,7 @@ import { SaveJobButton } from "./JobRow";
 import { examSyllabus, JOB_EXAMS, PRACTICE_ENABLED, topicKey } from "./jobsData";
 import { ExamCountdownCard } from "./ExamCountdown";
 import JobStatsCard from "./JobStatsCard";
+import { DayPlanButton } from "./DayPlanScreen";
 import { PrepStartButton } from "./PrepStartScreen";
 import { TargetJobButton } from "./TargetJob";
 import { MyReportButton } from "./MyReportScreen";
@@ -304,6 +305,7 @@ export default function JobDetailScreen({ navigation, route }) {
 
       {previewProfile ? null : <TargetJobButton job={job} exam={exam} t={t} />}
       <PrepStartButton jobId={job.id} stateBoard={stateBoard} navigation={navigation} t={t} />
+      <DayPlanButton jobId={job.id} stateBoard={stateBoard} navigation={navigation} t={t} />
       {PRACTICE_ENABLED && !previewProfile ? <MyReportButton examId={exam.id} stateBoard={stateBoard} navigation={navigation} t={t} /> : null}
 
       {exam.verified ? (
