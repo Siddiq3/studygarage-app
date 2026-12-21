@@ -5,7 +5,8 @@
 //   { schema: 1, checked, plans: [{ id, jobId, name, short, examDate, examName, hours, intro, howTo: [text],
 //     slots: [{ id, name, minutes, icon }], phases: [{ from, to, name }],
 //     days: [{ day, type, title?, note?, tasks: [{ slot, text, minutes?, quiz?: { group, chapter }, practice?, revise?: [day] }] }],
-//     facts: [{ text, status: confirmed | reported | check }], source: { label, url, note }, extras: [{ title, icon, rows }] }] }
+//     facts: [{ text, status: confirmed | reported | check }], source: { label, url, note }, extras: [{ title, icon, rows }],
+//     i18n?: { [lang]: { [English text]: translation } } }] }
 // A student's progress: { start: "YYYY-MM-DD", ticks: { [day]: [slot ids] } }. Ticks are kept by slot, so a
 // plan update that rewords a task keeps the tick.
 
@@ -75,11 +76,28 @@ export const isValidPlan = (plan) => {
   );
 };
 
+// Translations are optional: anything that is not text-to-text is dropped, and the English shows instead.
+const cleanI18n = (i18n) => {
+  if (!i18n || typeof i18n !== "object" || Array.isArray(i18n)) return {};
+  const out = {};
+  for (const [lang, table] of Object.entries(i18n)) {
+    if (!table || typeof table !== "object" || Array.isArray(table)) continue;
+    out[lang] = Object.fromEntries(Object.entries(table).filter(([from, to]) => isText(from) && isText(to)));
+  }
+  return out;
+};
+
 // Plans that fail the check are dropped one by one, so a typo in one plan cannot hide the others.
 export const readPlans = (data) => {
   if (data?.schema !== SCHEMA || !Array.isArray(data.plans)) return null;
-  return { plans: data.plans.filter(isValidPlan), checked: isText(data.checked) ? data.checked : null };
+  return {
+    plans: data.plans.filter(isValidPlan).map((plan) => ({ ...plan, i18n: cleanI18n(plan.i18n) })),
+    checked: isText(data.checked) ? data.checked : null,
+  };
 };
+
+// Wraps the app's translator: a plan's own translation wins, then the app's dictionary, then English.
+export const planTranslator = (plan, lang, t) => (text, vars) => t(plan?.i18n?.[lang]?.[text] ?? text, vars);
 
 export const findDayPlan = (plans, jobId) => (plans || []).find((plan) => plan.jobId === jobId);
 
