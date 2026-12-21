@@ -1,0 +1,569 @@
+[
+ {
+  "id": "APPSI-AR-CLK-001",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Clocks",
+  "question": "What is the smaller angle between the hour hand and the minute hand of a clock at 3:00?",
+  "correct_answer": "90°",
+  "incorrect_answers": [
+   "60°",
+   "75°",
+   "120°"
+  ],
+  "explanation": "Angle = |30 × 3 − 5.5 × 0| = 90°.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "max(30*3 - 5.5*0, 5.5*0 - 30*3)",
+   "expected": 90.0
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CLK-002",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Clocks",
+  "question": "What is the smaller angle between the hour hand and the minute hand of a clock at 4:20?",
+  "correct_answer": "10°",
+  "incorrect_answers": [
+   "0°",
+   "20°",
+   "30°"
+  ],
+  "explanation": "Angle = |30 × 4 − 5.5 × 20| = 10°.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "max(30*4 - 5.5*20, 5.5*20 - 30*4)",
+   "expected": 10.0
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CLK-003",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Clocks",
+  "question": "What is the smaller angle between the hour hand and the minute hand of a clock at 7:30?",
+  "correct_answer": "45°",
+  "incorrect_answers": [
+   "30°",
+   "60°",
+   "52.5°"
+  ],
+  "explanation": "Angle = |30 × 7 − 5.5 × 30| = 45°.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "max(30*7 - 5.5*30, 5.5*30 - 30*7)",
+   "expected": 45.0
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CLK-004",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Clocks",
+  "question": "What is the smaller angle between the hour hand and the minute hand of a clock at 2:15?",
+  "correct_answer": "22.5°",
+  "incorrect_answers": [
+   "30°",
+   "15°",
+   "27.5°"
+  ],
+  "explanation": "Angle = |30 × 2 − 5.5 × 15| = 22.5°.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "max(30*2 - 5.5*15, 5.5*15 - 30*2)",
+   "expected": 22.5
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CLK-005",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Clocks",
+  "question": "What is the smaller angle between the hour hand and the minute hand of a clock at 5:24?",
+  "correct_answer": "18°",
+  "incorrect_answers": [
+   "12°",
+   "24°",
+   "30°"
+  ],
+  "explanation": "Angle = |30 × 5 − 5.5 × 24| = 18°.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "max(30*5 - 5.5*24, 5.5*24 - 30*5)",
+   "expected": 18.0
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CLK-006",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Clocks",
+  "question": "What is the smaller angle between the hour hand and the minute hand of a clock at 8:20?",
+  "correct_answer": "130°",
+  "incorrect_answers": [
+   "120°",
+   "140°",
+   "110°"
+  ],
+  "explanation": "Angle = |30 × 8 − 5.5 × 20| = 130°.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "max(30*8 - 5.5*20, 5.5*20 - 30*8)",
+   "expected": 130.0
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CLK-007",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Clocks",
+  "question": "What is the smaller angle between the hour hand and the minute hand of a clock at 6:40?",
+  "correct_answer": "40°",
+  "incorrect_answers": [
+   "30°",
+   "50°",
+   "20°"
+  ],
+  "explanation": "Angle = |30 × 6 − 5.5 × 40| = 40°.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "max(30*6 - 5.5*40, 5.5*40 - 30*6)",
+   "expected": 40.0
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CLK-008",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Clocks",
+  "question": "What is the smaller angle between the hour hand and the minute hand of a clock at 10:10?",
+  "correct_answer": "115°",
+  "incorrect_answers": [
+   "120°",
+   "105°",
+   "245°"
+  ],
+  "explanation": "Angle = |30 × 10 − 5.5 × 10| = 245°; the smaller angle is 360° − 245° = 115°.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "360 - max(30*10 - 5.5*10, 5.5*10 - 30*10)",
+   "expected": 115.0
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CLK-009",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Clocks",
+  "question": "At what time between 3 o'clock and 4 o'clock are the hands of a clock together?",
+  "correct_answer": "16 4/11 minutes past 3",
+  "incorrect_answers": [
+   "15 minutes past 3",
+   "16 minutes past 3",
+   "17 3/11 minutes past 3"
+  ],
+  "explanation": "The minute hand gains 5.5° a minute and must make up 90°: 90 ÷ 5.5 = 180/11 = 16 4/11 minutes.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "90/5.5",
+   "expected": 16.363636363636363
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CLK-010",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Clocks",
+  "question": "At what time between 4 o'clock and 5 o'clock do the hands of a clock point in exactly opposite directions?",
+  "correct_answer": "54 6/11 minutes past 4",
+  "incorrect_answers": [
+   "50 minutes past 4",
+   "52 8/11 minutes past 4",
+   "5 5/11 minutes past 4"
+  ],
+  "explanation": "The minute hand must gain 120° + 180° = 300° on the hour hand: 300 ÷ 5.5 = 54 6/11 minutes.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "300/5.5",
+   "expected": 54.54545454545455
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CLK-011",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Clocks",
+  "question": "Between 2 o'clock and 3 o'clock, at what time are the hands of a clock at right angles?",
+  "correct_answer": "27 3/11 minutes past 2",
+  "incorrect_answers": [
+   "25 minutes past 2",
+   "30 minutes past 2",
+   "21 9/11 minutes past 2"
+  ],
+  "explanation": "The minute hand must gain 60° + 90° = 150°: 150 ÷ 5.5 = 27 3/11 minutes. (A 90° gap behind the hour hand would need time before 2:00.)",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "150/5.5",
+   "expected": 27.272727272727273
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CLK-012",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Clocks",
+  "question": "How many times do the hour hand and the minute hand of a clock coincide in a full day of 24 hours?",
+  "correct_answer": "22",
+  "incorrect_answers": [
+   "24",
+   "23",
+   "44"
+  ],
+  "explanation": "They coincide 11 times every 12 hours, so 22 times in 24 hours.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "11*2",
+   "expected": 22
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CLK-013",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Clocks",
+  "question": "How many times are the hands of a clock at right angles in a full day of 24 hours?",
+  "correct_answer": "44",
+  "incorrect_answers": [
+   "48",
+   "22",
+   "46"
+  ],
+  "explanation": "They are at right angles 22 times every 12 hours, so 44 times in 24 hours.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "22*2",
+   "expected": 44
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CLK-014",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Clocks",
+  "question": "How many times do the hands of a clock point in exactly opposite directions in 12 hours?",
+  "correct_answer": "11",
+  "incorrect_answers": [
+   "12",
+   "22",
+   "10"
+  ],
+  "explanation": "The hands are opposite once in every hour except one, so 11 times in 12 hours.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "12-1",
+   "expected": 11
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CLK-015",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Clocks",
+  "question": "A clock gains 5 minutes every hour. It is set right at 6:00 AM. What time does it show when the correct time is 6:00 PM the same day?",
+  "correct_answer": "7:00 PM",
+  "incorrect_answers": [
+   "6:55 PM",
+   "7:05 PM",
+   "6:05 PM"
+  ],
+  "explanation": "In 12 hours it gains 12 × 5 = 60 minutes, so it shows 7:00 PM.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "12*5",
+   "expected": 60
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CLK-016",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Clocks",
+  "question": "A clock loses 4 minutes every hour. It is set right at 8:00 AM. What time does it show when the correct time is 2:00 PM the same day?",
+  "correct_answer": "1:36 PM",
+  "incorrect_answers": [
+   "2:24 PM",
+   "1:40 PM",
+   "1:24 PM"
+  ],
+  "explanation": "In 6 hours it loses 6 × 4 = 24 minutes, so it shows 2:00 PM − 24 minutes = 1:36 PM.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "6*4",
+   "expected": 24
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CLK-017",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Clocks",
+  "question": "A clock is set right at 12 noon on Monday and gains 10 minutes every day. What time does it show at the correct time of 12 noon on Thursday?",
+  "correct_answer": "12:30 PM",
+  "incorrect_answers": [
+   "12:20 PM",
+   "12:40 PM",
+   "11:30 AM"
+  ],
+  "explanation": "Monday noon to Thursday noon is 3 days, so it gains 3 × 10 = 30 minutes.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "3*10",
+   "expected": 30
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CLK-018",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Clocks",
+  "question": "The reflection of a wall clock in a plane mirror shows 3:40. What is the actual time?",
+  "correct_answer": "8:20",
+  "incorrect_answers": [
+   "9:20",
+   "8:40",
+   "4:20"
+  ],
+  "explanation": "Actual time = 11:60 − 3:40 = 8:20.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(11*60+60) - (3*60+40)",
+   "expected": 500
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CLK-019",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Clocks",
+  "question": "Through how many degrees does the hour hand of a clock turn in 2 hours 20 minutes?",
+  "correct_answer": "70°",
+  "incorrect_answers": [
+   "60°",
+   "80°",
+   "140°"
+  ],
+  "explanation": "The hour hand turns 30° an hour and 0.5° a minute: 2 × 30 + 20 × 0.5 = 70°.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "2*30+20*0.5",
+   "expected": 70
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CLK-020",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Clocks",
+  "question": "Through how many degrees does the minute hand of a clock turn in 35 minutes?",
+  "correct_answer": "210°",
+  "incorrect_answers": [
+   "175°",
+   "180°",
+   "220°"
+  ],
+  "explanation": "The minute hand turns 6° a minute: 35 × 6 = 210°.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "35*6",
+   "expected": 210
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CLK-021",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Clocks",
+  "question": "Through how many degrees does the hour hand of a clock turn from 10:00 AM to 1:30 PM?",
+  "correct_answer": "105°",
+  "incorrect_answers": [
+   "90°",
+   "120°",
+   "210°"
+  ],
+  "explanation": "10:00 to 1:30 is 3.5 hours, and 3.5 × 30° = 105°.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "3.5*30",
+   "expected": 105
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

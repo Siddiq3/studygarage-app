@@ -1,0 +1,394 @@
+[
+ {
+  "id": "APPSI-RMA-DIR-001",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Direction sense",
+  "question": "Mohan walks 5 km north, turns right and walks 3 km, then turns right again and walks 5 km. How far is he from his starting point, and in which direction?",
+  "correct_answer": "3 km east",
+  "incorrect_answers": [
+   "3 km west",
+   "13 km east",
+   "5 km north"
+  ],
+  "explanation": "He ends 3 km to the east of the start, since the two 5 km walks cancel.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DIR-002",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Direction sense",
+  "question": "Sita walks 6 km east, then turns left and walks 8 km. How far is she from her starting point?",
+  "correct_answer": "10 km",
+  "incorrect_answers": [
+   "14 km",
+   "2 km",
+   "12 km"
+  ],
+  "explanation": "She is 6 km east and 8 km north of the start: √(36 + 64) = 10 km.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(6**2 + 8**2)**0.5",
+   "expected": 10.0
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DIR-003",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Direction sense",
+  "question": "Ramu is facing north. He turns 90° clockwise and then 180° anticlockwise. Which direction is he facing now?",
+  "correct_answer": "West",
+  "incorrect_answers": [
+   "East",
+   "North",
+   "South"
+  ],
+  "explanation": "North turned 90° clockwise is east. East turned 180° is west.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DIR-004",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Direction sense",
+  "question": "Lakshmi is facing south. She turns 135° anticlockwise. Which direction is she facing now?",
+  "correct_answer": "North-east",
+  "incorrect_answers": [
+   "North-west",
+   "South-east",
+   "South-west"
+  ],
+  "explanation": "From south, 90° anticlockwise is east, and another 45° anticlockwise is north-east.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DIR-005",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Direction sense",
+  "question": "One morning after sunrise, Raju stood facing a pole, and the pole's shadow fell exactly to his right. Which direction was he facing?",
+  "correct_answer": "South",
+  "incorrect_answers": [
+   "North",
+   "East",
+   "West"
+  ],
+  "explanation": "In the morning the sun is in the east, so shadows fall to the west. West is on his right only when he faces south.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DIR-006",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Direction sense",
+  "question": "A man walks 10 m south, turns left and walks 20 m, turns left and walks 10 m, then turns right and walks 10 m. How far is he from his starting point, and in which direction?",
+  "correct_answer": "30 m east",
+  "incorrect_answers": [
+   "10 m east",
+   "30 m west",
+   "20 m north"
+  ],
+  "explanation": "Left from south is east (20 m), left again is north (10 m, back level with the start), right is east (10 m): 30 m east.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "20 + 10",
+   "expected": 30
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DIR-007",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Direction sense",
+  "question": "Village A is 4 km west of village B. Village C is 3 km north of village B. How far is C from A, and in which direction?",
+  "correct_answer": "5 km north-east",
+  "incorrect_answers": [
+   "7 km north-east",
+   "5 km south-west",
+   "5 km north-west"
+  ],
+  "explanation": "From A, C is 4 km east and 3 km north: √(16 + 9) = 5 km, towards the north-east.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(4**2 + 3**2)**0.5",
+   "expected": 5
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DIR-008",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Direction sense",
+  "question": "Kavya walks 15 m north, then turns left and walks 20 m. How far is she from her starting point?",
+  "correct_answer": "25 m",
+  "incorrect_answers": [
+   "35 m",
+   "5 m",
+   "30 m"
+  ],
+  "explanation": "She is 15 m north and 20 m west of the start: √(225 + 400) = 25 m.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(15**2 + 20**2)**0.5",
+   "expected": 25.0
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DIR-009",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Direction sense",
+  "question": "Gopi is facing west. He turns right, then right again, and then left. Which direction is he facing now?",
+  "correct_answer": "North",
+  "incorrect_answers": [
+   "South",
+   "East",
+   "West"
+  ],
+  "explanation": "West, right is north, right again is east, then left is north.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DIR-010",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Direction sense",
+  "question": "In a code, south-east is called north and north-east is called west. In the same code, what is west called?",
+  "correct_answer": "South-east",
+  "incorrect_answers": [
+   "North-east",
+   "South-west",
+   "North-west"
+  ],
+  "explanation": "Each direction is turned 135° anticlockwise. West turned 135° anticlockwise is south-east.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DIR-011",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Direction sense",
+  "question": "Starting from home, Bala cycles 3 km east, then 4 km north, then 3 km west. How far is he from home?",
+  "correct_answer": "4 km",
+  "incorrect_answers": [
+   "10 km",
+   "7 km",
+   "5 km"
+  ],
+  "explanation": "The east and west rides cancel, leaving him 4 km north of home.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "4",
+   "expected": 4.0
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DIR-012",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Direction sense",
+  "question": "A man walks 8 m north, turns right and walks 6 m, then turns right and walks 16 m. How far is he from his starting point, and in which direction?",
+  "correct_answer": "10 m south-east",
+  "incorrect_answers": [
+   "10 m north-east",
+   "14 m south-east",
+   "6 m east"
+  ],
+  "explanation": "He ends 6 m east and 8 m south of the start: √(36 + 64) = 10 m, towards the south-east.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(6**2 + 8**2)**0.5",
+   "expected": 10
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DIR-013",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Direction sense",
+  "question": "Town P is due north of town Q. Town R is due east of town Q. In which direction is P from R?",
+  "correct_answer": "North-west",
+  "incorrect_answers": [
+   "North-east",
+   "South-west",
+   "South-east"
+  ],
+  "explanation": "From R, Q lies to the west and P lies north of Q, so P is to the north-west of R.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DIR-014",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Direction sense",
+  "question": "Anu is facing east. She turns 270° clockwise. Which direction is she facing now?",
+  "correct_answer": "North",
+  "incorrect_answers": [
+   "South",
+   "West",
+   "East"
+  ],
+  "explanation": "270° clockwise is the same as 90° anticlockwise. From east that is north.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DIR-015",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Direction sense",
+  "question": "A clock lies flat on a table with its 12 mark pointing north. At exactly 3:00, which direction does the hour hand point?",
+  "correct_answer": "East",
+  "incorrect_answers": [
+   "West",
+   "South",
+   "North-east"
+  ],
+  "explanation": "The 12 mark points north, and the 3 mark is a quarter turn clockwise from it, which is east.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DIR-016",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Direction sense",
+  "question": "One evening, Ravi and Gita sat facing each other. Ravi's shadow fell exactly to his left. Which direction was Gita facing?",
+  "correct_answer": "North",
+  "incorrect_answers": [
+   "South",
+   "East",
+   "West"
+  ],
+  "explanation": "In the evening the sun is in the west, so shadows fall to the east. East is on Ravi's left when he faces south, so Gita, facing him, faces north.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

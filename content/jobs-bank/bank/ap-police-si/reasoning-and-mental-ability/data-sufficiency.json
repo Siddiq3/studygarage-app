@@ -1,0 +1,370 @@
+[
+ {
+  "id": "APPSI-RMA-DSF-001",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Read the question and the two statements, and decide whether the statements give enough information to answer it. Question: What is the value of x? Statement I: 3x + 2 = 17. Statement II: x is a prime number.",
+  "correct_answer": "Statement I alone is sufficient",
+  "incorrect_answers": [
+   "Statement II alone is sufficient",
+   "Statements I and II together are needed",
+   "Even I and II together are not sufficient"
+  ],
+  "explanation": "Statement I gives x = 5. Statement II allows many primes.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-002",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Read the question and the two statements, and decide whether the statements give enough information to answer it. Question: How old is Ravi? Statement I: Ravi is 4 years older than Sita. Statement II: Sita is 20 years old.",
+  "correct_answer": "Statements I and II together are needed",
+  "incorrect_answers": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Even I and II together are not sufficient"
+  ],
+  "explanation": "Neither alone is enough. Together, Ravi is 24.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-003",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Read the question and the two statements, and decide whether the statements give enough information to answer it. Question: Is the whole number n even? Statement I: n is a multiple of 3. Statement II: n + 1 is odd.",
+  "correct_answer": "Statement II alone is sufficient",
+  "incorrect_answers": [
+   "Statement I alone is sufficient",
+   "Statements I and II together are needed",
+   "Even I and II together are not sufficient"
+  ],
+  "explanation": "If n + 1 is odd, n is even, so II is enough. Multiples of 3 can be even or odd.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-004",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Read the question and the two statements, and decide whether the statements give enough information to answer it. Question: What day of the week was 10 March? Statement I: 8 March of that year was a Monday. Statement II: That month had five Sundays.",
+  "correct_answer": "Statement I alone is sufficient",
+  "incorrect_answers": [
+   "Statement II alone is sufficient",
+   "Statements I and II together are needed",
+   "Even I and II together are not sufficient"
+  ],
+  "explanation": "From I, 10 March is two days after Monday: Wednesday. II alone does not fix the date's weekday.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-005",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Read the question and the two statements, and decide whether the statements give enough information to answer it. Question: What is the area of the rectangle? Statement I: Its length is 8 cm. Statement II: Its perimeter is 26 cm.",
+  "correct_answer": "Statements I and II together are needed",
+  "incorrect_answers": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Even I and II together are not sufficient"
+  ],
+  "explanation": "Together the breadth is 13 − 8 = 5 cm, so the area is 40 sq cm. Neither alone is enough.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-006",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Read the question and the two statements, and decide whether the statements give enough information to answer it. Question: Which direction is Prakash facing? Statement I: In the morning, his shadow falls exactly to his left. Statement II: Quddus is facing Prakash.",
+  "correct_answer": "Statement I alone is sufficient",
+  "incorrect_answers": [
+   "Statement II alone is sufficient",
+   "Statements I and II together are needed",
+   "Even I and II together are not sufficient"
+  ],
+  "explanation": "Morning shadows fall to the west. West on his left means he faces north. II alone says nothing about direction.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-007",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Read the question and the two statements, and decide whether the statements give enough information to answer it. Question: How is A related to B? Statement I: A is the son of C. Statement II: B is the daughter of C.",
+  "correct_answer": "Statements I and II together are needed",
+  "incorrect_answers": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Even I and II together are not sufficient"
+  ],
+  "explanation": "Together, A and B are both children of C, so A is B's brother.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-008",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Read the question and the two statements, and decide whether the statements give enough information to answer it. Question: What is the speed of the train? Statement I: It crosses a 200 m long platform in 20 seconds. Statement II: It crosses a pole in 10 seconds.",
+  "correct_answer": "Statements I and II together are needed",
+  "incorrect_answers": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Even I and II together are not sufficient"
+  ],
+  "explanation": "Together: L/10 = (L + 200)/20, so L = 200 m and the speed is 20 m/s. Each alone has two unknowns.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-009",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Read the question and the two statements, and decide whether the statements give enough information to answer it. Question: What is the price of one pen? Statement I: 3 pens and 2 pencils cost ₹40 in all. Statement II: A pen costs ₹5 more than a pencil.",
+  "correct_answer": "Statements I and II together are needed",
+  "incorrect_answers": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Even I and II together are not sufficient"
+  ],
+  "explanation": "Together: 3p + 2(p − 5) = 40, so p = ₹10.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-010",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Read the question and the two statements, and decide whether the statements give enough information to answer it. Question: Who is the tallest among A, B and C? Statement I: A is taller than B. Statement II: C is shorter than B.",
+  "correct_answer": "Statements I and II together are needed",
+  "incorrect_answers": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Even I and II together are not sufficient"
+  ],
+  "explanation": "Together the order is A, B, C, so A is tallest. Each alone leaves one person unplaced.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-011",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Read the question and the two statements, and decide whether the statements give enough information to answer it. Question: What is the sum of two positive numbers? Statement I: Their difference is 4. Statement II: Their product is 21.",
+  "correct_answer": "Statements I and II together are needed",
+  "incorrect_answers": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Even I and II together are not sufficient"
+  ],
+  "explanation": "Together the numbers are 7 and 3, so the sum is 10.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-012",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Read the question and the two statements, and decide whether the statements give enough information to answer it. Question: How many students are in the class? Statement I: Rahul is 15th from the top. Statement II: Rahul is 20th from the bottom.",
+  "correct_answer": "Statements I and II together are needed",
+  "incorrect_answers": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Even I and II together are not sufficient"
+  ],
+  "explanation": "Together: 15 + 20 − 1 = 34 students.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-013",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Read the question and the two statements, and decide whether the statements give enough information to answer it. Question: In a class of 40, what is Meena's rank from the top? Statement I: Her rank from the bottom is 18th. Statement II: Five students rank between her and Rani.",
+  "correct_answer": "Statement I alone is sufficient",
+  "incorrect_answers": [
+   "Statement II alone is sufficient",
+   "Statements I and II together are needed",
+   "Even I and II together are not sufficient"
+  ],
+  "explanation": "From I: 40 − 18 + 1 = 23rd. II does not give Rani's rank.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-014",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Read the question and the two statements, and decide whether the statements give enough information to answer it. Question: What is the two-digit number? Statement I: The sum of its digits is 9. Statement II: Its digits differ by 3.",
+  "correct_answer": "Even I and II together are not sufficient",
+  "incorrect_answers": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Statements I and II together are needed"
+  ],
+  "explanation": "Both 63 and 36 fit, so even together the number is not fixed.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-015",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Read the question and the two statements, and decide whether the statements give enough information to answer it. Question: What is the cost price of the bag? Statement I: It was sold at a profit. Statement II: It was sold for ₹600 at a profit of 20%.",
+  "correct_answer": "Statement II alone is sufficient",
+  "incorrect_answers": [
+   "Statement I alone is sufficient",
+   "Statements I and II together are needed",
+   "Even I and II together are not sufficient"
+  ],
+  "explanation": "From II, cost price = 600 ÷ 1.2 = ₹500. I gives no amount.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-016",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Read the question and the two statements, and decide whether the statements give enough information to answer it. Question: How far is town X from town Y? Statement I: A bus takes 3 hours for the journey. Statement II: A car takes 1 hour less than the bus for the same journey.",
+  "correct_answer": "Even I and II together are not sufficient",
+  "incorrect_answers": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Statements I and II together are needed"
+  ],
+  "explanation": "Neither statement gives a speed, so the distance cannot be found.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

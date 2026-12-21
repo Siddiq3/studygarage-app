@@ -1,0 +1,368 @@
+[
+ {
+  "id": "APPSI-RMA-SYM-001",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Symbols and mathematical operations",
+  "question": "If + means ×, × means −, − means ÷ and ÷ means +, what is the value of 8 + 4 ÷ 12 − 3 × 2?",
+  "correct_answer": "34",
+  "incorrect_answers": [
+   "36",
+   "32",
+   "38"
+  ],
+  "explanation": "It becomes 8 × 4 + 12 ÷ 3 − 2 = 34. Divide and multiply first.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "8*4+12/3-2",
+   "expected": 34
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-SYM-002",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Symbols and mathematical operations",
+  "question": "If + and × are interchanged, what is the value of 6 × 3 + 2?",
+  "correct_answer": "12",
+  "incorrect_answers": [
+   "18",
+   "20",
+   "14"
+  ],
+  "explanation": "It becomes 6 + 3 × 2 = 12.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "6+3*2",
+   "expected": 12
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-SYM-003",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Symbols and mathematical operations",
+  "question": "If A means ÷, B means ×, C means + and D means −, what is the value of 18 A 3 B 4 C 6 D 2?",
+  "correct_answer": "28",
+  "incorrect_answers": [
+   "30",
+   "26",
+   "32"
+  ],
+  "explanation": "It becomes 18 ÷ 3 × 4 + 6 − 2 = 28. Work ÷ and × from left to right.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "18/3*4+6-2",
+   "expected": 28
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-SYM-004",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Symbols and mathematical operations",
+  "question": "If P means +, Q means −, R means × and S means ÷, what is the value of 20 S 5 R 3 P 7 Q 4?",
+  "correct_answer": "15",
+  "incorrect_answers": [
+   "17",
+   "13",
+   "19"
+  ],
+  "explanation": "It becomes 20 ÷ 5 × 3 + 7 − 4 = 15.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "20/5*3+7-4",
+   "expected": 15
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-SYM-005",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Symbols and mathematical operations",
+  "question": "If − means +, + means −, × means ÷ and ÷ means ×, what is the value of 15 − 3 × 3 + 2 ÷ 4?",
+  "correct_answer": "8",
+  "incorrect_answers": [
+   "16",
+   "10",
+   "6"
+  ],
+  "explanation": "It becomes 15 + 3 ÷ 3 − 2 × 4 = 8.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "15+3/3-2*4",
+   "expected": 8
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-SYM-006",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Symbols and mathematical operations",
+  "question": "If + means −, − means ×, × means ÷ and ÷ means +, what is the value of 36 × 6 + 2 − 3 ÷ 5?",
+  "correct_answer": "5",
+  "incorrect_answers": [
+   "17",
+   "7",
+   "3"
+  ],
+  "explanation": "It becomes 36 ÷ 6 − 2 × 3 + 5 = 5.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "36/6-2*3+5",
+   "expected": 5
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-SYM-007",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Symbols and mathematical operations",
+  "question": "If ÷ and − are interchanged, what is the value of 40 − 8 ÷ 3 + 2?",
+  "correct_answer": "4",
+  "incorrect_answers": [
+   "6",
+   "2",
+   "8"
+  ],
+  "explanation": "It becomes 40 ÷ 8 − 3 + 2 = 4.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "40/8-3+2",
+   "expected": 4
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-SYM-008",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Symbols and mathematical operations",
+  "question": "If × means +, + means ×, ÷ means − and − means ÷, what is the value of 9 × 4 + 5 ÷ 12 − 3?",
+  "correct_answer": "25",
+  "incorrect_answers": [
+   "27",
+   "23",
+   "29"
+  ],
+  "explanation": "It becomes 9 + 4 × 5 − 12 ÷ 3 = 25.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "9+4*5-12/3",
+   "expected": 25
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-SYM-009",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Symbols and mathematical operations",
+  "question": "If @ means ×, # means ÷, $ means + and % means −, what is the value of 24 # 4 @ 3 $ 10 % 7?",
+  "correct_answer": "21",
+  "incorrect_answers": [
+   "24",
+   "23",
+   "19"
+  ],
+  "explanation": "It becomes 24 ÷ 4 × 3 + 10 − 7 = 21.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "24/4*3+10-7",
+   "expected": 21
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-SYM-010",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Symbols and mathematical operations",
+  "question": "If + means ÷, ÷ means ×, × means − and − means +, what is the value of 56 + 7 ÷ 3 × 4 − 10?",
+  "correct_answer": "30",
+  "incorrect_answers": [
+   "32",
+   "28",
+   "34"
+  ],
+  "explanation": "It becomes 56 ÷ 7 × 3 − 4 + 10 = 30.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "56/7*3-4+10",
+   "expected": 30
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-SYM-011",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Symbols and mathematical operations",
+  "question": "If × and + are interchanged, and − and ÷ are interchanged, what is the value of 12 + 3 × 8 ÷ 4 − 2?",
+  "correct_answer": "42",
+  "incorrect_answers": [
+   "20",
+   "16",
+   "44"
+  ],
+  "explanation": "It becomes 12 × 3 + 8 − 4 ÷ 2 = 42.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "12*3+8-4/2",
+   "expected": 42
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-SYM-012",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Symbols and mathematical operations",
+  "question": "If 'A $ B' means A is greater than B, 'A # B' means A is less than B and 'A @ B' means A equals B, and P $ Q, Q @ R and R # S are all true, which of these must be true?",
+  "correct_answer": "P $ R",
+  "incorrect_answers": [
+   "P $ S",
+   "S # Q",
+   "P @ S"
+  ],
+  "explanation": "P > Q = R, so P > R. R < S, so S > Q; nothing fixes P against S.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-SYM-013",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Symbols and mathematical operations",
+  "question": "If 'A % B' means A is greater than B, 'A & B' means A is less than B and 'A * B' means A equals B, and K & L, L % M and M * N are all true, which of these must be true?",
+  "correct_answer": "L % N",
+  "incorrect_answers": [
+   "K % M",
+   "K * N",
+   "N % L"
+  ],
+  "explanation": "L > M = N, so L > N. K < L says nothing about K against M or N.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-SYM-014",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Symbols and mathematical operations",
+  "question": "If '>' means '<' and '<' means '>', which of these statements about the numbers 7 and 4 is true?",
+  "correct_answer": "7 < 4",
+  "incorrect_answers": [
+   "7 > 4",
+   "4 < 7",
+   "7 = 4"
+  ],
+  "explanation": "With the signs swapped, '<' stands for 'greater than', and 7 is greater than 4.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

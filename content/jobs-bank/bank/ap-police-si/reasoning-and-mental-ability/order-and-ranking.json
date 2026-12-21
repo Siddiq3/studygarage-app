@@ -1,0 +1,472 @@
+[
+ {
+  "id": "APPSI-RMA-RNK-001",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Order and ranking",
+  "question": "Ravi is 12th from the top and 28th from the bottom in his class. How many students are in the class?",
+  "correct_answer": "39",
+  "incorrect_answers": [
+   "40",
+   "38",
+   "41"
+  ],
+  "explanation": "12 + 28 − 1 = 39, since Ravi is counted twice.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "12+28-1",
+   "expected": 39
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-RNK-002",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Order and ranking",
+  "question": "In a row of 40 children, Sita is 15th from the left. What is her position from the right?",
+  "correct_answer": "26th",
+  "incorrect_answers": [
+   "25th",
+   "27th",
+   "24th"
+  ],
+  "explanation": "40 − 15 + 1 = 26.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "40-15+1",
+   "expected": 26
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-RNK-003",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Order and ranking",
+  "question": "In a row, A is 9th from the left and B is 14th from the right. When they swap places, A becomes 18th from the left. How many people are in the row?",
+  "correct_answer": "31",
+  "incorrect_answers": [
+   "32",
+   "30",
+   "33"
+  ],
+  "explanation": "After the swap A is in B's old place: 18th from the left and 14th from the right, so 18 + 14 − 1 = 31.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "18+14-1",
+   "expected": 31
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-RNK-004",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Order and ranking",
+  "question": "In a row, Mohan is 7th from the left and Rahul is 11th from the right. Exactly 4 people sit between them. What is the least possible number of people in the row?",
+  "correct_answer": "12",
+  "incorrect_answers": [
+   "22",
+   "11",
+   "13"
+  ],
+  "explanation": "If Rahul is to Mohan's left, he is 2nd from the left, so the row has 2 + 11 − 1 = 12 people. Rahul on the right would need 22.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(7-5)+11-1",
+   "expected": 12
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-RNK-005",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Order and ranking",
+  "question": "A is taller than B. B is taller than C. D is taller than A. E is shorter than C. Who is in the middle when the five stand in order of height?",
+  "correct_answer": "B",
+  "incorrect_answers": [
+   "A",
+   "C",
+   "D"
+  ],
+  "explanation": "The order from tallest is D, A, B, C, E, so B is in the middle.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-RNK-006",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Order and ranking",
+  "question": "P is heavier than Q but lighter than R. S is heavier than R. T is the lightest of the five. Who is the second heaviest?",
+  "correct_answer": "R",
+  "incorrect_answers": [
+   "P",
+   "S",
+   "Q"
+  ],
+  "explanation": "The order from heaviest is S, R, P, Q, T.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-RNK-007",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Order and ranking",
+  "question": "In a class of 45 students, Kavya ranks 18th from the top. How many students rank below her?",
+  "correct_answer": "27",
+  "incorrect_answers": [
+   "28",
+   "26",
+   "17"
+  ],
+  "explanation": "45 − 18 = 27.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "45-18",
+   "expected": 27
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-RNK-008",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Order and ranking",
+  "question": "In a queue, Arun is 10th from the front and Bala is 25th from the front. How many people stand between them?",
+  "correct_answer": "14",
+  "incorrect_answers": [
+   "15",
+   "13",
+   "16"
+  ],
+  "explanation": "25 − 10 − 1 = 14.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "25-10-1",
+   "expected": 14
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-RNK-009",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Order and ranking",
+  "question": "In a row of boys, Deepak is 15th from both ends. How many boys are in the row?",
+  "correct_answer": "29",
+  "incorrect_answers": [
+   "30",
+   "31",
+   "28"
+  ],
+  "explanation": "15 + 15 − 1 = 29.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "15+15-1",
+   "expected": 29
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-RNK-010",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Order and ranking",
+  "question": "Among A, B, C, D and E, C scored more than only E. B scored more than A and D, and D scored more than A. Who scored the third highest marks?",
+  "correct_answer": "A",
+  "incorrect_answers": [
+   "D",
+   "C",
+   "B"
+  ],
+  "explanation": "C is fourth and E fifth. B beats both A and D, and D beats A, so the order is B, D, A, C, E.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-RNK-011",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Order and ranking",
+  "question": "In the arrangement 7 3 9 2 8 4 6 1, how many even numbers are immediately followed by an odd number?",
+  "correct_answer": "1",
+  "incorrect_answers": [
+   "2",
+   "0",
+   "3"
+  ],
+  "explanation": "Only 6 is immediately followed by an odd number (1).",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "1",
+   "expected": 1
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-RNK-012",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Order and ranking",
+  "question": "In the English alphabet, which letter is 8th to the left of the 20th letter from the left?",
+  "correct_answer": "L",
+  "incorrect_answers": [
+   "M",
+   "K",
+   "N"
+  ],
+  "explanation": "The 20th letter is T. Eight places to its left is the 12th letter, L.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "20-8",
+   "expected": 12
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-RNK-013",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Order and ranking",
+  "question": "Which letter of the English alphabet is 6th from the right end?",
+  "correct_answer": "U",
+  "incorrect_answers": [
+   "T",
+   "V",
+   "F"
+  ],
+  "explanation": "26 − 6 + 1 = 21, and the 21st letter is U.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "26-6+1",
+   "expected": 21
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-RNK-014",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Order and ranking",
+  "question": "Reena ranks 16th from the top in a class of 50. If 6 students who rank below her leave the class, what is her rank from the bottom?",
+  "correct_answer": "29th",
+  "incorrect_answers": [
+   "35th",
+   "30th",
+   "28th"
+  ],
+  "explanation": "She was 50 − 16 + 1 = 35th from the bottom. Six students below her leave, so she is 29th.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "50-16+1-6",
+   "expected": 29
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-RNK-015",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Order and ranking",
+  "question": "In a row of girls, Rita is 12th from the left. When she moves 4 places to the right, she becomes 21st from the right. How many girls are in the row?",
+  "correct_answer": "36",
+  "incorrect_answers": [
+   "37",
+   "33",
+   "35"
+  ],
+  "explanation": "She is now 16th from the left and 21st from the right: 16 + 21 − 1 = 36.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "12+4+21-1",
+   "expected": 36
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-RNK-016",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Order and ranking",
+  "question": "Anil is older than Bharat. Chetan is younger than Bharat but older than Dinesh. Eshwar is older than Anil. Who is the youngest?",
+  "correct_answer": "Dinesh",
+  "incorrect_answers": [
+   "Chetan",
+   "Bharat",
+   "Eshwar"
+  ],
+  "explanation": "The order from oldest is Eshwar, Anil, Bharat, Chetan, Dinesh.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-RNK-017",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Order and ranking",
+  "question": "In a row of 30 students, Kiran is 10th from the left and Latha is 12th from the right. How many students sit between them?",
+  "correct_answer": "8",
+  "incorrect_answers": [
+   "9",
+   "7",
+   "10"
+  ],
+  "explanation": "Latha is 30 − 12 + 1 = 19th from the left, so 19 − 10 − 1 = 8 sit between them.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "(30-12+1)-10-1",
+   "expected": 8
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-RMA-RNK-018",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Order and ranking",
+  "question": "In the series 5 3 7 2 5 3 1 5 3 9 3 5 3 7, how many 3s are immediately preceded by 5 but not immediately followed by 7?",
+  "correct_answer": "2",
+  "incorrect_answers": [
+   "4",
+   "3",
+   "1"
+  ],
+  "explanation": "The 3s after a 5 are followed by 7, 1, 9 and 7. Two of them (before 1 and 9) are not followed by 7.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "2",
+   "expected": 2
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

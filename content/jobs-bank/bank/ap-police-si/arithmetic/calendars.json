@@ -1,0 +1,529 @@
+[
+ {
+  "id": "APPSI-AR-CAL-001",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Calendars",
+  "question": "How many odd days are there in an ordinary (non-leap) year?",
+  "correct_answer": "1",
+  "incorrect_answers": [
+   "0",
+   "2",
+   "7"
+  ],
+  "explanation": "365 days = 52 weeks + 1 day, so 1 odd day.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "365 - 52*7",
+   "expected": 1
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CAL-002",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Calendars",
+  "question": "How many odd days are there in a leap year?",
+  "correct_answer": "2",
+  "incorrect_answers": [
+   "1",
+   "0",
+   "3"
+  ],
+  "explanation": "366 days = 52 weeks + 2 days, so 2 odd days.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "366 - 52*7",
+   "expected": 2
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CAL-003",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Calendars",
+  "question": "How many odd days are there in 100 years?",
+  "correct_answer": "5",
+  "incorrect_answers": [
+   "4",
+   "6",
+   "3"
+  ],
+  "explanation": "100 years have 24 leap years and 76 ordinary years: 24 × 2 + 76 = 124 odd days, and 124 = 17 weeks + 5 days.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "24*2 + 76 - 17*7",
+   "expected": 5
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CAL-004",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Calendars",
+  "question": "How many odd days are there in 200 years?",
+  "correct_answer": "3",
+  "incorrect_answers": [
+   "2",
+   "4",
+   "10"
+  ],
+  "explanation": "100 years give 5 odd days, so 200 years give 10, which is 1 week + 3 days.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "2*5 - 7",
+   "expected": 3
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CAL-005",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Calendars",
+  "question": "Which of these years is a leap year?",
+  "correct_answer": "2000",
+  "incorrect_answers": [
+   "1900",
+   "2100",
+   "1800"
+  ],
+  "explanation": "A century year is a leap year only if it divides by 400. Only 2000 does.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CAL-006",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Calendars",
+  "question": "1 January 2025 was a Wednesday. What day of the week was 1 January 2026?",
+  "correct_answer": "Thursday",
+  "incorrect_answers": [
+   "Friday",
+   "Wednesday",
+   "Saturday"
+  ],
+  "explanation": "2025 is not a leap year, so it has 1 odd day. Wednesday + 1 = Thursday.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CAL-007",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Calendars",
+  "question": "1 January 2024 was a Monday. What day of the week was 1 January 2025?",
+  "correct_answer": "Wednesday",
+  "incorrect_answers": [
+   "Tuesday",
+   "Thursday",
+   "Monday"
+  ],
+  "explanation": "2024 is a leap year, so it has 2 odd days. Monday + 2 = Wednesday.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CAL-008",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Calendars",
+  "question": "Today is Monday. What day of the week will it be 61 days from today?",
+  "correct_answer": "Saturday",
+  "incorrect_answers": [
+   "Friday",
+   "Sunday",
+   "Thursday"
+  ],
+  "explanation": "61 = 8 weeks + 5 days. Monday + 5 = Saturday.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "61 - 8*7",
+   "expected": 5
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CAL-009",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Calendars",
+  "question": "5 March of a year is a Tuesday. What day of the week is 5 April of the same year?",
+  "correct_answer": "Friday",
+  "incorrect_answers": [
+   "Thursday",
+   "Saturday",
+   "Wednesday"
+  ],
+  "explanation": "March has 31 days = 4 weeks + 3 days. Tuesday + 3 = Friday.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "31 - 4*7",
+   "expected": 3
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CAL-010",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Calendars",
+  "question": "What day of the week was 15 August 1947?",
+  "correct_answer": "Friday",
+  "incorrect_answers": [
+   "Thursday",
+   "Saturday",
+   "Monday"
+  ],
+  "explanation": "Up to 1900: 1600 years give 0 odd days and 300 years give 1. 1901 to 1946 has 11 leap years: 46 + 11 = 57 = 1 odd day. 1 Jan to 15 Aug 1947 adds 31+28+31+30+31+30+31+15 = 227 = 3 odd days. Total 1 + 1 + 3 = 5, which is Friday.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CAL-011",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Calendars",
+  "question": "What day of the week was 2 October 1869?",
+  "correct_answer": "Saturday",
+  "incorrect_answers": [
+   "Friday",
+   "Sunday",
+   "Thursday"
+  ],
+  "explanation": "Up to 1800 there are 3 odd days. 1801 to 1868 has 17 leap years: 68 + 17 = 85 = 1 odd day. 1 Jan to 2 Oct 1869 is 275 days = 2 odd days. Total 3 + 1 + 2 = 6, which is Saturday.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CAL-012",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Calendars",
+  "question": "What day of the week was 1 January 2001?",
+  "correct_answer": "Monday",
+  "incorrect_answers": [
+   "Sunday",
+   "Tuesday",
+   "Saturday"
+  ],
+  "explanation": "2000 years give 0 odd days, and 1 January adds 1 odd day, which is Monday.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CAL-013",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Calendars",
+  "question": "Which is the next year after 2027 that will have exactly the same calendar as 2027?",
+  "correct_answer": "2038",
+  "incorrect_answers": [
+   "2033",
+   "2034",
+   "2032"
+  ],
+  "explanation": "Count odd days from 2027: years 2027 to 2037 add up to a multiple of 7, and 2038 is also not a leap year.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CAL-014",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Calendars",
+  "question": "Which is the next year after 2024 that will have exactly the same calendar as 2024?",
+  "correct_answer": "2052",
+  "incorrect_answers": [
+   "2030",
+   "2028",
+   "2035"
+  ],
+  "explanation": "A leap year repeats its calendar after 28 years when no century year that is not a leap year comes between: 2024 + 28 = 2052.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "2024 + 28",
+   "expected": 2052
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CAL-015",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Calendars",
+  "question": "February 2028 has 29 days, and 1 February 2028 is a Tuesday. On how many days in February 2028 does Tuesday fall?",
+  "correct_answer": "5",
+  "incorrect_answers": [
+   "4",
+   "6",
+   "3"
+  ],
+  "explanation": "29 days = 4 weeks + 1 day, so the first weekday of the month comes 5 times.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "4+1",
+   "expected": 5
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CAL-016",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Calendars",
+  "question": "The 1st of a month is a Friday. What day of the week is the 25th of that month?",
+  "correct_answer": "Monday",
+  "incorrect_answers": [
+   "Sunday",
+   "Tuesday",
+   "Thursday"
+  ],
+  "explanation": "The 25th is 24 days after the 1st. 24 = 3 weeks + 3 days, and Friday + 3 = Monday.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "24 - 3*7",
+   "expected": 3
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CAL-017",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Calendars",
+  "question": "10 December of a year is a Thursday. What day of the week was 10 November of the same year?",
+  "correct_answer": "Tuesday",
+  "incorrect_answers": [
+   "Monday",
+   "Saturday",
+   "Wednesday"
+  ],
+  "explanation": "November has 30 days = 4 weeks + 2 days. Thursday − 2 = Tuesday.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "30 - 4*7",
+   "expected": 2
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CAL-018",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Calendars",
+  "question": "If yesterday was Sunday, what day will it be the day after tomorrow?",
+  "correct_answer": "Wednesday",
+  "incorrect_answers": [
+   "Tuesday",
+   "Thursday",
+   "Monday"
+  ],
+  "explanation": "Today is Monday, so the day after tomorrow is Wednesday.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CAL-019",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Calendars",
+  "question": "An ordinary (non-leap) year begins on a Sunday. On which day does it end?",
+  "correct_answer": "Sunday",
+  "incorrect_answers": [
+   "Monday",
+   "Saturday",
+   "Tuesday"
+  ],
+  "explanation": "365 days give 1 odd day, so 31 December is the same weekday as 1 January.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CAL-020",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Calendars",
+  "question": "A leap year begins on a Tuesday. On which day does it end?",
+  "correct_answer": "Wednesday",
+  "incorrect_answers": [
+   "Tuesday",
+   "Thursday",
+   "Monday"
+  ],
+  "explanation": "366 days give 2 odd days, so 31 December is 1 day after the weekday of 1 January: Wednesday.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ },
+ {
+  "id": "APPSI-AR-CAL-021",
+  "name": "Arithmetic",
+  "subject": "Arithmetic",
+  "chapter": "Calendars",
+  "question": "1 January 2027 is a Friday. What day of the week is 26 January 2027?",
+  "correct_answer": "Tuesday",
+  "incorrect_answers": [
+   "Wednesday",
+   "Monday",
+   "Friday"
+  ],
+  "explanation": "26 January is 25 days after 1 January. 25 = 3 weeks + 4 days, and Friday + 4 = Tuesday.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic",
+  "origin": "original, AI-drafted practice question",
+  "machine_check": {
+   "calc": "25 - 3*7",
+   "expected": 4
+  },
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "AI blind check, approved by siddiq",
+   "reviewed_on": "2026-12-21",
+   "note": "Passed the blind answer check and validate."
+  }
+ }
+]

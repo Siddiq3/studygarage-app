@@ -4,7 +4,9 @@ import { JOB_EXAMS } from "./jobsData";
 
 // Jobs without their own exam page practise from the published banks of these exams.
 // Their maths, reasoning, English and general awareness topics are common to most recruitment exams.
-const SOURCES = ["ssc-cgl", "ibps-po", "ssc-je"];
+// The AP Police SI bank adds clocks, calendars and reasoning types (blood relations, directions, ranking,
+// seating, data sufficiency, symbols) that the other banks do not have, so every job gets them.
+const SOURCES = ["ssc-cgl", "ibps-po", "ssc-je", "ap-police-si"];
 
 // Exams name the same subject differently. Engineering subjects are left out: they belong to one branch.
 const GROUPS = {
@@ -16,6 +18,8 @@ const GROUPS = {
   "General Awareness": "General awareness",
   "Data Analysis and Interpretation": "Maths",
   "General, Economy and Banking Awareness": "General awareness",
+  Arithmetic: "Maths",
+  "Reasoning and Mental Ability": "Reasoning",
 };
 // Engineering subjects come from the SSC JE bank and are shown only to engineering jobs.
 const ENGINEERING_GROUPS = {
