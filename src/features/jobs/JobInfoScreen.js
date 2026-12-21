@@ -12,6 +12,7 @@ import JobStatsCard from "./JobStatsCard";
 import { CommonPracticeButton } from "./CommonPracticeScreen";
 import { PRACTICE_ENABLED } from "./jobsData";
 import { MyReportButton } from "./MyReportScreen";
+import { DayPlanButton } from "./DayPlanScreen";
 import { PrepStartButton } from "./PrepStartScreen";
 import { TargetJobButton } from "./TargetJob";
 import StatusPill from "./StatusPill";
@@ -42,6 +43,7 @@ export default function JobInfoScreen({ navigation, route }) {
       <ExamCountdownCard jobId={job.id} t={t} />
       {previewProfile ? null : <TargetJobButton job={job} t={t} />}
       <PrepStartButton jobId={job.id} stateBoard={stateBoard} navigation={navigation} t={t} />
+      <DayPlanButton jobId={job.id} stateBoard={stateBoard} navigation={navigation} t={t} />
       {PRACTICE_ENABLED && !previewProfile ? <CommonPracticeButton job={job} stateBoard={stateBoard} navigation={navigation} t={t} /> : null}
       {PRACTICE_ENABLED && !previewProfile ? <MyReportButton jobId={job.id} stateBoard={stateBoard} navigation={navigation} t={t} /> : null}
       <View className="mb-4 rounded-[18px] bg-sg-surface p-4 pb-1">
