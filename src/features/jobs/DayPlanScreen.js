@@ -13,6 +13,7 @@ import {
   dayMinutes,
   isDayDone,
   joinDay,
+  planTranslator,
   latestStart,
   phaseOf,
   slotOf,
@@ -78,10 +79,12 @@ function SmallButton({ label, icon, onPress, filled }) {
 }
 
 // Opens the plan from a job page or the Where to start page. Shows only when the job has a plan.
-export function DayPlanButton({ jobId, stateBoard, navigation, t }) {
+export function DayPlanButton({ jobId, stateBoard, navigation, t: appT }) {
   const { plans } = useDayPlans();
+  const { lang } = useCareerLanguage(stateBoard);
   const plan = findDayPlan(plans, jobId);
   if (!plan) return null;
+  const t = planTranslator(plan, lang, appT);
   return (
     <Pressable
       onPress={() => navigation.navigate("DayPlanScreen", { jobId, stateBoard })}
@@ -215,9 +218,11 @@ function StartCard({ plan, today, onStart, t }) {
 
 export default function DayPlanScreen({ navigation, route }) {
   const { jobId, stateBoard } = route?.params || {};
-  const { t } = useCareerLanguage(stateBoard);
+  const { lang, t: appT } = useCareerLanguage(stateBoard);
   const { status, plans, checked } = useDayPlans();
   const plan = findDayPlan(plans, jobId);
+  // Plan text comes in the plan's own translation when it has one; the screen's labels come from te.json.
+  const t = planTranslator(plan, lang, appT);
   const { ready, progress, setStart, toggleTask, toggleWholeDay } = useDayPlanProgress(plan?.id);
   const { addGoal } = useJobStore();
   const job = JOBS.find((item) => item.id === jobId);

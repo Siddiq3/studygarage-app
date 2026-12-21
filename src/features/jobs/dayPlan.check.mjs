@@ -10,6 +10,7 @@ import {
   isValidPlan,
   joinDay,
   latestStart,
+  planTranslator,
   readPlans,
   startForJoinDay,
   summary,
@@ -94,6 +95,17 @@ const topics = [{ group: "Maths", chapter: "Percentage", slug: "percentage" }];
 assert.equal(topicFor(plan.days[0].tasks[0], topics).slug, "percentage");
 assert.equal(topicFor(plan.days[0].tasks[1], topics), null);
 
+// Translations: the plan's own first, then the app's dictionary, then English. Bad entries are dropped.
+const read2 = readPlans({ schema: 1, plans: [{ ...plan, i18n: { te: { Percentage: "శాతం", Bad: 5 }, xx: "nope" } }] });
+assert.deepEqual(read2.plans[0].i18n, { te: { Percentage: "శాతం" } });
+const appT = (text, vars) => (text === "Day {n}" ? "{n}వ రోజు" : text).replace(/\{(\w+)\}/g, (_, k) => vars?.[k] ?? "");
+const tp = planTranslator(read2.plans[0], "te", appT);
+assert.equal(tp("Percentage"), "శాతం");
+assert.equal(tp("Day {n}", { n: 3 }), "3వ రోజు");
+assert.equal(tp("Paper"), "Paper");
+assert.equal(planTranslator(read2.plans[0], "en", appT)("Percentage"), "Percentage");
+assert.equal(planTranslator(undefined, "te", appT)("Paper"), "Paper");
+
 // The published file, when given
 const file = process.argv[2];
 if (file) {
@@ -104,6 +116,12 @@ if (file) {
   for (const p of read.plans) {
     for (const d of p.days) for (const task of d.tasks) for (const r of task.revise || []) assert.ok(r >= 1 && r < d.day, `Day ${d.day} revises Day ${r}`);
     const daily = p.days.filter((d) => d.type === "study").map((d) => dayMinutes(p, d));
+    for (const [lang, table] of Object.entries(p.i18n)) {
+      const texts = p.days.flatMap((d) => d.tasks.map((task) => task.text));
+      const missing = texts.filter((text) => !table[text]);
+      assert.equal(missing.length, 0, `${p.id} ${lang}: no translation for ${missing[0]}`);
+      console.log(`${p.id}: ${lang} has ${Object.keys(table).length} texts`);
+    }
     console.log(`${p.id}: ${p.days.length} days, study days ${Math.min(...daily)} to ${Math.max(...daily)} minutes`);
   }
 }
