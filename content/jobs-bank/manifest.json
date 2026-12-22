@@ -56,10 +56,18 @@
   },
   "ap-police-si": {
     "name": "AP Police SI",
-    "source": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, read from Adda247's copy because slprb.ap.gov.in could not be opened. These are the 60-day plan's topics under the board's headings: Clocks and Calendars is named in the Arithmetic syllabus; the reasoning topics fall under its verbal reasoning, problem solving and analysis headings.",
+    "source": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, checked against the official PDF on 21 Dec 2026. These are the 60-day plan's topics under the board's headings: Clocks and Calendars is named in the Arithmetic syllabus; the reasoning topics fall under its verbal reasoning, problem solving and analysis headings.",
     "subjects": {
-      "Arithmetic": { "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic", "topics": ["Clocks", "Calendars"] },
-      "Reasoning and Mental Ability": { "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability", "topics": ["Blood relations", "Direction sense", "Order and ranking", "Seating arrangement", "Data sufficiency", "Symbols and mathematical operations"] }
+      "Arithmetic": { "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Arithmetic", "topics": ["Clocks", "Calendars", "Number system", "Mensuration", "Ratio and proportion", "Interest", "Time and work", "Time and distance", "Percentage", "Profit, loss and discount", "Averages"] },
+      "Reasoning and Mental Ability": { "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability", "topics": ["Blood relations", "Direction sense", "Order and ranking", "Seating arrangement", "Data sufficiency", "Symbols and mathematical operations", "Series", "Analogies", "Coding and decoding", "Critical thinking"] },
+      "General Awareness": { "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper II, General Studies", "topics": ["General polity", "History and culture", "Geography", "Economic scene", "Scientific research"] }
+    }
+  },
+  "ap-police-pc": {
+    "name": "AP Police Constable",
+    "source": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, read from the copy hosted by prepp.in. Arithmetic, reasoning and general studies are shared with the AP Police SI bank; this bank holds only what SI lacks.",
+    "subjects": {
+      "English Language": { "syllabus_ref": "AP SLPRB Constable notification 2026 (Rc.No.91/SLPRB/Rect.2/2026), Annexure II, 1. English (Intermediate standard)", "topics": ["Correct English", "Comprehension"] }
     }
   }
 }

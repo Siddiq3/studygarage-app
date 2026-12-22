@@ -8,8 +8,8 @@ import { CareerPage } from "../career/careerUi";
 import useCareerLanguage from "../career/careerI18n";
 import useInterstitialAd from "../../../InterstitialAdComponent";
 import { toLocalDateKey } from "../../utils/dateKey";
-import { COINS, PROBLEM_TEXT, topicKey, dayNumberOf, daysBetween, dayStatus, formatDate, formatTime, isTaskDay, streakOn, topicsFor, translator } from "./ssc100Plan";
-import { claimDay, loadBank, loadLevel, loadPlan, loadProgress, saveLevel } from "./ssc100Store";
+import { COINS, PROBLEM_TEXT, topicKey, dayNumberOf, daysBetween, dayStatus, formatDate, formatTime, isTaskDay, levelTitle, levelsOf, streakOn, topicsFor, translator } from "./ssc100Plan";
+import { storeFor } from "./ssc100Store";
 
 const TYPE_COLORS = { fa3: "#8C2F4B", selfStudy: "#2B6A8F", preFinal: "#C4551A", grandTest: "#9A6400", holiday: "#5F6A63", study: "#17694F" };
 const addDays = (key, n) => {
@@ -18,15 +18,12 @@ const addDays = (key, n) => {
   return toLocalDateKey(d);
 };
 
-function LevelChoice({ t, onPick, current }) {
+function LevelChoice({ t, levels, onPick, current }) {
   return (
     <View className="mb-4 rounded-[18px] border border-sg-border bg-sg-surface p-4">
       <Text className="text-[20px] font-sg-display text-sg-text">{t("chooseLevel")}</Text>
       <Text className="mb-3 mt-0.5 text-[14px] font-sg-medium text-sg-muted">{t("chooseLevelBody")}</Text>
-      {[
-        ["1", "rising", "risingBody"],
-        ["2", "shining", "shiningBody"],
-      ].map(([level, title, body]) => (
+      {levels.map(([level, title, body]) => (
         <Pressable
           key={level}
           onPress={() => onPick(level)}
@@ -45,9 +42,10 @@ function LevelChoice({ t, onPick, current }) {
 // One day of the plan: level choice (first time), the day's school sessions and one card per subject.
 // Each subject is studied on its own page. Opens on today; the calendar opens it on any other date.
 export default function Ssc100DayScreen({ navigation, route }) {
+  const kind = route?.params?.kind || "ssc100";
+  const { claimDay, loadBank, loadLevel, loadPlan, loadProgress, saveLevel } = storeFor(kind);
   const { lang: appLang, setLanguage } = useCareerLanguage("Andhra Pradesh");
   const lang = appLang === "te" ? "te" : "en";
-  const t = translator(lang);
   const { showAd } = useInterstitialAd();
   const today = toLocalDateKey();
   const [date, setDate] = useState(route?.params?.date || today);
@@ -57,6 +55,7 @@ export default function Ssc100DayScreen({ navigation, route }) {
   const [choosing, setChoosing] = useState(false);
   const [progress, setProgress] = useState({});
   const [problem, setProblem] = useState(null);
+  const t = translator(lang, plan?.text);
 
   // Re-read on every visit: the student comes back here from a subject page. A day finished while offline
   // collects its coins here once the phone is back online (same day only).
@@ -81,7 +80,7 @@ export default function Ssc100DayScreen({ navigation, route }) {
     return () => {
       active = false;
     };
-  }, [today]);
+  }, [today, kind]);
   useFocusEffect(load);
 
   // Fetch the day's question files in the background, so a subject page opens at once on slow networks.
@@ -89,7 +88,7 @@ export default function Ssc100DayScreen({ navigation, route }) {
     if (!plan || !level) return;
     const codes = topicsFor(plan.days.find((d) => d.date === date), level).filter((topic) => topic.ch.length).map((topic) => topic.s);
     new Set(codes).forEach((code) => loadBank(code).catch(() => {}));
-  }, [plan, level, date]);
+  }, [plan, level, date, kind]);
 
   if (!plan) {
     return (
@@ -132,7 +131,7 @@ export default function Ssc100DayScreen({ navigation, route }) {
   const openSubject = (index) => {
     Haptics.selectionAsync().catch(() => {});
     showAd(); // the shared ad rule keeps it to at most one every 3 minutes
-    navigation.navigate("Ssc100SubjectScreen", { date, index });
+    navigation.navigate("Ssc100SubjectScreen", { date, index, kind });
   };
 
   return (
@@ -154,7 +153,7 @@ export default function Ssc100DayScreen({ navigation, route }) {
         }
       />
 
-      {choosing || !level ? <LevelChoice t={t} current={level} onPick={pickLevel} /> : null}
+      {choosing || !level ? <LevelChoice t={t} levels={levelsOf(plan)} current={level} onPick={pickLevel} /> : null}
 
       {level ? (
         <>
@@ -181,11 +180,11 @@ export default function Ssc100DayScreen({ navigation, route }) {
               </View>
             ) : null}
             <Pressable onPress={() => setChoosing(true)} accessibilityRole="button" className="mb-2 mr-2 min-h-[32px] flex-row items-center rounded-full border border-sg-border bg-white px-3">
-              <Text className="text-[13px] font-sg-bold text-sg-text">{t(level === "2" ? "shining" : "rising")}</Text>
+              <Text className="text-[13px] font-sg-bold text-sg-text">{t(levelTitle(plan, level))}</Text>
               <Text className="ml-1.5 text-[13px] font-sg-semibold text-[#0F6E78]">{t("change")}</Text>
             </Pressable>
             {streak ? <Text className="mb-2 mr-2 text-[14px] font-sg-bold text-[#C4551A]">{t("streak", { days: streak })}</Text> : null}
-            <Pressable onPress={() => navigation.navigate("Ssc100CalendarScreen")} accessibilityRole="button" className="mb-2 min-h-[32px] flex-row items-center rounded-full bg-sg-board px-3">
+            <Pressable onPress={() => navigation.navigate("Ssc100CalendarScreen", { kind })} accessibilityRole="button" className="mb-2 min-h-[32px] flex-row items-center rounded-full bg-sg-board px-3">
               <Ionicons name="calendar-outline" size={14} color="#F2B632" />
               <Text className="ml-1.5 text-[13px] font-sg-bold text-[#F4EFE2]">{t("calendar")}</Text>
             </Pressable>
@@ -243,7 +242,7 @@ export default function Ssc100DayScreen({ navigation, route }) {
               })}
               {entry.done ? (
                 <Text className="mt-1 text-center text-[16px] font-sg-bold text-[#9A6400]">
-                  {isToday && entry.onTime ? `${t("dayDone", { coins: COINS.day })} 🪙` : isToday && problem ? t(PROBLEM_TEXT[problem]) : t("dayDoneNoCoins")}
+                  {isToday && entry.onTime && plan.coins !== false ? `${t("dayDone", { coins: COINS.day })} 🪙` : isToday && entry.onTime ? t("dayDoneNoCoins") : isToday && problem ? t(PROBLEM_TEXT[problem]) : t("dayDoneNoCoins")}
                 </Text>
               ) : null}
               {date < today && !entry.done ? <Text className="mt-1 text-[13px] font-sg-medium text-sg-muted">{t("pastNote")}</Text> : null}

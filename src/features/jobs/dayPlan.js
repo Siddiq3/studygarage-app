@@ -1,9 +1,9 @@
 import { useEffect, useSyncExternalStore } from "react";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { buildDayPlansUrl } from "../../utils/quizDataUrl";
-import { findDayPlan, readPlans, toggleDay, toggleTick } from "./dayPlanLogic";
+import { findDayPlan, findDayPlans, readPlans, toggleDay, toggleTick } from "./dayPlanLogic";
 
-export { findDayPlan };
+export { findDayPlan, findDayPlans };
 
 // Day-by-day plans live in QuizData (quizdata/careers/day-plans.json), so a plan for a new exam needs no app
 // release. The last good copy is kept for offline use.

@@ -337,6 +337,8 @@ export const topicKey = (section, topic) => `${section}::${topic}`;
 // A student may change class after saving a profile, so a B.Tech profile can stop matching.
 export const isProfileOutdated = (profile, classValue) =>
   Boolean(profile && classValue) &&
+  // Job preparation students can hold any qualification.
+  classValue !== "Jobs" &&
   ((classValue === "BTech") !== (profile.course === "btech") || (classValue === "Inter") !== (profile.course === "inter"));
 
 export const goalProgress = (exam, goal, profile) => {

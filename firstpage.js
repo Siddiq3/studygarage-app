@@ -31,20 +31,23 @@ const classes = [
   { label: "Inter", value: "Inter" },
   { label: "Degree", value: "Degree" },
   { label: "B.Tech", value: "BTech" },
+  { label: "Job preparation", value: "Jobs" },
 ];
 
 const ALL_SCHOOL = ["6thClass", "7thClass", "8thClass", "9thClass", "10thClass"];
 
 // Keep in step with componentLookup in secondpage.js: these combinations have modules.
 const COLLEGE = ["Degree", "BTech"];
+// "Jobs": students who only prepare for government jobs. The app treats them like college students.
 const availableClasses = {
-  "Andhra Pradesh": [...ALL_SCHOOL, "Inter", ...COLLEGE],
-  Telangana: ["10thClass", ...COLLEGE],
-  Karnataka: [...ALL_SCHOOL, ...COLLEGE],
+  "Andhra Pradesh": [...ALL_SCHOOL, "Inter", ...COLLEGE, "Jobs"],
+  Telangana: ["10thClass", ...COLLEGE, "Jobs"],
+  Karnataka: [...ALL_SCHOOL, ...COLLEGE, "Jobs"],
 };
 
 const classLabel = (value) => {
   if (value === "Inter") return "Intermediate";
+  if (value === "Jobs") return "Job preparation (SI, Constable, Groups)";
   if (COLLEGE.includes(value)) return classes.find((item) => item.value === value).label;
   const match = classes.find((item) => item.value === value);
   return match ? `${match.label} class` : "";
@@ -132,7 +135,7 @@ const FirstPage = ({ navigation, route }) => {
   const [isNameFocused, setIsNameFocused] = useState(false);
   const [isPickingPhoto, setIsPickingPhoto] = useState(false);
   const [currentStep, setCurrentStep] = useState(1);
-  const classesForBoard = availableClasses[stateBoard] || [...ALL_SCHOOL, "Inter", ...COLLEGE];
+  const classesForBoard = availableClasses[stateBoard] || [...ALL_SCHOOL, "Inter", ...COLLEGE, "Jobs"];
 
   const handleSelectBoard = (board) => {
     selectionTick();
@@ -538,7 +541,7 @@ const FirstPage = ({ navigation, route }) => {
                   return {
                     value: item.value,
                     label: classLabel(item.value),
-                    section: COLLEGE.includes(item.value) ? "After Inter" : "School and Inter",
+                    section: item.value === "Jobs" ? "Job preparation" : COLLEGE.includes(item.value) ? "After Inter" : "School and Inter",
                     disabled: !available,
                     hint: available ? undefined : "Soon",
                   };

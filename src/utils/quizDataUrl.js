@@ -77,7 +77,8 @@ export const buildPrepStartUrl = () => `${QUIZ_DATA_BASE_URL}/careers/prep-start
 // Day-by-day exam plans (DayPlanScreen), beside prep-start.json for the same reason.
 export const buildDayPlansUrl = () => `${QUIZ_DATA_BASE_URL}/careers/day-plans.json`;
 
-export const buildSsc100Url = (file) => `${QUIZ_DATA_BASE_URL}/ssc100/${file}`;
+// Day-plan folders: "ssc100" (SSC 2027), "inter27" (Jr Inter 2027).
+export const buildSsc100Url = (file, folder = "ssc100") => `${QUIZ_DATA_BASE_URL}/${folder}/${file}`;
 
 export const buildQuizQuestionsUrl = ({
   stateBoard,

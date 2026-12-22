@@ -33,7 +33,8 @@ export const dayNumberOf = (plan, date) => daysBetween(plan.start, date) + 1;
 // The questions for one topic of the day. A chapter comes back on several days (Statistics, Probability...):
 // each time the list carries on from where the last day stopped, so a student meets new questions.
 export function questionsForTopic(plan, bank, date, topic, level) {
-  const pool = (bank?.items || []).filter((q) => !q.flags?.length && q.level === Number(level) && topic.ch.includes(q.chapter));
+  // A question without a level (Inter: Physics/Chemistry are the same for MPC and BiPC) is for every level.
+  const pool = (bank?.items || []).filter((q) => !q.flags?.length && (q.level == null || String(q.level) === String(level)) && topic.ch.includes(q.chapter));
   if (!pool.length) return [];
   const before = plan.days
     .filter((d) => d.date < date)
@@ -100,6 +101,7 @@ export function streakOn(plan, progress, level, date) {
 // Coins to give when `date` has just been marked done (progress already includes it). Event ids are fixed,
 // and the wallet ignores an id it has seen, so calling this twice never pays twice.
 export function rewardsFor(plan, progress, level, date, today) {
+  if (plan.coins === false) return []; // Jr Inter plan: streaks only
   if (date !== today || !doneOnTime(progress, date)) return [];
   const day = dayNumberOf(plan, date);
   const out = [{ eventId: `ssc100:day:${date}`, amount: COINS.day, title: `100 Days Plan · Day ${day}` }];
@@ -119,6 +121,7 @@ export function rewardsFor(plan, progress, level, date, today) {
 // Every word on the plan screens, in both languages. Topic names stay as the official PDF prints them (English).
 export const TEXT = {
   en: {
+    cardEyebrow: "SSC 2027 · REVISION",
     cardTitle: "100 Days Plan – SSC 2027",
     dayLine: "Day {day} · {left} days to exam",
     beforeLine: "Starts 1 Dec · {left} days to exam",
@@ -174,6 +177,7 @@ export const TEXT = {
     marks: "{marks} marks",
   },
   te: {
+    cardEyebrow: "SSC 2027 · రివిజన్",
     cardTitle: "100 రోజుల ప్రణాళిక – SSC 2027",
     dayLine: "{day}వ రోజు · పరీక్షకు {left} రోజులు",
     beforeLine: "డిసెంబర్ 1న మొదలు · పరీక్షకు {left} రోజులు",
@@ -246,7 +250,16 @@ export const formatTime = (seconds) => {
   return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 };
 
-export const translator = (lang) => (key, vars) => {
-  const template = (TEXT[lang] || TEXT.en)[key] ?? TEXT.en[key] ?? key;
+// The level choice. A plan can bring its own in plan.json ("levels", e.g. MPC / BiPC) with their words in "text".
+export const DEFAULT_LEVELS = [
+  ["1", "rising", "risingBody"],
+  ["2", "shining", "shiningBody"],
+];
+export const levelsOf = (plan) => plan?.levels || DEFAULT_LEVELS;
+export const levelTitle = (plan, level) => (levelsOf(plan).find(([id]) => id === String(level)) || levelsOf(plan)[0])[1];
+
+// `own` is plan.json's "text" ({ en: {...}, te: {...} }): a plan's own words win over the SSC ones below.
+export const translator = (lang, own) => (key, vars) => {
+  const template = own?.[lang]?.[key] ?? own?.en?.[key] ?? (TEXT[lang] || TEXT.en)[key] ?? TEXT.en[key] ?? key;
   return vars ? template.replace(/\{(\w+)\}/g, (_, name) => vars[name] ?? "") : template;
 };

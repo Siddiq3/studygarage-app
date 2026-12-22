@@ -6,7 +6,14 @@ import { JOB_EXAMS } from "./jobsData";
 // Their maths, reasoning, English and general awareness topics are common to most recruitment exams.
 // The AP Police SI bank adds clocks, calendars and reasoning types (blood relations, directions, ranking,
 // seating, data sufficiency, symbols) that the other banks do not have, so every job gets them.
-const SOURCES = ["ssc-cgl", "ibps-po", "ssc-je", "ap-police-si"];
+const SOURCES = ["ssc-cgl", "ibps-po", "ssc-je", "ap-police-si", "ap-police-pc"];
+// A chapter is taken from the first bank that has it. A job's own banks go first, so AP Police students get
+// questions written for their exam (ap-police-pc is the Constable bank; until it is published it is skipped).
+const OWN_SOURCES = { "ap-police": ["ap-police-si", "ap-police-pc"] };
+const sourcesFor = (job) => {
+  const own = OWN_SOURCES[job?.id] || [];
+  return [...own, ...SOURCES.filter((examId) => !own.includes(examId))];
+};
 
 // Exams name the same subject differently. Engineering subjects are left out: they belong to one branch.
 const GROUPS = {
@@ -59,8 +66,9 @@ const fetchIndex = (examId) =>
 // Every common topic once, with the exam whose files hold its questions, then the job's state topics.
 export const loadCommonTopics = async (job) => {
   const states = stateSourcesFor(job);
+  const sources = sourcesFor(job);
   const [lists, stateLists] = await Promise.all([
-    Promise.all(SOURCES.map(fetchIndex)),
+    Promise.all(sources.map(fetchIndex)),
     Promise.all(states.map((source) => fetchIndex(source.examId))),
   ]);
   const seen = new Set();
@@ -75,7 +83,7 @@ export const loadCommonTopics = async (job) => {
       const id = `${group}|${topic.chapter}`;
       if (!group || seen.has(id)) continue;
       seen.add(id);
-      topics.push({ ...topic, group, examId: SOURCES[at] });
+      topics.push({ ...topic, group, examId: sources[at] });
     }
   });
   return topics;
@@ -84,7 +92,9 @@ export const loadCommonTopics = async (job) => {
 // Cached per state mix, since jobs in different states get different topics.
 const cache = {};
 const cacheKey = (job) =>
-  [...stateSourcesFor(job).map((source) => source.examId), isEngineeringJob(job) ? "engineering" : ""].filter(Boolean).join(",") || "none";
+  [...stateSourcesFor(job).map((source) => source.examId), isEngineeringJob(job) ? "engineering" : "", ...(OWN_SOURCES[job?.id] || [])]
+    .filter(Boolean)
+    .join(",") || "none";
 export function useCommonTopics(job) {
   const key = cacheKey(job);
   const [loaded, setLoaded] = useState(() => ({ key, topics: cache[key] || null }));

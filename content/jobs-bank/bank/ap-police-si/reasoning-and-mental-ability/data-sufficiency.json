@@ -366,5 +366,580 @@
    "reviewed_on": "2026-12-21",
    "note": "Passed the blind answer check and validate."
   }
+ },
+ {
+  "id": "APPSI-RMA-DSF-017",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: Did more parcels arrive on Tuesday than on Monday? Statement I: Tuesday had twice Monday's positive parcel count. Statement II: Together the two days accounted for 30 parcels.",
+  "correct_answer": "Statement I alone is sufficient",
+  "incorrect_answers": [
+   "Even I and II together are not sufficient",
+   "Statement II alone is sufficient",
+   "Statements I and II together are needed"
+  ],
+  "explanation": "Doubling a positive count gives a larger count. A total of 30 allows either day to have more.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-018",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: Which colour is on the top tile of a stack of red and blue tiles? Statement I: There are three red tiles and two blue tiles. Statement II: The tiles alternate in colour from top to bottom.",
+  "correct_answer": "Statements I and II together are needed",
+  "incorrect_answers": [
+   "Even I and II together are not sufficient",
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient"
+  ],
+  "explanation": "An alternating stack of five can start with either colour without the counts. Counts alone allow either top tile. Together they force red.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-019",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: How many pages of a 90-page register are blank? Each page is either blank or filled. Statement I: The filled pages form consecutive pairs with no page left over among them. Statement II: Exactly 18 pairs of pages are filled, with each filled page counted once.",
+  "correct_answer": "Statement II alone is sufficient",
+  "incorrect_answers": [
+   "Even I and II together are not sufficient",
+   "Statement I alone is sufficient",
+   "Statements I and II together are needed"
+  ],
+  "explanation": "Statement II alone gives 36 filled pages, leaving 54 blank.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-020",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: Is the water level in a tank higher at noon than at dawn? Statement I: Water was added once between dawn and noon. Statement II: Water was drawn out once between dawn and noon.",
+  "correct_answer": "Even I and II together are not sufficient",
+  "incorrect_answers": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Statements I and II together are needed"
+  ],
+  "explanation": "Even together the statements give no quantities. The tank could have gained or lost water.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-021",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: At what time did a rehearsal end? Statement I: It began at 14:10. Statement II: It lasted 45 minutes.",
+  "correct_answer": "Statements I and II together are needed",
+  "incorrect_answers": [
+   "Even I and II together are not sufficient",
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient"
+  ],
+  "explanation": "The start and duration together give 14:55. Neither fixes the end by itself.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-022",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: Is a parcel within a weight limit of 5 kg, including exactly 5 kg? Statement I: It weighs at most 4.8 kg. Statement II: Its weight, rounded to the nearest kilogram, is 5 kg.",
+  "correct_answer": "Statement I alone is sufficient",
+  "incorrect_answers": [
+   "Even I and II together are not sufficient",
+   "Statement II alone is sufficient",
+   "Statements I and II together are needed"
+  ],
+  "explanation": "The upper bound guarantees acceptance. Weights of 4.9 and 5.1 kg both round to 5 kg.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-023",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: Which team opened a debate, Amber or Jade? Each team gave one speech. Statement I: Jade used all its allotted speaking time. Statement II: Jade began speaking after Amber had finished.",
+  "correct_answer": "Statement II alone is sufficient",
+  "incorrect_answers": [
+   "Even I and II together are not sufficient",
+   "Statement I alone is sufficient",
+   "Statements I and II together are needed"
+  ],
+  "explanation": "Only the second statement fixes the order of the speeches.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-024",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: What is the largest of three distinct positive integer scores? Statement I: The middle score is 12. Statement II: The smallest score is 8.",
+  "correct_answer": "Even I and II together are not sufficient",
+  "incorrect_answers": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Statements I and II together are needed"
+  ],
+  "explanation": "Both 8, 12, 13 and 8, 12, 20 satisfy the statements.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-025",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: How many bicycles and tricycles are in a shed altogether? Each has its usual number of wheels. Statement I: There are four tricycles. Statement II: There are 26 wheels on these vehicles altogether.",
+  "correct_answer": "Statements I and II together are needed",
+  "incorrect_answers": [
+   "Even I and II together are not sufficient",
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient"
+  ],
+  "explanation": "Four tricycles account for 12 wheels. The remaining 14 wheels belong to seven bicycles, giving 11 vehicles.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-026",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: Was the shop open at 16:00 on Friday? Statement I: Its Friday opening time was 09:00. Statement II: It stayed open continuously from 15:30 to 16:30 on Friday.",
+  "correct_answer": "Statement II alone is sufficient",
+  "incorrect_answers": [
+   "Even I and II together are not sufficient",
+   "Statement I alone is sufficient",
+   "Statements I and II together are needed"
+  ],
+  "explanation": "The stated interval includes 16:00. An opening time alone does not establish the closing time.",
+  "difficulty": "easy",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-027",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: How many people in a group speak both Telugu and Hindi? Statement I: Exactly 18 speak Telugu and 14 speak Hindi. Statement II: Exactly 25 speak at least one of the two languages.",
+  "correct_answer": "Statements I and II together are needed",
+  "incorrect_answers": [
+   "Even I and II together are not sufficient",
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient"
+  ],
+  "explanation": "Adding the two language counts double-counts the overlap. The overlap is 18 + 14 − 25 = 7.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-028",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: Is the product of two positive integers divisible by 6? Statement I: One integer is even and the other is divisible by 3. Statement II: Their sum is divisible by 6.",
+  "correct_answer": "Statement I alone is sufficient",
+  "incorrect_answers": [
+   "Even I and II together are not sufficient",
+   "Statement II alone is sufficient",
+   "Statements I and II together are needed"
+  ],
+  "explanation": "I supplies both factors. Under II, the pairs (1, 5) and (6, 6) give different answers.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-029",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: What was the average number of tickets sold per day over five days? Statement I: The first two days averaged 24 tickets. Statement II: The last two days averaged 36 tickets.",
+  "correct_answer": "Even I and II together are not sufficient",
+  "incorrect_answers": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Statements I and II together are needed"
+  ],
+  "explanation": "The middle day's sales are missing even when both averages are known.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-030",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: A jar holds only red and white counters. How many red counters were in it before any were removed? Statement I: Initially red and white counts were in the ratio 3:2. Statement II: Removing six red counters made the counts equal.",
+  "correct_answer": "Statements I and II together are needed",
+  "incorrect_answers": [
+   "Even I and II together are not sufficient",
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient"
+  ],
+  "explanation": "The original excess was one ratio unit, equal to six counters. Red accounted for three units, or 18 counters.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-031",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: Will a positive integer leave remainder 1 when divided by 4? Statement I: It is odd. Statement II: It is five more than a multiple of eight.",
+  "correct_answer": "Statement II alone is sufficient",
+  "incorrect_answers": [
+   "Even I and II together are not sufficient",
+   "Statement I alone is sufficient",
+   "Statements I and II together are needed"
+  ],
+  "explanation": "Five more than a multiple of eight leaves remainder 1 modulo 4. Odd numbers can leave 1 or 3.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-032",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: If a sealed envelope is picked uniformly from a box, is the probability of picking a stamped one exactly one half? Statement I: The stamped and unstamped counts are equal and positive. Statement II: There are 18 envelopes and at least one is stamped.",
+  "correct_answer": "Statement I alone is sufficient",
+  "incorrect_answers": [
+   "Even I and II together are not sufficient",
+   "Statement II alone is sufficient",
+   "Statements I and II together are needed"
+  ],
+  "explanation": "Equal counts give probability one half. A total of 18 permits several stamped counts.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-033",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: Which team, East or West, averaged more points per match? Statement I: East scored 90 points in total and West scored 80. Statement II: East played exactly twice as many matches as West.",
+  "correct_answer": "Statements I and II together are needed",
+  "incorrect_answers": [
+   "Even I and II together are not sufficient",
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient"
+  ],
+  "explanation": "For every West match, East played two. Comparing 90/2 with 80 shows West had the higher average.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-034",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: Did a rectangular photograph become larger in area after resizing? Statement I: Its width increased by 25%. Statement II: Its height decreased by less than 30% but more than 10%.",
+  "correct_answer": "Even I and II together are not sufficient",
+  "incorrect_answers": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Statements I and II together are needed"
+  ],
+  "explanation": "A 15% height decrease increases area, while a 25% decrease reduces it, even with the same width increase.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-035",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: At a meeting, each attendee shook hands once with every other attendee. How many handshakes occurred? Statement I: There were two more visitors than hosts. Statement II: There were five hosts, and every attendee was either a host or a visitor, never both.",
+  "correct_answer": "Statements I and II together are needed",
+  "incorrect_answers": [
+   "Even I and II together are not sufficient",
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient"
+  ],
+  "explanation": "Together there are 5 hosts and 7 visitors. The 12 attendees form 12 × 11 / 2 = 66 pairs.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-036",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: A bus repeats a fixed sequence of stops. Will its 31st stop be the same as its first? Statement I: The sequence repeats every six stops. Statement II: There are at least four distinct stops.",
+  "correct_answer": "Statement I alone is sufficient",
+  "incorrect_answers": [
+   "Even I and II together are not sufficient",
+   "Statement II alone is sufficient",
+   "Statements I and II together are needed"
+  ],
+  "explanation": "The 30-stop gap is five complete six-stop cycles. The number of distinct stops alone gives no period.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-037",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: Is every file in a nonempty cabinet signed? Statement I: All audited files in the cabinet are signed. Statement II: There are 14 files in the cabinet and 14 distinct files in it have signatures.",
+  "correct_answer": "Statement II alone is sufficient",
+  "incorrect_answers": [
+   "Even I and II together are not sufficient",
+   "Statement I alone is sufficient",
+   "Statements I and II together are needed"
+  ],
+  "explanation": "The signed count covers the whole cabinet. The audited files alone might be only a subset.",
+  "difficulty": "medium",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-038",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: A delivery contains between 1 and 20 identical cartons. How many are there? Statement I: Packing them in rows of six leaves two cartons. Statement II: Packing them in rows of five leaves three cartons.",
+  "correct_answer": "Statements I and II together are needed",
+  "incorrect_answers": [
+   "Even I and II together are not sufficient",
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient"
+  ],
+  "explanation": "I permits 2, 8, 14 or 20. II permits 3, 8, 13 or 18. Only 8 appears in both lists.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-039",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: What is the median of five distinct positive integer bids? Statement I: Their mean is 10. Statement II: The lowest bid is 6 and the highest is 14.",
+  "correct_answer": "Even I and II together are not sufficient",
+  "incorrect_answers": [
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient",
+   "Statements I and II together are needed"
+  ],
+  "explanation": "The bids (6, 7, 10, 13, 14) and (6, 8, 9, 13, 14) both sum to 50 but have different medians.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-040",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: A machine prints one label at each regular tick. How many labels does it print strictly after 09:00 and strictly before 09:10? Statement I: Ticks are exactly two minutes apart. Statement II: There is a tick at 09:04.",
+  "correct_answer": "Statements I and II together are needed",
+  "incorrect_answers": [
+   "Even I and II together are not sufficient",
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient"
+  ],
+  "explanation": "Together the interior ticks are at minutes 2, 4, 6 and 8. With a different phase there could be five.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
+ },
+ {
+  "id": "APPSI-RMA-DSF-042",
+  "name": "Reasoning and Mental Ability",
+  "subject": "Reasoning and Mental Ability",
+  "chapter": "Data sufficiency",
+  "question": "Decide whether the statements give enough information to answer the question. Question: A shop packs all its identical notebooks into bundles of one fixed size without leftovers. How many notebooks are in a bundle? Statement I: The same bundle size works for lots of 54 and 90 notebooks. Statement II: The bundle size is an even integer greater than 10 but less than 20.",
+  "correct_answer": "Statements I and II together are needed",
+  "incorrect_answers": [
+   "Even I and II together are not sufficient",
+   "Statement I alone is sufficient",
+   "Statement II alone is sufficient"
+  ],
+  "explanation": "The common divisors of 54 and 90 divide 18. Of the candidates 12, 14, 16 and 18, only 18 qualifies.",
+  "difficulty": "hard",
+  "syllabus_ref": "AP SLPRB SI notification 2026 (Rc.No.81/SLPRB/Rect.1/2026), Annexure II, Preliminary Paper I, Test of Reasoning/Mental Ability",
+  "origin": "original, AI-drafted practice question",
+  "verification": {
+   "status": "approved",
+   "reviewed_by": "Claude",
+   "reviewed_on": "2026-12-22",
+   "note": "Solved independently by Claude; answer and explanation checked"
+  }
  }
 ]

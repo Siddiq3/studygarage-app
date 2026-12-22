@@ -9,7 +9,7 @@ import { JOB_CATEGORIES, jobsForState } from "./jobsCatalog";
 import { goalProgress, isProfileOutdated, JOB_EXAMS, PRACTICE_ENABLED } from "./jobsData";
 import { FollowedCountdowns } from "./ExamCountdown";
 import { GoalCard } from "./JobsHomeScreen";
-import useDayPlans, { findDayPlan } from "./dayPlan";
+import useDayPlans, { findDayPlans } from "./dayPlan";
 import usePrepPlans, { findPrepPlan } from "./prepStart";
 import { openJob, useTargetJob } from "./TargetJob";
 import useJobStore from "./useJobStore";
@@ -24,7 +24,7 @@ export function CollegeHero({ navigation, stateBoard, classValue }) {
   const { plans } = usePrepPlans();
   const hasPlan = Boolean(job && findPrepPlan(plans, job.id));
   const { plans: dayPlans } = useDayPlans();
-  const dayPlan = job ? findDayPlan(dayPlans, job.id) : null;
+  const jobPlans = job ? findDayPlans(dayPlans, job.id) : [];
   const examGoal = target.exam ? goals[target.exam.id] : null;
   const progress = job && target.exam && examGoal ? goalProgress(target.exam, examGoal, profile) : null;
   // Every target job can practise: on its exam page when it has a verified one, otherwise on the common topics.
@@ -91,7 +91,7 @@ export function CollegeHero({ navigation, stateBoard, classValue }) {
         <Text className="text-[16px] font-sg-bold text-[#14342A]">{t(action)}</Text>
         <Ionicons name="arrow-forward" size={18} color="#14342A" style={{ marginLeft: 8 }} />
       </Pressable>
-      {dayPlan ? smallButton(dayPlan.short, "calendar", () => navigation.navigate("DayPlanScreen", { jobId: job.id, stateBoard })) : null}
+      {jobPlans.map((plan) => smallButton(plan.short, "calendar", () => navigation.navigate("DayPlanScreen", { jobId: job.id, planId: plan.id, stateBoard })))}
       {canPractise
         ? smallButton("Practice quiz and earn coins", "flash", practise)
         : null}

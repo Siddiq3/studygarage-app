@@ -99,7 +99,10 @@ export const readPlans = (data) => {
 // Wraps the app's translator: a plan's own translation wins, then the app's dictionary, then English.
 export const planTranslator = (plan, lang, t) => (text, vars) => t(plan?.i18n?.[lang]?.[text] ?? text, vars);
 
-export const findDayPlan = (plans, jobId) => (plans || []).find((plan) => plan.jobId === jobId);
+// A job can have several plans (AP Police: SI and Constable). Without a planId, the first one is used.
+export const findDayPlans = (plans, jobId) => (plans || []).filter((plan) => plan.jobId === jobId);
+export const findDayPlan = (plans, jobId, planId) =>
+  findDayPlans(plans, jobId).find((plan) => !planId || plan.id === planId) || findDayPlans(plans, jobId)[0];
 
 export const slotOf = (plan, task) => plan.slots.find((slot) => slot.id === task.slot);
 export const taskMinutes = (plan, task) => task.minutes ?? slotOf(plan, task)?.minutes ?? 0;

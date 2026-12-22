@@ -1,7 +1,9 @@
 import React, { useEffect, useState } from 'react';
 import { differenceInMilliseconds } from 'date-fns';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { View } from 'react-native';
 import LegacyHubLayout from './src/features/hubs/LegacyHubLayout';
+import Ssc100Card from './src/features/ssc100/Ssc100Card';
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
@@ -109,7 +111,9 @@ const Apinter = ({ navigation }) => {
   const remainingLabel = 'Or Try After 24 hours Remaining Time:' + ' ' + formatRemainingTime(remainingTime);
 
   return (
-    <LegacyHubLayout
+    <View className="w-full">
+      <Ssc100Card navigation={navigation} kind="inter27" />
+      <LegacyHubLayout
       title="AP Inter"
       subtitle="Select year-wise resources and practice daily quiz"
       buttons={buttons}
@@ -122,6 +126,7 @@ const Apinter = ({ navigation }) => {
       remainingTime={remainingLabel}
       showQuizLoader={isLoading}
     />
+    </View>
   );
 };
 

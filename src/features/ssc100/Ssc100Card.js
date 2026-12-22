@@ -4,24 +4,26 @@ import AsyncStorage from "@react-native-async-storage/async-storage";
 import { useFocusEffect } from "@react-navigation/native";
 import useCareerLanguage from "../career/careerI18n";
 import { daysBetween, dayStatus, streakOn, translator } from "./ssc100Plan";
-import { loadLevel, loadPlan, loadProgress } from "./ssc100Store";
+import { storeFor } from "./ssc100Store";
 import { toLocalDateKey } from "../../utils/dateKey";
 
 const boy = require("../../../assets/boy.png");
 const girl = require("../../../assets/girl.png");
 const avatarSource = (avatar) => (/^(https?:|file:|content:|data:image)/.test(avatar || "") ? { uri: avatar } : avatar === "girl" ? girl : boy);
 
-// Entry card on the AP 10th home: "Day 9 · 96 days to exam", the streak, and the way into today's plan.
-export default function Ssc100Card({ navigation }) {
+// Entry card on the AP 10th home (kind "ssc100") and the AP Inter home (kind "inter27"): "Day 9 · 96 days to
+// exam", the streak, and the way into today's plan.
+export default function Ssc100Card({ navigation, kind = "ssc100" }) {
   const { lang } = useCareerLanguage("Andhra Pradesh");
-  const t = translator(lang === "te" ? "te" : "en");
   const [state, setState] = useState(null);
+  const t = translator(lang === "te" ? "te" : "en", state?.plan?.text);
   const [avatar, setAvatar] = useState(null);
 
   // Re-read on focus so the streak is fresh after finishing a day.
   useFocusEffect(
     useCallback(() => {
       let active = true;
+      const { loadPlan, loadLevel, loadProgress } = storeFor(kind);
       Promise.all([loadPlan(), loadLevel(), loadProgress(), AsyncStorage.getItem("avatar")])
         .then(([plan, level, progress, storedAvatar]) => {
           if (!active) return;
@@ -33,9 +35,11 @@ export default function Ssc100Card({ navigation }) {
       return () => {
         active = false;
       };
-    }, [])
+    }, [kind])
   );
 
+  // The SSC words are built in; another plan's come with its file, so its card waits for the file.
+  if (!state && kind !== "ssc100") return null;
   const status = state?.status;
   const line = !status
     ? ""
@@ -49,13 +53,13 @@ export default function Ssc100Card({ navigation }) {
 
   return (
     <Pressable
-      onPress={() => navigation.navigate("Ssc100DayScreen")}
+      onPress={() => navigation.navigate("Ssc100DayScreen", { kind })}
       accessibilityRole="button"
       className="mb-4 rounded-[22px] bg-sg-board p-5 active:opacity-90"
     >
       <View className="flex-row items-center">
         <View className="flex-1 pr-3">
-          <Text className="text-[13px] font-sg-bold tracking-[1px] text-[#F2B632]">SSC 2027 · REVISION</Text>
+          <Text className="text-[13px] font-sg-bold tracking-[1px] text-[#F2B632]">{t("cardEyebrow")}</Text>
           <Text className="mt-1 text-[22px] leading-[28px] font-sg-display text-[#F4EFE2]">{t("cardTitle")}</Text>
           {line ? <Text className="mt-1 text-[15px] leading-[21px] font-sg-semibold text-[#B5C6BB]">{line}</Text> : null}
         </View>

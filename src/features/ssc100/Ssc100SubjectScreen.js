@@ -8,7 +8,7 @@ import { CareerPage } from "../career/careerUi";
 import useCareerLanguage from "../career/careerI18n";
 import { toLocalDateKey } from "../../utils/dateKey";
 import { PROBLEM_TEXT, REVISE_SECONDS, formatDate, formatTime, questionsForTopic, subjectState, topicKey, topicsFor, translator } from "./ssc100Plan";
-import { finishSubject, loadBank, loadLevel, loadPlan, loadProgress, saveSubject } from "./ssc100Store";
+import { storeFor } from "./ssc100Store";
 
 // Study time counts only while this page is open, the app is in front and the student has touched or
 // scrolled in the last IDLE_MS: leaving the phone on the page does not count.
@@ -88,10 +88,10 @@ function QuestionCard({ item, number, t, lang, practised, canTick, onTick }) {
 
 // One subject of one day: revise, practise each question, finish. Opened from the day page.
 export default function Ssc100SubjectScreen({ route }) {
-  const { date, index } = route.params;
+  const { date, index, kind = "ssc100" } = route.params;
+  const { finishSubject, loadBank, loadLevel, loadPlan, loadProgress, saveSubject } = storeFor(kind);
   const { lang: appLang } = useCareerLanguage("Andhra Pradesh");
   const lang = appLang === "te" ? "te" : "en";
-  const t = useMemo(() => translator(lang), [lang]);
   const today = toLocalDateKey();
   const focused = useIsFocused();
   const [plan, setPlan] = useState(null);
@@ -104,6 +104,7 @@ export default function Ssc100SubjectScreen({ route }) {
   const appActive = useRef(AppState.currentState === "active");
   const secondsRef = useRef(0);
   secondsRef.current = seconds;
+  const t = useMemo(() => translator(lang, plan?.text), [lang, plan]);
 
   const topics = plan && level ? topicsFor(plan.days.find((d) => d.date === date), level) : [];
   const topic = topics[index] || null;
@@ -131,7 +132,7 @@ export default function Ssc100SubjectScreen({ route }) {
     return () => {
       active = false;
     };
-  }, [date, index]);
+  }, [date, index, kind]);
 
   useEffect(() => {
     const sub = AppState.addEventListener("change", (next) => {
@@ -157,7 +158,7 @@ export default function Ssc100SubjectScreen({ route }) {
       clearInterval(timer);
       saveSubject(date, key, { seconds: secondsRef.current });
     };
-  }, [counting, date, key]);
+  }, [counting, date, key, saveSubject]);
 
   const patch = useCallback(
     (change) => {
@@ -166,7 +167,7 @@ export default function Ssc100SubjectScreen({ route }) {
       setSubject((s) => ({ ...s, ...change }));
       saveSubject(date, key, { ...change, seconds: secondsRef.current });
     },
-    [date, key]
+    [date, key, saveSubject]
   );
 
   const finish = async () => {

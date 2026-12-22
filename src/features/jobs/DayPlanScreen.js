@@ -7,7 +7,7 @@ import useCareerLanguage from "../career/careerI18n";
 import { CareerPage, GoodToKnow } from "../career/careerUi";
 import { toLocalDateKey } from "../../utils/dateKey";
 import { goalIdForJob, startCommonQuiz, useCommonTopics } from "./commonPractice";
-import useDayPlans, { findDayPlan, useDayPlanProgress } from "./dayPlan";
+import useDayPlans, { findDayPlan, findDayPlans, useDayPlanProgress } from "./dayPlan";
 import {
   dateOfDay,
   dayMinutes,
@@ -82,23 +82,25 @@ function SmallButton({ label, icon, onPress, filled }) {
 export function DayPlanButton({ jobId, stateBoard, navigation, t: appT }) {
   const { plans } = useDayPlans();
   const { lang } = useCareerLanguage(stateBoard);
-  const plan = findDayPlan(plans, jobId);
-  if (!plan) return null;
-  const t = planTranslator(plan, lang, appT);
-  return (
-    <Pressable
-      onPress={() => navigation.navigate("DayPlanScreen", { jobId, stateBoard })}
-      accessibilityRole="button"
-      className="mb-5 min-h-[56px] flex-row items-center rounded-[16px] bg-[#0F6E78] px-4 active:opacity-90"
-    >
-      <Ionicons name="calendar" size={22} color={GOLD} />
-      <View className="mx-3 flex-1">
-        <Text className="text-[16px] font-sg-bold text-[#F4EFE2]">{t(plan.short)}</Text>
-        <Text className="text-[13px] leading-[19px] font-sg-medium text-[#D3E8EA]">{t("What to study each day, with ticks")}</Text>
-      </View>
-      <Ionicons name="chevron-forward" size={20} color="#F4EFE2" />
-    </Pressable>
-  );
+  // One button per plan: AP Police has an SI plan and a Constable plan.
+  return findDayPlans(plans, jobId).map((plan) => {
+    const t = planTranslator(plan, lang, appT);
+    return (
+      <Pressable
+        key={plan.id}
+        onPress={() => navigation.navigate("DayPlanScreen", { jobId, planId: plan.id, stateBoard })}
+        accessibilityRole="button"
+        className="mb-5 min-h-[56px] flex-row items-center rounded-[16px] bg-[#0F6E78] px-4 active:opacity-90"
+      >
+        <Ionicons name="calendar" size={22} color={GOLD} />
+        <View className="mx-3 flex-1">
+          <Text className="text-[16px] font-sg-bold text-[#F4EFE2]">{t(plan.short)}</Text>
+          <Text className="text-[13px] leading-[19px] font-sg-medium text-[#D3E8EA]">{t("What to study each day, with ticks")}</Text>
+        </View>
+        <Ionicons name="chevron-forward" size={20} color="#F4EFE2" />
+      </Pressable>
+    );
+  });
 }
 
 function TaskRow({ plan, task, ticked, onToggle, onPractise, onPractice, t }) {
@@ -217,10 +219,10 @@ function StartCard({ plan, today, onStart, t }) {
 }
 
 export default function DayPlanScreen({ navigation, route }) {
-  const { jobId, stateBoard } = route?.params || {};
+  const { jobId, planId, stateBoard } = route?.params || {};
   const { lang, t: appT } = useCareerLanguage(stateBoard);
   const { status, plans, checked } = useDayPlans();
-  const plan = findDayPlan(plans, jobId);
+  const plan = findDayPlan(plans, jobId, planId);
   // Plan text comes in the plan's own translation when it has one; the screen's labels come from te.json.
   const t = planTranslator(plan, lang, appT);
   const { ready, progress, setStart, toggleTask, toggleWholeDay } = useDayPlanProgress(plan?.id);

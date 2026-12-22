@@ -6,7 +6,7 @@ import { CareerPage } from "../career/careerUi";
 import useCareerLanguage from "../career/careerI18n";
 import { toLocalDateKey } from "../../utils/dateKey";
 import { dayNumberOf, formatDate, isTaskDay, translator } from "./ssc100Plan";
-import { loadLevel, loadPlan, loadProgress } from "./ssc100Store";
+import { storeFor } from "./ssc100Store";
 
 // Study days stay plain so the special days stand out.
 const COLORS = { fa3: "#8C2F4B", selfStudy: "#2B6A8F", preFinal: "#C4551A", grandTest: "#9A6400", holiday: "#B5C6BB" };
@@ -14,23 +14,25 @@ const WEEK = { en: ["S", "M", "T", "W", "T", "F", "S"], te: ["ఆ", "సో", "�
 const MONTHS = { en: ["December 2026", "January 2027", "February 2027", "March 2027"], te: ["డిసెంబర్ 2026", "జనవరి 2027", "ఫిబ్రవరి 2027", "మార్చి 2027"] };
 
 // All plan days as month grids. Every day opens, past days included.
-export default function Ssc100CalendarScreen({ navigation }) {
+export default function Ssc100CalendarScreen({ navigation, route }) {
+  const kind = route?.params?.kind || "ssc100";
   const { lang: appLang } = useCareerLanguage("Andhra Pradesh");
   const lang = appLang === "te" ? "te" : "en";
-  const t = translator(lang);
   const [data, setData] = useState(null);
+  const t = translator(lang, data?.plan?.text);
   const today = toLocalDateKey();
 
   useFocusEffect(
     useCallback(() => {
       let active = true;
+      const { loadPlan, loadLevel, loadProgress } = storeFor(kind);
       Promise.all([loadPlan(), loadLevel(), loadProgress()])
         .then(([plan, level, progress]) => active && setData({ plan, level, progress }))
         .catch(() => {});
       return () => {
         active = false;
       };
-    }, [])
+    }, [kind])
   );
 
   // Days grouped by month, each month padded to start on its weekday.
@@ -52,7 +54,7 @@ export default function Ssc100CalendarScreen({ navigation }) {
     <CareerPage>
       <ScreenHeader tone="board" icon="calendar" title={t("calendar")} eyebrow={t("cardTitle")} />
       <View className="mb-4 flex-row flex-wrap">
-        {["fa3", "selfStudy", "preFinal", "grandTest", "holiday"].map((type) => (
+        {["fa3", "selfStudy", "preFinal", "grandTest", "holiday"].filter((type) => data?.plan.days.some((d) => d.type === type)).map((type) => (
           <View key={type} className="mb-1.5 mr-3 flex-row items-center">
             <View className="mr-1.5 h-3.5 w-3.5 rounded-[4px]" style={{ backgroundColor: COLORS[type] }} />
             <Text className="text-[13px] font-sg-semibold text-sg-text">{t(type)}</Text>
@@ -80,7 +82,7 @@ export default function Ssc100CalendarScreen({ navigation }) {
               return (
                 <View key={day.date} className="w-[14.28%] p-0.5">
                   <Pressable
-                    onPress={() => navigation.push("Ssc100DayScreen", { date: day.date })}
+                    onPress={() => navigation.push("Ssc100DayScreen", { date: day.date, kind })}
                     accessibilityRole="button"
                     accessibilityLabel={`${formatDate(day.date, lang)}, ${t(day.type)}${done ? ", ✓" : ""}`}
                     className={`h-12 items-center justify-center rounded-[10px] ${isToday ? "border-2 border-[#14342A]" : ""}`}

@@ -208,7 +208,7 @@ const SecondPage = ({ route, navigation }) => {
   const userName = routeParams?.userName || "Student";
   const stateBoard = routeParams?.stateBoard || "Andhra Pradesh";
   const classValue = routeParams?.classValue || "10thClass";
-  const isCollege = classValue === "Degree" || classValue === "BTech";
+  const isCollege = classValue === "Degree" || classValue === "BTech" || classValue === "Jobs";
   const avatar = routeParams?.avatar || "boy";
   const walletPulseOnce = routeParams?.walletPulseOnce === true;
   const { playSound } = useAppSound();
@@ -1288,7 +1288,7 @@ const SecondPage = ({ route, navigation }) => {
                   numberOfLines={1}
                   className="text-[13px] font-sg-medium text-[#B5C6BB]"
                 >
-                  {stateBoard} · {classValue === "BTech" ? "B.Tech" : classValue.replace("Class", " class")}
+                  {stateBoard} · {classValue === "BTech" ? "B.Tech" : classValue === "Jobs" ? "Job preparation" : classValue.replace("Class", " class")}
                 </Text>
               </View>
 
@@ -1479,6 +1479,27 @@ const SecondPage = ({ route, navigation }) => {
                     {classValue === "Inter"
                       ? "See what you can become with your Inter group"
                       : "Confused after 10th? Find what suits you"}
+                  </Text>
+                </View>
+                <Ionicons name="arrow-forward" size={20} color="#F4EFE2" />
+              </PressableScale>
+            ) : null}
+
+            {classValue === "Inter" ? (
+              <PressableScale
+                onPress={() => navigation.navigate("JobsHomeScreen", { stateBoard, classValue })}
+                activeScale={0.98}
+                containerClassName="mb-5"
+                className="min-h-[92px] flex-row items-center overflow-hidden rounded-[18px] p-4"
+                style={{ backgroundColor: "#14342A" }}
+              >
+                <Ionicons name="shield-checkmark" size={36} color="#F2B632" />
+                <View className="ml-3 flex-1">
+                  <Text className="text-[20px] leading-[25px] font-sg-display text-[#F4EFE2]">
+                    Job preparation
+                  </Text>
+                  <Text className="mt-0.5 text-[13px] leading-[18px] font-sg-medium text-[#B5C6BB]">
+                    Police Constable, SI and more: day plans, past papers and quizzes
                   </Text>
                 </View>
                 <Ionicons name="arrow-forward" size={20} color="#F4EFE2" />

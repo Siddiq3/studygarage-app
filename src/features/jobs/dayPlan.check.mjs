@@ -3,6 +3,8 @@
 import assert from "assert";
 import { readFileSync } from "fs";
 import {
+  findDayPlan,
+  findDayPlans,
   addDays,
   dayMinutes,
   dayOnDate,
@@ -124,5 +126,14 @@ if (file) {
     }
     console.log(`${p.id}: ${p.days.length} days, study days ${Math.min(...daily)} to ${Math.max(...daily)} minutes`);
   }
+}
+// Several plans per job: the planId picks one, and a stale or missing planId falls back to the first.
+{
+  const two = [{ id: "si", jobId: "ap-police" }, { id: "pc", jobId: "ap-police" }, { id: "x", jobId: "other" }];
+  assert.deepEqual(findDayPlans(two, "ap-police").map((p) => p.id), ["si", "pc"]);
+  assert.equal(findDayPlan(two, "ap-police", "pc").id, "pc");
+  assert.equal(findDayPlan(two, "ap-police").id, "si");
+  assert.equal(findDayPlan(two, "ap-police", "gone").id, "si");
+  assert.equal(findDayPlan(two, "none"), undefined);
 }
 console.log("ok");
