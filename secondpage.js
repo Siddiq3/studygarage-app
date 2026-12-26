@@ -352,6 +352,12 @@ const SecondPage = ({ route, navigation }) => {
 
   const lookupKey = `${stateBoard}-${classValue}`;
   const ComponentToRender = componentLookup[lookupKey];
+  // Learn opens the day plan where a home has one; the others scroll to their modules.
+  const learnPlanMap = {
+    "Andhra Pradesh-10thClass": "ssc100",
+    "Andhra Pradesh-Inter": "inter27",
+  };
+
   const libraryRouteMap = {
     "Andhra Pradesh-10thClass": "Textbook",
     "Andhra Pradesh-6thClass": "6thclass tb",
@@ -1155,6 +1161,11 @@ const SecondPage = ({ route, navigation }) => {
       return;
     }
     if (key === "learn") {
+      if (learnPlanMap[lookupKey]) {
+        setActiveDock("home");
+        navigation.navigate("Ssc100DayScreen", { kind: learnPlanMap[lookupKey] });
+        return;
+      }
       scrollToMainModule();
       return;
     }
