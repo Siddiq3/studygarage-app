@@ -1,5 +1,6 @@
-import React, { useCallback } from "react";
-import { Text, View } from "react-native";
+import React, { useCallback, useEffect, useRef, useState } from "react";
+import { Animated, Pressable, Text, View } from "react-native";
+import { LinearGradient } from "expo-linear-gradient";
 import Ionicons from "@expo/vector-icons/Ionicons";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import BannerAdComponent from "../../../BannerAd";
@@ -25,16 +26,86 @@ export function useCareerInterstitial() {
   }, [showAd]);
 }
 
+// While a page has more below, the list fades out at its bottom edge and a bouncing chevron sits
+// above the banner, so a list that happens to end on a card edge does not look finished. Tapping the
+// chevron scrolls on; both go away at the end.
+function MoreBelow({ bg, onPress }) {
+  const bounce = useRef(new Animated.Value(0)).current;
+  useEffect(() => {
+    const loop = Animated.loop(
+      Animated.sequence([
+        Animated.timing(bounce, { toValue: 1, duration: 500, useNativeDriver: true }),
+        Animated.timing(bounce, { toValue: 0, duration: 500, useNativeDriver: true }),
+      ])
+    );
+    loop.start();
+    return () => loop.stop();
+  }, [bounce]);
+  return (
+    <View pointerEvents="box-none" style={{ position: "absolute", left: 0, right: 0, bottom: 0, alignItems: "center" }}>
+      <LinearGradient pointerEvents="none" colors={[`${bg}00`, bg]} style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: 64 }} />
+      <Animated.View style={{ marginBottom: 8, transform: [{ translateY: bounce.interpolate({ inputRange: [0, 1], outputRange: [0, 4] }) }] }}>
+        <Pressable
+          onPress={onPress}
+          hitSlop={10}
+          accessibilityRole="button"
+          accessibilityLabel="Scroll down for more"
+          className="h-10 w-10 items-center justify-center rounded-full bg-[#F2B632]"
+          style={{ elevation: 3 }}
+        >
+          <Ionicons name="chevron-down" size={22} color="#14342A" />
+        </Pressable>
+      </Animated.View>
+    </View>
+  );
+}
+
 // Every career page: scrolling content with the banner fixed below it.
 export function CareerPage({ variant = "home", contentClassName = "px-4 pb-6", children }) {
   const insets = useSafeAreaInsets();
   const isBoard = variant === "board";
+  const bg = isBoard ? "#14342A" : "#F6F1E7";
+  const scrollRef = useRef(null);
+  const size = useRef({ view: 0, content: 0, y: 0 });
+  const [more, setMore] = useState(false);
+  const check = () => {
+    const { view, content, y } = size.current;
+    setMore(view > 0 && content - view - y > 40);
+  };
 
   return (
-    <View className="flex-1" style={{ backgroundColor: isBoard ? "#14342A" : "#F6F1E7" }}>
-      <ScreenLayoutContainer variant={variant} contentClassName={contentClassName} scroll>
-        {children}
-      </ScreenLayoutContainer>
+    <View className="flex-1" style={{ backgroundColor: bg }}>
+      <View className="flex-1">
+        <ScreenLayoutContainer
+          variant={variant}
+          contentClassName={contentClassName}
+          scroll
+          scrollViewProps={{
+            ref: scrollRef,
+            scrollEventThrottle: 32,
+            onLayout: (e) => {
+              size.current.view = e.nativeEvent.layout.height;
+              check();
+            },
+            onContentSizeChange: (_w, h) => {
+              size.current.content = h;
+              check();
+            },
+            onScroll: (e) => {
+              size.current.y = e.nativeEvent.contentOffset.y;
+              check();
+            },
+          }}
+        >
+          {children}
+        </ScreenLayoutContainer>
+        {more ? (
+          <MoreBelow
+            bg={bg}
+            onPress={() => scrollRef.current?.scrollTo({ y: size.current.y + size.current.view * 0.7, animated: true })}
+          />
+        ) : null}
+      </View>
       <View
         className={`items-center border-t pt-1.5 ${isBoard ? "border-[#F4EFE2]/16" : "border-sg-border"}`}
         style={{ paddingBottom: Math.max(insets.bottom, 6) }}
