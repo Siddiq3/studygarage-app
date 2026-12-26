@@ -9,11 +9,19 @@ import { tameCaps } from "../hubs/LegacyHubLayout";
 import { GoalChooser } from "./GoalPicker";
 import useSsc27Prefs from "./useSsc27Prefs";
 
+const Chip = ({ s }) => (
+  <View className="h-10 w-10 items-center justify-center rounded-[12px]" style={{ backgroundColor: s.color }}>
+    <Ionicons name={s.icon} size={20} color="#F4EFE2" />
+  </View>
+);
+
 // On the AP 10th home, under the 100 Days Plan card: the goal, then every subject one tap away.
 export default function Ssc27Home({ navigation }) {
   const { lang } = useCareerLanguage("Andhra Pradesh");
   const t = textFor(lang);
   const name = (s) => (lang === "te" ? s.te : s.en);
+  const other = (s) => (lang === "te" ? s.en : s.te); // the name in the other language, smaller
+  const open = (s) => navigation.navigate("Ssc27Subject", { subject: s.key });
   const { goal, setGoal } = useSsc27Prefs();
 
   return (
@@ -22,20 +30,37 @@ export default function Ssc27Home({ navigation }) {
       <Text className="mb-3 mt-0.5 text-[14px] leading-[20px] font-sg-medium text-sg-muted">{t("hubSub")}</Text>
       <GoalChooser goal={goal} onChange={setGoal} t={t} />
 
-      <View className="mt-3 flex-row flex-wrap justify-between">
-        {SUBJECTS.map((s, i) => (
+      {/* Languages in one row of three, the four main subjects two by two: the grouping is real and no
+          tile is left alone. Each subject keeps one colour so it is found without reading. */}
+      <View className="mt-3 flex-row justify-between">
+        {SUBJECTS.filter((s) => s.lang).map((s) => (
           <Pressable
             key={s.key}
-            onPress={() => navigation.navigate("Ssc27Subject", { subject: s.key })}
+            onPress={() => open(s)}
             accessibilityRole="button"
-            className={`mb-2.5 min-h-[60px] ${i === SUBJECTS.length - 1 && SUBJECTS.length % 2 ? "w-full" : "w-[48.5%]"} flex-row items-center rounded-[14px] border border-sg-border bg-sg-surface px-3 active:opacity-80`}
+            accessibilityLabel={`${s.en}, ${s.te}`}
+            className="mb-2.5 min-h-[104px] w-[31.8%] items-center justify-center rounded-[16px] border border-sg-border bg-sg-surface px-1.5 py-3 active:opacity-80"
           >
-            <View className="mr-2.5 h-9 w-9 items-center justify-center rounded-[10px] bg-[#DDEBE2]">
-              <Ionicons name={s.icon} size={19} color="#17694F" />
+            <Chip s={s} />
+            <Text className="mt-2 text-[15px] leading-[19px] font-sg-bold text-sg-text" numberOfLines={1}>{name(s)}</Text>
+            <Text className="text-[12px] leading-[16px] font-sg-medium text-sg-muted" numberOfLines={1}>{other(s)}</Text>
+          </Pressable>
+        ))}
+      </View>
+      <View className="flex-row flex-wrap justify-between">
+        {SUBJECTS.filter((s) => !s.lang).map((s) => (
+          <Pressable
+            key={s.key}
+            onPress={() => open(s)}
+            accessibilityRole="button"
+            accessibilityLabel={`${s.en}, ${s.te}`}
+            className="mb-2.5 min-h-[72px] w-[48.5%] flex-row items-center rounded-[16px] border border-sg-border bg-sg-surface px-3 py-2.5 active:opacity-80"
+          >
+            <Chip s={s} />
+            <View className="ml-2.5 flex-1">
+              <Text className="text-[15px] leading-[19px] font-sg-bold text-sg-text" numberOfLines={2}>{name(s)}</Text>
+              <Text className="text-[12px] leading-[16px] font-sg-medium text-sg-muted" numberOfLines={1}>{other(s)}</Text>
             </View>
-            <Text className="flex-1 text-[15px] leading-[20px] font-sg-bold text-sg-text" numberOfLines={2}>
-              {name(s)}
-            </Text>
           </Pressable>
         ))}
       </View>

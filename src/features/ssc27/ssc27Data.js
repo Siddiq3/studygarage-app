@@ -4,15 +4,16 @@
 
 export const API = "https://siddiq3.github.io/Api";
 
+// color: the subject's chip colour (same family as the papers grid); lang: a language paper.
 // em/tm: English-medium and Telugu-medium lists (the StudyGarage PDFs are in both; papers differ).
 export const SUBJECTS = [
-  { key: "telugu", en: "Telugu", te: "తెలుగు", icon: "language", lists: { em: "10thimptel" } },
-  { key: "hindi", en: "Hindi", te: "హిందీ", icon: "chatbubbles", lists: { em: "10thimphin" } },
-  { key: "english", en: "English", te: "ఇంగ్లీష్", icon: "book", lists: { em: "10thimpeng" } },
-  { key: "maths", en: "Maths", te: "గణితం", icon: "calculator", lists: { em: "10thimpme", tm: "10thimpmt" } },
-  { key: "physics", en: "Physical Science", te: "భౌతిక శాస్త్రం", icon: "flask", lists: { em: "10thimppe", tm: "10thimppt" } },
-  { key: "biology", en: "Biology", te: "జీవ శాస్త్రం", icon: "leaf", lists: { em: "10thimpne", tm: "10thmpnt" } },
-  { key: "social", en: "Social Studies", te: "సాంఘిక శాస్త్రం", icon: "earth", lists: { em: "10thimpse", tm: "10impst" } },
+  { key: "telugu", color: "#C4481A", lang: true, en: "Telugu", te: "తెలుగు", icon: "language", lists: { em: "10thimptel" } },
+  { key: "hindi", color: "#8C2F4B", lang: true, en: "Hindi", te: "హిందీ", icon: "chatbubbles", lists: { em: "10thimphin" } },
+  { key: "english", color: "#2B6A8F", lang: true, en: "English", te: "ఇంగ్లీష్", icon: "book", lists: { em: "10thimpeng" } },
+  { key: "maths", color: "#14342A", lang: false, en: "Maths", te: "గణితం", icon: "calculator", lists: { em: "10thimpme", tm: "10thimpmt" } },
+  { key: "physics", color: "#0F6E78", lang: false, en: "Physical Science", te: "భౌతిక శాస్త్రం", icon: "flask", lists: { em: "10thimppe", tm: "10thimppt" } },
+  { key: "biology", color: "#17694F", lang: false, en: "Biology", te: "జీవ శాస్త్రం", icon: "leaf", lists: { em: "10thimpne", tm: "10thmpnt" } },
+  { key: "social", color: "#9A6A12", lang: false, en: "Social Studies", te: "సాంఘిక శాస్త్రం", icon: "earth", lists: { em: "10thimpse", tm: "10impst" } },
 ];
 
 export const GOALS = ["pass", "good", "top"];
