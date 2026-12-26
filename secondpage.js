@@ -200,6 +200,7 @@ const SecondPage = ({ route, navigation }) => {
   const scrollIdleTimerRef = useRef(null);
   const scrollViewRef = useRef(null);
   const moduleSectionOffsetRef = useRef(0);
+  const materialsOffsetRef = useRef(null); // set by homes that have a materials section (AP 10th)
   const pendingDailyPopupRef = useRef(false);
   const isUserScrollingRef = useRef(false);
 
@@ -333,7 +334,9 @@ const SecondPage = ({ route, navigation }) => {
   });
 
   const componentLookup = {
-    "Andhra Pradesh-10thClass": <Menu navigation={navigation} />,
+    "Andhra Pradesh-10thClass": (
+      <Menu navigation={navigation} onMaterialsLayout={(y) => (materialsOffsetRef.current = y)} />
+    ),
     "Andhra Pradesh-6thClass": <Class6 navigation={navigation} />,
     "Andhra Pradesh-7thClass": <Class7 navigation={navigation} />,
     "Andhra Pradesh-8thClass": <Class8 navigation={navigation} />,
@@ -1019,6 +1022,12 @@ const SecondPage = ({ route, navigation }) => {
   const handleLibraryOpen = () => {
     if (isCollege) {
       openTodayMission();
+      return;
+    }
+    // A home with a materials section (AP 10th: subjects, textbooks, papers) scrolls there; the others
+    // open their textbooks.
+    if (materialsOffsetRef.current != null && scrollViewRef.current?.scrollTo) {
+      scrollViewRef.current.scrollTo({ y: Math.max(moduleSectionOffsetRef.current + materialsOffsetRef.current - insets.top - 12, 0), animated: true });
       return;
     }
     const routeName = libraryRouteMap[lookupKey];

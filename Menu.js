@@ -19,7 +19,8 @@ const decodeText = (value) => {
   }
 };
 
-const Menu = ({ navigation }) => {
+// onMaterialsLayout(y): where the subjects section starts inside this view, so the Library tab can scroll to it.
+const Menu = ({ navigation, onMaterialsLayout }) => {
   const [questions, setQuestions] = useState({});
   const [isLoading, setIsLoading] = useState(false);
   const [buttonDisabled, setButtonDisabled] = useState(false);
@@ -153,7 +154,9 @@ const Menu = ({ navigation }) => {
     <View className="w-full">
       <Ssc27Spotlight navigation={navigation} tiles={buttons} />
       <Ssc100Card navigation={navigation} />
-      <Ssc27Home navigation={navigation} />
+      <View onLayout={(e) => onMaterialsLayout?.(e.nativeEvent.layout.y)}>
+        <Ssc27Home navigation={navigation} />
+      </View>
       <LegacyHubLayout
         title='Papers, tests and videos'
         subtitle='Old papers, model papers, bits and videos for all subjects'
