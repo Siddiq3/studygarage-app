@@ -7,6 +7,7 @@ import ShimmerSkeleton from "../../components/ui/ShimmerSkeleton";
 import ModernContentWebView from "../../../components/ModernContentWebView";
 import useInterstitialAd from "../../../InterstitialAdComponent";
 import useCareerLanguage from "../career/careerI18n";
+import { CareerPage } from "../career/careerUi";
 import { API, SUBJECTS, groupList, isLive, isNew, sectionsOf, shortTitle, textFor, titleOf } from "./ssc27Data";
 import { openItem, useJsonList } from "./ssc27Remote";
 import { toLocalDateKey } from "../../utils/dateKey";
@@ -141,7 +142,8 @@ export default function Ssc27SubjectScreen({ navigation, route }) {
   ) : null;
 
   return (
-    <ScreenLayoutContainer variant="home" contentClassName="px-4" scroll>
+    // The banner sits fixed under the list, never over it (AdMob accidental-click policy).
+    <CareerPage contentClassName="px-4 pb-6">
       <ScreenHeader title={lang === "te" ? subject.te : subject.en} subtitle={t("subjectSub")} icon={subject.icon} />
 
       <View className="mb-5">
@@ -191,7 +193,7 @@ export default function Ssc27SubjectScreen({ navigation, route }) {
           ) : null}
         </>
       )}
-    </ScreenLayoutContainer>
+    </CareerPage>
   );
 }
 
