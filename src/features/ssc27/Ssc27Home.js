@@ -64,6 +64,22 @@ export default function Ssc27Home({ navigation }) {
           </Pressable>
         ))}
       </View>
+
+      {/* The textbooks belong with the subjects (they were a small tile in the papers grid). */}
+      <Pressable
+        onPress={() => navigation.navigate("Textbook")}
+        accessibilityRole="button"
+        className="min-h-[72px] flex-row items-center rounded-[16px] border border-sg-border bg-sg-surface px-3 py-3 active:opacity-80"
+      >
+        <View className="h-10 w-10 items-center justify-center rounded-[12px] bg-[#F2B632]">
+          <Ionicons name="library" size={20} color="#14342A" />
+        </View>
+        <View className="ml-2.5 flex-1">
+          <Text className="text-[15px] leading-[19px] font-sg-bold text-sg-text">{t("books")}</Text>
+          <Text className="text-[12px] leading-[16px] font-sg-medium text-sg-muted">{t("booksHint")}</Text>
+        </View>
+        <Ionicons name="chevron-forward" size={18} color="#5F6A63" />
+      </Pressable>
     </View>
   );
 }

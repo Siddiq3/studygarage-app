@@ -138,7 +138,6 @@ const Menu = ({ navigation }) => {
     { id: 'fa4', label: decodeText(questions?.fa4), onPress: () => handleNavigate('FA41') },
     { id: 'revision', label: decodeText(questions?.revision), onPress: () => handleNavigate('rivision') },
     { id: 'prefinal', label: decodeText(questions?.prefinal), onPress: () => handleNavigate('prefinal1') },
-    { id: 'textbook', label: decodeText(questions?.textbook), onPress: () => handleNavigate('Textbook') },
     { id: 'quiztest', label: decodeText(questions?.quiztest), onPress: () => handleNavigate('polypre') },
     { id: 'videos10th', label: decodeText(questions?.videos10th), onPress: () => handleNavigate('Videos') },
     { id: 'polycet', label: decodeText(questions?.polycet), onPress: () => handleNavigate('polycet1') },

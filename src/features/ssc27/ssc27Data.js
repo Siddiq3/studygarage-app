@@ -119,6 +119,8 @@ export const TEXT = {
     ab: "Shining Star (Level-2)",
     abHint: "All the harder questions, for A/B grade",
     new: "New",
+    books: "10th class textbooks",
+    booksHint: "All 7 subjects · English & Telugu medium",
     empty: "Nothing here yet. Check again soon.",
   },
   te: {
@@ -159,6 +161,8 @@ export const TEXT = {
     ab: "Shining Star (Level-2)",
     abHint: "కఠినమైన ప్రశ్నలు, A/B గ్రేడ్ కోసం",
     new: "కొత్తది",
+    books: "10వ తరగతి పాఠ్యపుస్తకాలు",
+    booksHint: "అన్ని 7 సబ్జెక్టులు · ఇంగ్లీష్ & తెలుగు మీడియం",
     empty: "ఇక్కడ ఇంకా ఏమీ లేదు. త్వరలో మళ్ళీ చూడండి.",
   },
 };
