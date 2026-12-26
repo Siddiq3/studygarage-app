@@ -4,6 +4,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { differenceInMilliseconds } from 'date-fns';
 import LegacyHubLayout from './src/features/hubs/LegacyHubLayout';
 import Ssc100Card from './src/features/ssc100/Ssc100Card';
+import Ssc27Home from './src/features/ssc27/Ssc27Home';
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
@@ -138,6 +139,7 @@ const Menu = ({ navigation }) => {
   return (
     <View className="w-full">
       <Ssc100Card navigation={navigation} />
+      <Ssc27Home navigation={navigation} />
       <LegacyHubLayout
         title='AP 10th Class'
         subtitle='Papers, tests and videos by module'
