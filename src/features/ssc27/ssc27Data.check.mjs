@@ -42,6 +42,7 @@ assert.equal(g3.official.length, 2);
 assert.deepEqual(groupList(withFa3, "good", "2027-02-02").sections, []); // past "until": gone
 assert.equal(groupList(withFa3, "good").sections.length, 1); // no date given: nothing filtered
 assert.ok(isNew(fa3, "2027-01-16") && !isNew(fa3, "2027-01-17") && !isNew(fa3, "2027-01-09") && !isNew({}, "2027-01-10"));
+assert.ok(isNew({ new: true }, "2030-01-01") && !isNew({ new: false, added: "2020-01-01" }, "2030-01-01"));
 assert.ok(isLive(fa3, "2027-02-01") && !isLive({ ...fa3, from: "2027-01-11" }, "2027-01-10") && !isLive({ title: "x" }, "2027-01-10"));
 assert.ok(isLive({ route: "apblueprint1" }, "2027-01-10") && isLive({ tile: "fa3" }, "2027-01-10"));
 assert.equal(titleOf(fa3, "te"), "FA3 మోడల్ పేపర్ 1");

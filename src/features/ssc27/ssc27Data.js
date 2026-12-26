@@ -39,13 +39,15 @@ export const shortTitle = (title = "") =>
   title.replace(/^[^–]*–\s*/, "").replace(/^2027\s+/, "").replace(/\s*\(StudyGarage\)/, "").replace(/\s*·\s*English medium$/, "").trim();
 
 // Content added later, without an app update (see Api/ssc27/home.json "_help"): any list item may carry
-// section (its own heading, shown first), te (Telugu title), added (a "New" badge for 7 days),
+// section (its own heading, shown first), te (Telugu title), new: true (a "New" badge until removed) or
+// added (the badge for 7 days from that date),
 // from / until (shown only between these dates, YYYY-MM-DD).
 export const HOME_URL = `${API}/ssc27/home.json`;
 const ymd = (d) => String(d || "").slice(0, 10);
 export const isLive = (item, today) =>
   !!(item?.url || item?.route || item?.tile) && (!item.from || ymd(item.from) <= today) && (!item.until || today <= ymd(item.until));
 export const isNew = (item, today) => {
+  if (item?.new === true) return true;
   const age = Date.parse(today) - Date.parse(ymd(item?.added));
   return age >= 0 && age < 7 * 864e5;
 };
