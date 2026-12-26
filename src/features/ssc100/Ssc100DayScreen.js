@@ -6,6 +6,7 @@ import { useFocusEffect } from "@react-navigation/native";
 import ScreenHeader from "../../design-system/components/ScreenHeader";
 import { CareerPage } from "../career/careerUi";
 import useCareerLanguage from "../career/careerI18n";
+import { LanguageSwitch } from "../career/LanguageSwitch";
 import useInterstitialAd from "../../../InterstitialAdComponent";
 import { toLocalDateKey } from "../../utils/dateKey";
 import { COINS, PROBLEM_TEXT, topicKey, dayNumberOf, daysBetween, dayStatus, formatDate, formatTime, isTaskDay, levelTitle, levelsOf, streakOn, topicsFor, translator } from "./ssc100Plan";
@@ -142,14 +143,7 @@ export default function Ssc100DayScreen({ navigation, route }) {
         eyebrow={headline}
         title={t("cardTitle")}
         right={
-          <Pressable
-            onPress={() => setLanguage(lang === "te" ? "en" : "te")}
-            accessibilityRole="button"
-            accessibilityLabel="Language"
-            className="min-h-[40px] justify-center rounded-[10px] border border-[#F4EFE2]/30 px-3"
-          >
-            <Text className="text-[14px] font-sg-bold text-[#F4EFE2]">{lang === "te" ? "English" : "తెలుగు"}</Text>
-          </Pressable>
+          <LanguageSwitch lang={lang} onChange={setLanguage} dark />
         }
       />
 

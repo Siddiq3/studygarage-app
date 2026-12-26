@@ -15,11 +15,8 @@ export const CAREER_LANGUAGES = [
 
 const DICTIONARIES = { te, kn, ta, hi };
 const STORAGE_KEY = "career_language";
-const DEFAULT_BY_BOARD = {
-  "Andhra Pradesh": "te",
-  Telangana: "te",
-  Karnataka: "kn",
-};
+// English until the student picks another language: a Telugu default left English-medium students stuck.
+const DEFAULT_BY_BOARD = {};
 
 // Module store: every career screen must switch together, and they sit on separate routes.
 let language = null;

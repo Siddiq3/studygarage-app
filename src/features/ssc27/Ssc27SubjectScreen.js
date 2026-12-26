@@ -8,6 +8,7 @@ import ModernContentWebView from "../../../components/ModernContentWebView";
 import useInterstitialAd from "../../../InterstitialAdComponent";
 import useCareerLanguage from "../career/careerI18n";
 import { CareerPage } from "../career/careerUi";
+import { LanguageSwitch } from "../career/LanguageSwitch";
 import { API, SUBJECTS, groupList, isLive, isNew, sectionsOf, shortTitle, textFor, titleOf } from "./ssc27Data";
 import { openItem, useJsonList } from "./ssc27Remote";
 import { toLocalDateKey } from "../../utils/dateKey";
@@ -114,7 +115,7 @@ const Heading = ({ children, right }) => (
 // and the rest of the old list. Reads the same Api lists as the old IMP QUES screens.
 export default function Ssc27SubjectScreen({ navigation, route }) {
   const subject = SUBJECTS.find((s) => s.key === route?.params?.subject) || SUBJECTS[0];
-  const { lang } = useCareerLanguage("Andhra Pradesh");
+  const { lang, setLanguage } = useCareerLanguage("Andhra Pradesh");
   const t = textFor(lang);
   const { goal, setGoal, medium, setMedium } = useSsc27Prefs();
   const { showAd } = useInterstitialAd();
@@ -144,7 +145,12 @@ export default function Ssc27SubjectScreen({ navigation, route }) {
   return (
     // The banner sits fixed under the list, never over it (AdMob accidental-click policy).
     <CareerPage contentClassName="px-4 pb-6">
-      <ScreenHeader title={lang === "te" ? subject.te : subject.en} subtitle={t("subjectSub")} icon={subject.icon} />
+      <ScreenHeader
+        title={lang === "te" ? subject.te : subject.en}
+        subtitle={t("subjectSub")}
+        icon={subject.icon}
+        right={<LanguageSwitch lang={lang === "te" ? "te" : "en"} onChange={setLanguage} dark />}
+      />
 
       <View className="mb-5">
         <GoalChooser goal={goal} onChange={setGoal} t={t} />
