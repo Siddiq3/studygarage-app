@@ -1338,42 +1338,43 @@ const SecondPage = ({ route, navigation }) => {
                   {missionProgress}%
                 </Text>
               </View>
-              <Text className="mt-2 text-[34px] leading-[38px] font-sg-display tracking-[-0.7px] text-[#F4EFE2]">
+              <Text className="mt-1 text-[22px] leading-[27px] font-sg-display tracking-[-0.4px] text-[#F4EFE2]">
                 One quiz, thirty minutes of study
               </Text>
 
-              <View className="mt-4 h-1.5 overflow-hidden rounded-full bg-[#F4EFE2]/16">
+              <View className="mt-3 h-1.5 overflow-hidden rounded-full bg-[#F4EFE2]/16">
                 <View
                   className="h-full rounded-full bg-[#F2B632]"
                   style={{ width: `${missionProgress}%` }}
                 />
               </View>
 
-              <View className="mt-3.5 flex-row flex-wrap">
-                <MissionStep done={dailyQuizCompleted} label="1 quiz" />
-                <MissionStep
-                  done={dailyUsageMinutes >= minUsageMinutes}
-                  label={`${dailyUsageMinutes}/${minUsageMinutes} min`}
-                />
-              </View>
-
-              <TouchableOpacity
-                onPress={openTodayMission}
-                accessibilityRole="button"
-                className={`mt-4 min-h-[50px] flex-row items-center justify-center rounded-[14px] ${
-                  missionCompleted ? "bg-[#1C4336]" : "bg-[#F2B632]"
-                }`}
-              >
-                <Text
-                  className={`text-[15px] font-sg-bold ${
-                    missionCompleted ? "text-[#8FD9B4]" : "text-[#14342A]"
+              <View className="mt-3 flex-row items-center">
+                <View className="flex-1 flex-row flex-wrap">
+                  <MissionStep done={dailyQuizCompleted} label="1 quiz" />
+                  <MissionStep
+                    done={dailyUsageMinutes >= minUsageMinutes}
+                    label={`${dailyUsageMinutes}/${minUsageMinutes} min`}
+                  />
+                </View>
+                <TouchableOpacity
+                  onPress={openTodayMission}
+                  accessibilityRole="button"
+                  className={`min-h-[44px] flex-row items-center justify-center rounded-[12px] px-5 ${
+                    missionCompleted ? "bg-[#1C4336]" : "bg-[#F2B632]"
                   }`}
                 >
-                  {missionLabel}
-                </Text>
-              </TouchableOpacity>
+                  <Text
+                    className={`text-[15px] font-sg-bold ${
+                      missionCompleted ? "text-[#8FD9B4]" : "text-[#14342A]"
+                    }`}
+                  >
+                    {missionLabel}
+                  </Text>
+                </TouchableOpacity>
+              </View>
 
-              <Text className="mt-3 text-[13px] leading-[18px] font-sg-medium text-[#B5C6BB]">
+              <Text className="mt-2 text-[12px] leading-[16px] font-sg-medium text-[#B5C6BB]">
                 {tomorrowTeaser.rewardHint}
               </Text>
             </Animated.View>
