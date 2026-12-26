@@ -1,6 +1,6 @@
 // Run: node src/features/ssc27/ssc27Data.check.mjs
 import assert from "node:assert/strict";
-import { GOALS, SUBJECTS, TEXT, groupList, kindOf, shortTitle } from "./ssc27Data.js";
+import { GOALS, SUBJECTS, TEXT, groupList, isLive, isNew, kindOf, sectionsOf, shortTitle, titleOf } from "./ssc27Data.js";
 
 const pdf = (name, title = name) => ({ title, url: `https://siddiq3.github.io/Api/ssc27/SSC27-${name}-StudyGarage.pdf` });
 const list = [
@@ -31,6 +31,22 @@ assert.equal(g.official.length, 2);
 assert.equal(g.more.length, 1);
 assert.deepEqual(groupList(list, null).start, []);
 assert.equal(groupList(list, null).ours.length, 5);
+
+// Content added later: sections come first and leave the other groups; dates hide and badge items.
+const fa3 = { title: "FA3 Model Paper 1", te: "FA3 మోడల్ పేపర్ 1", url: "https://x/fa3-1.pdf", section: "FA3 exam", added: "2027-01-10", until: "2027-02-01" };
+const withFa3 = [...list, fa3, { ...fa3, url: "https://x/fa3-key.pdf", title: "FA3 answers" }];
+const g3 = groupList(withFa3, "good", "2027-01-12");
+assert.deepEqual(g3.sections.map((s) => [s.name, s.items.length]), [["FA3 exam", 2]]);
+assert.equal(g3.more.length, 1); // the FA3 "Model Paper" did not fall into official/more
+assert.equal(g3.official.length, 2);
+assert.deepEqual(groupList(withFa3, "good", "2027-02-02").sections, []); // past "until": gone
+assert.equal(groupList(withFa3, "good").sections.length, 1); // no date given: nothing filtered
+assert.ok(isNew(fa3, "2027-01-16") && !isNew(fa3, "2027-01-17") && !isNew(fa3, "2027-01-09") && !isNew({}, "2027-01-10"));
+assert.ok(isLive(fa3, "2027-02-01") && !isLive({ ...fa3, from: "2027-01-11" }, "2027-01-10") && !isLive({ title: "x" }, "2027-01-10"));
+assert.ok(isLive({ route: "apblueprint1" }, "2027-01-10"));
+assert.equal(titleOf(fa3, "te"), "FA3 మోడల్ పేపర్ 1");
+assert.equal(titleOf({ title: "Only English" }, "te"), "Only English");
+assert.deepEqual(sectionsOf([{ title: "a" }, { title: "b", section: "S" }, { title: "c" }]).map((s) => [s.name, s.items.length]), [["", 2], ["S", 1]]);
 
 // Every goal and subject has its words in both languages.
 for (const lang of ["en", "te"]) for (const key of [...GOALS, ...GOALS.map((x) => `${x}Hint`)]) assert.ok(TEXT[lang][key], `${lang}.${key}`);

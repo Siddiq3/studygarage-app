@@ -38,11 +38,38 @@ export function kindOf(item) {
 export const shortTitle = (title = "") =>
   title.replace(/^[^–]*–\s*/, "").replace(/^2027\s+/, "").replace(/\s*\(StudyGarage\)/, "").replace(/\s*·\s*English medium$/, "").trim();
 
-export function groupList(items = [], goal) {
-  const tagged = items.filter((i) => i?.url).map((item) => ({ ...item, kind: kindOf(item) }));
+// Content added later, without an app update (see Api/ssc27/home.json "_help"): any list item may carry
+// section (its own heading, shown first), te (Telugu title), added (a "New" badge for 7 days),
+// from / until (shown only between these dates, YYYY-MM-DD).
+export const HOME_URL = `${API}/ssc27/home.json`;
+const ymd = (d) => String(d || "").slice(0, 10);
+export const isLive = (item, today) =>
+  !!(item?.url || item?.route) && (!item.from || ymd(item.from) <= today) && (!item.until || today <= ymd(item.until));
+export const isNew = (item, today) => {
+  const age = Date.parse(today) - Date.parse(ymd(item?.added));
+  return age >= 0 && age < 7 * 864e5;
+};
+export const titleOf = (item, lang) => (lang === "te" && item?.te) || item?.title || "";
+
+// Items grouped by their section, in the order the sections first appear; items without one go under "".
+export function sectionsOf(items = []) {
+  const map = new Map();
+  for (const item of items) {
+    const name = item.section || "";
+    if (!map.has(name)) map.set(name, []);
+    map.get(name).push(item);
+  }
+  return [...map].map(([name, list]) => ({ name, items: list }));
+}
+
+export function groupList(items = [], goal, today = null) {
+  const live = items.filter((i) => i?.url && (!today || isLive(i, today)));
+  const sections = sectionsOf(live.filter((i) => i.section));
+  const tagged = live.filter((i) => !i.section).map((item) => ({ ...item, kind: kindOf(item) }));
   const ours = OURS.flatMap((k) => tagged.filter((i) => i.kind === k));
   const start = goal ? (START[goal] || []).flatMap((k) => ours.filter((i) => i.kind === k)) : [];
   return {
+    sections,
     start,
     ours: ours.filter((i) => !start.includes(i)),
     official: tagged.filter((i) => i.kind === "official"),
@@ -88,6 +115,8 @@ export const TEXT = {
     rsHint: "All the easy questions. Start here",
     ab: "Shining Star (Level-2)",
     abHint: "All the harder questions, for A/B grade",
+    new: "New",
+    empty: "Nothing here yet. Check again soon.",
   },
   te: {
     hubTitle: "AP SSC 2027 సబ్జెక్టులు",
@@ -126,6 +155,8 @@ export const TEXT = {
     rsHint: "అన్ని సులభమైన ప్రశ్నలు. ఇక్కడ మొదలుపెట్టండి",
     ab: "Shining Star (Level-2)",
     abHint: "కఠినమైన ప్రశ్నలు, A/B గ్రేడ్ కోసం",
+    new: "కొత్తది",
+    empty: "ఇక్కడ ఇంకా ఏమీ లేదు. త్వరలో మళ్ళీ చూడండి.",
   },
 };
 

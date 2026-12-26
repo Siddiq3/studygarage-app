@@ -4,7 +4,10 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { differenceInMilliseconds } from 'date-fns';
 import LegacyHubLayout from './src/features/hubs/LegacyHubLayout';
 import Ssc100Card from './src/features/ssc100/Ssc100Card';
-import Ssc27Home from './src/features/ssc27/Ssc27Home';
+import Ssc27Home, { Ssc27Spotlight } from './src/features/ssc27/Ssc27Home';
+import { openItem, useSsc27Home } from './src/features/ssc27/ssc27Remote';
+import { isLive } from './src/features/ssc27/ssc27Data';
+import { toLocalDateKey } from './src/utils/dateKey';
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
@@ -21,6 +24,7 @@ const Menu = ({ navigation }) => {
   const [isLoading, setIsLoading] = useState(false);
   const [buttonDisabled, setButtonDisabled] = useState(false);
   const [remainingTime, setRemainingTime] = useState(0);
+  const home = useSsc27Home();
   const handleNavigate = (screen) => {
     navigation.navigate(screen);
   };
@@ -110,7 +114,13 @@ const Menu = ({ navigation }) => {
     }
   };
 
+  // Tiles added in Api/ssc27/home.json come first, so new material is seen.
+  const remoteTiles = (home?.tiles || [])
+    .filter((tile) => isLive(tile, toLocalDateKey()))
+    .map((tile, i) => ({ id: `remote-${i}`, label: tile.title, onPress: () => openItem(navigation, tile) }));
+
   const buttons = [
+    ...remoteTiles,
     { id: 'impq', label: decodeText(questions?.impq), onPress: () => handleNavigate('Importent') },
     { id: 'ssc2023papers', label: decodeText(questions?.ssc2023papers), onPress: () => handleNavigate('ssc2023') },
     { id: 'prevpapers', label: decodeText(questions?.prevpapers), onPress: () => handleNavigate('Prev Papers') },
@@ -138,6 +148,7 @@ const Menu = ({ navigation }) => {
 
   return (
     <View className="w-full">
+      <Ssc27Spotlight navigation={navigation} />
       <Ssc100Card navigation={navigation} />
       <Ssc27Home navigation={navigation} />
       <LegacyHubLayout

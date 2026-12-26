@@ -2,7 +2,9 @@ import React from "react";
 import { Pressable, Text, View } from "react-native";
 import Ionicons from "@expo/vector-icons/Ionicons";
 import useCareerLanguage from "../career/careerI18n";
-import { SUBJECTS, textFor } from "./ssc27Data";
+import { SUBJECTS, isLive, isNew, textFor, titleOf } from "./ssc27Data";
+import { openItem, useSsc27Home } from "./ssc27Remote";
+import { toLocalDateKey } from "../../utils/dateKey";
 import { GoalChooser } from "./GoalPicker";
 import useSsc27Prefs from "./useSsc27Prefs";
 
@@ -36,6 +38,51 @@ export default function Ssc27Home({ navigation }) {
           </Pressable>
         ))}
       </View>
+    </View>
+  );
+}
+
+// Top of the AP 10th home: whatever Api/ssc27/home.json puts in "spotlight" (FA3 papers and answers when
+// the exam is near, a new material). Nothing to show, nothing drawn.
+export function Ssc27Spotlight({ navigation }) {
+  const { lang } = useCareerLanguage("Andhra Pradesh");
+  const t = textFor(lang);
+  const home = useSsc27Home();
+  const today = toLocalDateKey();
+  const items = (home?.spotlight || []).filter((i) => isLive(i, today));
+  if (!items.length) return null;
+
+  return (
+    <View className="mb-6">
+      {items.map((item) => {
+        const title = titleOf(item, lang);
+        const sub = (lang === "te" && item.teSub) || item.sub;
+        return (
+          <Pressable
+            key={item.url || item.route}
+            onPress={() => openItem(navigation, item, { title })}
+            accessibilityRole="button"
+            accessibilityLabel={`${title}. ${sub || ""}`}
+            className="mb-2.5 min-h-[76px] flex-row items-center rounded-[18px] border-2 border-[#F2B632] bg-[#FFF8E6] p-4 active:opacity-85"
+          >
+            <View className="h-11 w-11 items-center justify-center rounded-full bg-[#F2B632]">
+              <Ionicons name={item.icon || "sparkles"} size={21} color="#14342A" />
+            </View>
+            <View className="ml-3 flex-1">
+              <View className="flex-row flex-wrap items-center">
+                <Text className="shrink text-[17px] leading-[22px] font-sg-display text-[#14342A]">{title}</Text>
+                {isNew(item, today) ? (
+                  <View className="ml-2 rounded-full bg-[#14342A] px-2 py-0.5">
+                    <Text className="text-[11px] font-sg-bold text-[#F2B632]">{t("new")}</Text>
+                  </View>
+                ) : null}
+              </View>
+              {sub ? <Text className="mt-0.5 text-[13px] leading-[18px] font-sg-medium text-[#4A4528]">{sub}</Text> : null}
+            </View>
+            <Ionicons name="arrow-forward" size={20} color="#14342A" />
+          </Pressable>
+        );
+      })}
     </View>
   );
 }

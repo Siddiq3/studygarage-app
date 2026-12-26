@@ -922,7 +922,7 @@ import NmmsExamScreen from "./src/features/nmms/NmmsExamScreen";
 import Ssc100DayScreen from "./src/features/ssc100/Ssc100DayScreen";
 import Ssc100CalendarScreen from "./src/features/ssc100/Ssc100CalendarScreen";
 import Ssc100SubjectScreen from "./src/features/ssc100/Ssc100SubjectScreen";
-import Ssc27SubjectScreen, { Ssc27PdfScreen } from "./src/features/ssc27/Ssc27SubjectScreen";
+import Ssc27SubjectScreen, { Ssc27ListScreen, Ssc27PdfScreen } from "./src/features/ssc27/Ssc27SubjectScreen";
 import CareerGovtJobsScreen from "./src/features/career/CareerGovtJobsScreen";
 
 const Stack = createNativeStackNavigator();
@@ -1107,6 +1107,11 @@ const MainStackNavigator1 = () => {
       <Stack.Screen
         name="Ssc27Pdf"
         component={Ssc27PdfScreen}
+        options={{ headerShown: false }}
+      />
+      <Stack.Screen
+        name="Ssc27List"
+        component={Ssc27ListScreen}
         options={{ headerShown: false }}
       />
       <Stack.Screen
