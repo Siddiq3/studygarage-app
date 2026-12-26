@@ -141,8 +141,8 @@ const Menu = ({ navigation }) => {
       <Ssc100Card navigation={navigation} />
       <Ssc27Home navigation={navigation} />
       <LegacyHubLayout
-        title='AP 10th Class'
-        subtitle='Papers, tests and videos by module'
+        title='Papers, tests and videos'
+        subtitle='Old papers, model papers, bits and videos for all subjects'
         buttons={buttons}
         isLoading={isLoading}
         onQuizPress={setButton}

@@ -1402,6 +1402,25 @@ const SecondPage = ({ route, navigation }) => {
 
             <FollowedCountdowns navigation={navigation} stateBoard={stateBoard} />
 
+            <Animated.View
+              className="mb-4"
+              onLayout={(event) => {
+                const nextY = event?.nativeEvent?.layout?.y;
+                if (!Number.isFinite(nextY)) return;
+                moduleSectionOffsetRef.current = nextY;
+              }}
+            >
+              {ComponentToRender || (
+                <SGEmptyState
+                  title="Modules not available yet"
+                  subtitle="Select a different class or board to continue learning."
+                  actionLabel="Change Class"
+                  onActionPress={() => navigation.goBack()}
+                  badgeLabel="MODULE EMPTY"
+                />
+              )}
+            </Animated.View>
+
             {classValue === "10thClass" || classValue === "Inter" ? (
               <PressableScale
                 onPress={() =>
@@ -1458,25 +1477,6 @@ const SecondPage = ({ route, navigation }) => {
                 stateBoard={stateBoard}
                 classValue={classValue}
               />
-            </Animated.View>
-
-            <Animated.View
-              className="mb-4"
-              onLayout={(event) => {
-                const nextY = event?.nativeEvent?.layout?.y;
-                if (!Number.isFinite(nextY)) return;
-                moduleSectionOffsetRef.current = nextY;
-              }}
-            >
-              {ComponentToRender || (
-                <SGEmptyState
-                  title="Modules not available yet"
-                  subtitle="Select a different class or board to continue learning."
-                  actionLabel="Change Class"
-                  onActionPress={() => navigation.goBack()}
-                  badgeLabel="MODULE EMPTY"
-                />
-              )}
             </Animated.View>
 
             <Animated.View>
