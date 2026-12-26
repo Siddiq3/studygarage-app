@@ -5,6 +5,7 @@ import useCareerLanguage from "../career/careerI18n";
 import { SUBJECTS, isLive, isNew, textFor, titleOf } from "./ssc27Data";
 import { openItem, useSsc27Home } from "./ssc27Remote";
 import { toLocalDateKey } from "../../utils/dateKey";
+import { tameCaps } from "../hubs/LegacyHubLayout";
 import { GoalChooser } from "./GoalPicker";
 import useSsc27Prefs from "./useSsc27Prefs";
 
@@ -43,24 +44,27 @@ export default function Ssc27Home({ navigation }) {
 }
 
 // Top of the AP 10th home: whatever Api/ssc27/home.json puts in "spotlight" (FA3 papers and answers when
-// the exam is near, a new material). Nothing to show, nothing drawn.
-export function Ssc27Spotlight({ navigation }) {
+// the exam is near, a new material). Nothing to show, nothing drawn. { tile: "fa3" } borrows the name and
+// screen of that papers-grid tile (it only shows while the tile has a name in Cardapi.json).
+export function Ssc27Spotlight({ navigation, tiles = [] }) {
   const { lang } = useCareerLanguage("Andhra Pradesh");
   const t = textFor(lang);
   const home = useSsc27Home();
   const today = toLocalDateKey();
-  const items = (home?.spotlight || []).filter((i) => isLive(i, today));
+  const tileOf = (item) => tiles.find((b) => b.id === item.tile && b.label);
+  const items = (home?.spotlight || []).filter((i) => isLive(i, today) && (!i.tile || tileOf(i)));
   if (!items.length) return null;
 
   return (
     <View className="mb-6">
       {items.map((item) => {
-        const title = titleOf(item, lang);
+        const tile = item.tile ? tileOf(item) : null;
+        const title = titleOf(item, lang) || tameCaps(tile?.label || "");
         const sub = (lang === "te" && item.teSub) || item.sub;
         return (
           <Pressable
-            key={item.url || item.route}
-            onPress={() => openItem(navigation, item, { title })}
+            key={item.tile || item.url || item.route}
+            onPress={() => (tile ? tile.onPress() : openItem(navigation, item, { title }))}
             accessibilityRole="button"
             accessibilityLabel={`${title}. ${sub || ""}`}
             className="mb-2.5 min-h-[76px] flex-row items-center rounded-[18px] border-2 border-[#F2B632] bg-[#FFF8E6] p-4 active:opacity-85"

@@ -44,7 +44,7 @@ export const shortTitle = (title = "") =>
 export const HOME_URL = `${API}/ssc27/home.json`;
 const ymd = (d) => String(d || "").slice(0, 10);
 export const isLive = (item, today) =>
-  !!(item?.url || item?.route) && (!item.from || ymd(item.from) <= today) && (!item.until || today <= ymd(item.until));
+  !!(item?.url || item?.route || item?.tile) && (!item.from || ymd(item.from) <= today) && (!item.until || today <= ymd(item.until));
 export const isNew = (item, today) => {
   const age = Date.parse(today) - Date.parse(ymd(item?.added));
   return age >= 0 && age < 7 * 864e5;

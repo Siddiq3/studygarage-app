@@ -144,17 +144,21 @@ const Menu = ({ navigation }) => {
     { id: 'polycet', label: decodeText(questions?.polycet), onPress: () => handleNavigate('polycet1') },
   ];
 
+  // home.json "pin": the tiles of the exam that is on now (["fa3"], later ["revision"]) go first.
+  const pins = home?.pin || [];
+  const ordered = [...buttons].sort((a, b) => (pins.includes(a.id) ? pins.indexOf(a.id) : 99) - (pins.includes(b.id) ? pins.indexOf(b.id) : 99));
+
   const remainingLabel = 'Or Try After 24 hours Remaining Time:' + ' ' + formatRemainingTime(remainingTime);
 
   return (
     <View className="w-full">
-      <Ssc27Spotlight navigation={navigation} />
+      <Ssc27Spotlight navigation={navigation} tiles={buttons} />
       <Ssc100Card navigation={navigation} />
       <Ssc27Home navigation={navigation} />
       <LegacyHubLayout
         title='Papers, tests and videos'
         subtitle='Old papers, model papers, bits and videos for all subjects'
-        buttons={buttons}
+        buttons={ordered}
         isLoading={isLoading}
         onQuizPress={setButton}
         quizDisabled={buttonDisabled}
