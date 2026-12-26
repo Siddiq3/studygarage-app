@@ -103,36 +103,6 @@ const DAILY_CLAIM_POPUP_FIRST_INSTALL_DELAY_MS = 3600;
 const DAILY_CLAIM_POPUP_RETURN_DELAY_MS = 2800;
 const DAILY_POPUP_SCROLL_IDLE_MS = 1200;
 
-const ACTION_TONES = {
-  quiz: { bg: "#F2B632", ink: "#14342A", hint: "#3A3A22" },
-  default: { bg: "#2B6A8F", ink: "#F4EFE2", hint: "#D7E6EF" },
-  rewards: { bg: "#8C2F4B", ink: "#F4EFE2", hint: "#F0D9DF" },
-};
-
-function ActionTile({ icon, label, hint, tone = "default", tilt = "0deg", onPress }) {
-  const colors = ACTION_TONES[tone] || ACTION_TONES.default;
-
-  return (
-    <PressableScale
-      onPress={onPress}
-      activeScale={0.97}
-      containerClassName="flex-1"
-      className="min-h-[112px] justify-between rounded-[18px] p-3"
-      style={{ backgroundColor: colors.bg, transform: [{ rotate: tilt }] }}
-    >
-      <Ionicons name={icon} size={26} color={colors.ink} />
-      <View>
-        <Text className="text-[16px] font-sg-display" style={{ color: colors.ink }}>
-          {label}
-        </Text>
-        <Text className="text-[12px] font-sg-medium" style={{ color: colors.hint }}>
-          {hint}
-        </Text>
-      </View>
-    </PressableScale>
-  );
-}
-
 function BoardBand() {
   const { setBandColor } = useContext(ScreenChromeContext);
   useEffect(() => {
@@ -1428,32 +1398,6 @@ const SecondPage = ({ route, navigation }) => {
               />
             ) : (
               <>
-            <Animated.View
-              className="mb-5 flex-row gap-2.5"
-            >
-              <ActionTile
-                icon="flash"
-                tilt="-1.5deg"
-                label="Quick quiz"
-                hint="Start now"
-                tone="quiz"
-                onPress={openQuizZoneScreen}
-              />
-              <ActionTile
-                icon="library"
-                label="Materials"
-                hint="Textbooks"
-                onPress={() => handleDockPress("library")}
-              />
-              <ActionTile
-                icon="wallet"
-                tilt="1.5deg"
-                label="Rewards"
-                hint="Your coins"
-                tone="rewards"
-                onPress={() => navigation.navigate("TotalScorePage")}
-              />
-            </Animated.View>
 
             <FollowedCountdowns navigation={navigation} stateBoard={stateBoard} />
 
