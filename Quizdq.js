@@ -26,6 +26,11 @@ import {
   getTodayQuizReward,
   recordTodayQuizReward,
 } from "./src/services/rewards/quizDailyRewardCap";
+import {
+  markSeen,
+  orderFreshFirst,
+  parseSeenIds,
+} from "./src/services/quiz/freshQuestions";
 import BannerAdComponent from "./BannerAd";
 
 const TARGET_CORRECT = 7;
@@ -54,52 +59,40 @@ const safeDecode = (value) => {
 const buildSeenStorageKey = (subjectId, chapterId) =>
   `${SEEN_STORAGE_PREFIX}:${normalizeKeySegment(subjectId)}:${normalizeKeySegment(chapterId)}`;
 
-const parseSeenIds = (rawValue) => {
-  if (!rawValue) return [];
-  try {
-    const parsed = JSON.parse(rawValue);
-    if (!Array.isArray(parsed)) return [];
-    return parsed.map((item) => String(item)).filter(Boolean);
-  } catch (_error) {
-    return [];
-  }
-};
-
-const getQuestionStableId = (question, index = 0) => {
-  const directId =
-    question?.id ?? question?._id ?? question?.question_id ?? question?.questionId;
-
-  if (directId !== undefined && directId !== null && `${directId}`.trim().length > 0) {
-    return String(directId);
-  }
-
-  const incorrectAnswers = Array.isArray(question?.incorrect_answers)
-    ? question.incorrect_answers
-    : [];
-  const base = [
-    String(question?.question ?? ""),
-    String(question?.correct_answer ?? ""),
-    ...incorrectAnswers.map((item) => String(item)),
-    String(index),
-  ].join("||");
-
+const hashText = (text) => {
   let hash = 0;
-  for (let i = 0; i < base.length; i += 1) {
-    hash = (hash << 5) - hash + base.charCodeAt(i);
+  for (let i = 0; i < text.length; i += 1) {
+    hash = (hash << 5) - hash + text.charCodeAt(i);
     hash |= 0;
   }
-
-  return `q_${Math.abs(hash)}`;
+  return Math.abs(hash);
 };
 
-const shuffleQuestions = (questionList) => {
-  const cloned = [...questionList];
-  for (let i = cloned.length - 1; i > 0; i -= 1) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [cloned[i], cloned[j]] = [cloned[j], cloned[i]];
-  }
-  return cloned;
+const getDirectId = (question) => {
+  const directId =
+    question?.id ?? question?._id ?? question?.question_id ?? question?.questionId;
+  return directId !== undefined && directId !== null && `${directId}`.trim().length > 0
+    ? String(directId)
+    : null;
 };
+
+const contentParts = (question) => [
+  String(question?.question ?? ""),
+  String(question?.correct_answer ?? ""),
+  ...(Array.isArray(question?.incorrect_answers) ? question.incorrect_answers : []).map((item) =>
+    String(item)
+  ),
+];
+
+// Built from the question's own text, so it stays the same when questions are added to or
+// reordered in the chapter file.
+const getQuestionStableId = (question) =>
+  getDirectId(question) || `c_${hashText(contentParts(question).join("||"))}`;
+
+// The id earlier app versions saved, which also mixed in the question's place in the file.
+// Still checked, so questions a student saw before this update count as seen.
+const getLegacyQuestionId = (question, index) =>
+  getDirectId(question) ? null : `q_${hashText([...contentParts(question), String(index)].join("||"))}`;
 
 // One UI-thread timing for the whole wait, so the bar stays smooth while JS is busy.
 function NextQuestionBar({ seconds, totalSeconds }) {
@@ -169,7 +162,7 @@ const Quizques = ({ navigation, route }) => {
   const scoreRef = useRef(0);
   const correctQuestionsRef = useRef(0);
   const incorrectQuestionsRef = useRef(0);
-  const seenIdsRef = useRef(new Set());
+  const seenIdsRef = useRef([]);
   const seenWriteTimeoutRef = useRef(null);
   const resultNavigatedRef = useRef(false);
 
@@ -294,7 +287,7 @@ const Quizques = ({ navigation, route }) => {
 
   const flushSeenIds = useCallback(async () => {
     if (!seenStorageKey) return;
-    const serializedSeenIds = JSON.stringify(Array.from(seenIdsRef.current));
+    const serializedSeenIds = JSON.stringify(seenIdsRef.current);
     try {
       await AsyncStorage.setItem(seenStorageKey, serializedSeenIds);
     } catch (error) {
@@ -312,8 +305,11 @@ const Quizques = ({ navigation, route }) => {
   const markQuestionSeen = useCallback(
     (question) => {
       if (!question?._stableId) return;
-      if (seenIdsRef.current.has(question._stableId)) return;
-      seenIdsRef.current.add(question._stableId);
+      seenIdsRef.current = markSeen(
+        seenIdsRef.current,
+        question._stableId,
+        question._legacyIds || []
+      );
       scheduleSeenIdsPersist();
     },
     [scheduleSeenIdsPersist]
@@ -488,25 +484,23 @@ const Quizques = ({ navigation, route }) => {
       }
       const quizResults = Array.isArray(data?.results) ? data.results : [];
 
-      const preparedQuestions = quizResults.map((question, index) => ({
-        ...question,
-        _stableId: getQuestionStableId(question, index),
-      }));
+      const preparedQuestions = quizResults.map((question, index) => {
+        const legacyId = getLegacyQuestionId(question, index);
+        return {
+          ...question,
+          _stableId: getQuestionStableId(question),
+          _legacyIds: legacyId ? [legacyId] : [],
+        };
+      });
 
-      const seenIds = parseSeenIds(await AsyncStorage.getItem(seenStorageKey));
-      seenIdsRef.current = new Set(seenIds);
+      seenIdsRef.current = parseSeenIds(await AsyncStorage.getItem(seenStorageKey));
 
-      let unseenQuestions = preparedQuestions.filter(
-        (question) => !seenIdsRef.current.has(question._stableId)
+      // New questions first; once those run out, the ones seen longest ago.
+      const shuffledAttemptQuestions = orderFreshFirst(
+        preparedQuestions,
+        seenIdsRef.current,
+        (question) => [question._stableId, ...question._legacyIds]
       );
-
-      if (unseenQuestions.length === 0 && preparedQuestions.length > 0) {
-        seenIdsRef.current = new Set();
-        unseenQuestions = [...preparedQuestions];
-        await AsyncStorage.setItem(seenStorageKey, JSON.stringify([]));
-      }
-
-      const shuffledAttemptQuestions = shuffleQuestions(unseenQuestions);
 
       setQuestions(shuffledAttemptQuestions);
       setTotalQuestions(shuffledAttemptQuestions.length);
@@ -614,7 +608,7 @@ const Quizques = ({ navigation, route }) => {
           if (normalizedQuizReward <= 0) {
             return;
           }
-          const questionId = getQuestionStableId(questions[ques], ques);
+          const questionId = questions[ques]._stableId;
           const creditResult = await addCoins({
             eventId: `quiz:${quizSessionIdRef.current}:${questionId}`,
             amount: normalizedQuizReward,

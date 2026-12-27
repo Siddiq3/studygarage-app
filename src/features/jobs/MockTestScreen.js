@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import { ActivityIndicator, Alert, Modal, Pressable, ScrollView, Text, View } from "react-native";
+import AsyncStorage from "@react-native-async-storage/async-storage";
 import Ionicons from "@expo/vector-icons/Ionicons";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import ScreenHeader from "../../design-system/components/ScreenHeader";
@@ -9,11 +10,19 @@ import useCareerLanguage from "../career/careerI18n";
 import { CareerPage, GoodToKnow } from "../career/careerUi";
 import { JOB_EXAMS } from "./jobsData";
 import { buildPaper, formatClock, scorePaper } from "./mockTest";
+import { markSeen, parseSeenIds } from "../../services/quiz/freshQuestions";
 import { recordJobQuiz } from "./useJobStore";
 import TopicReport from "./TopicReport";
 
 const LETTERS = ["A", "B", "C", "D"];
 const fetchJson = (url) => fetch(url).then((response) => (response.ok ? response.json() : { results: [] }));
+// One list per exam, so a second mock test of the same exam starts with questions not used before.
+const seenKey = (examId) => `sg_seen_mock:${examId}`;
+const readSeen = (examId) => AsyncStorage.getItem(seenKey(examId)).then(parseSeenIds).catch(() => []);
+const rememberPaper = async (examId, paper) => {
+  const seen = paper.questions.reduce((list, q) => markSeen(list, q.id), await readSeen(examId));
+  await AsyncStorage.setItem(seenKey(examId), JSON.stringify(seen));
+};
 
 // Palette colours follow the usual exam convention, so students read them without a legend.
 const paletteStyle = (q, answers, marked, visited) => {
@@ -24,7 +33,7 @@ const paletteStyle = (q, answers, marked, visited) => {
 };
 
 async function loadPaper(examId, test) {
-  const index = await fetchJson(buildJobsIndexUrl(examId));
+  const [index, seenIds] = await Promise.all([fetchJson(buildJobsIndexUrl(examId)), readSeen(examId)]);
   const subjects = new Set(test.sections.map((section) => section.subject));
   const topics = (index.results || []).filter((topic) => subjects.has(topic.subject));
   const files = await Promise.all(
@@ -34,7 +43,7 @@ async function loadPaper(examId, test) {
   );
   const bySubject = {};
   topics.forEach((topic, at) => (bySubject[topic.subject] ||= []).push(files[at].results || []));
-  return { paper: buildPaper(test, bySubject), topics };
+  return { paper: buildPaper(test, bySubject, Math.random, seenIds), topics };
 }
 
 function Fact({ label, value }) {
@@ -139,6 +148,7 @@ export default function MockTestScreen({ navigation, route }) {
     setNow(startedAt.current);
     setVisited({ [paper.questions[0].id]: true });
     setPhase("running");
+    rememberPaper(examId, paper).catch(() => {});
   };
 
   const confirmSubmit = () => {
