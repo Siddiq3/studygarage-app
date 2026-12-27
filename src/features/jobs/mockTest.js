@@ -1,5 +1,6 @@
 // A mock test paper follows the exam's official blueprint and is fixed once built,
 // so the questions cannot change during an attempt.
+import { orderFreshFirst } from "../../services/quiz/freshQuestions.js";
 
 export const shuffle = (items, random) => {
   const copy = [...items];
@@ -12,11 +13,14 @@ export const shuffle = (items, random) => {
 
 // topicsBySubject: { [subject]: [[questions of one topic], ...] }, as published by bank_tool.py.
 // Returns null when any section has too few checked questions: a short paper is not the real pattern.
-export const buildPaper = (test, topicsBySubject, random = Math.random) => {
+// seenIds (oldest first): questions from the student's earlier papers, used last within each topic.
+export const buildPaper = (test, topicsBySubject, random = Math.random, seenIds = []) => {
   const questions = [];
   for (const section of test.sections) {
     const topics = (topicsBySubject[section.subject] || [])
-      .map((list) => shuffle(list.filter((q) => q.verification_status === "approved"), random))
+      .map((list) =>
+        orderFreshFirst(list.filter((q) => q.verification_status === "approved"), seenIds, (q) => [q.id], random)
+      )
       .filter((list) => list.length);
     const picked = [];
     // One question from each topic per round, so the paper covers the syllabus instead of one topic.
