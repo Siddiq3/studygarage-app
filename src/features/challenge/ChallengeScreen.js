@@ -7,8 +7,10 @@ import ScreenLayoutContainer from "../../design-system/components/ScreenLayoutCo
 import ScreenHeader from "../../design-system/components/ScreenHeader";
 import SGEmptyState from "../../design-system/components/SGEmptyState";
 import { toLocalDateKey } from "../../utils/dateKey";
-import { coinsPerDay, dayLabel, dayState, subjectStats, summary } from "./challengeLogic";
+import { badgesFor, classLabel, coinsPerDay, dayLabel, dayState, formatCount, subjectStats, summary } from "./challengeLogic";
 import { loadChallenge, loadResults, reminderOn, setReminder, syncReminders } from "./challengeStore";
+import { getNickname, leaderboardAudience, loadBoard } from "./leaderboardApi";
+import { BadgeGrid } from "./Badges";
 
 const STATE_STYLE = {
   done: { icon: "checkmark-circle", color: "#17694F" },
@@ -31,6 +33,7 @@ export default function ChallengeScreen({ navigation, route }) {
   const { stateBoard = "Andhra Pradesh", classValue = "10thClass" } = route?.params || {};
   const [state, setState] = useState({ loading: true });
   const [reminder, setReminderState] = useState(false);
+  const [board, setBoard] = useState(null);
 
   const load = useCallback(() => {
     let active = true;
@@ -42,6 +45,9 @@ export default function ChallengeScreen({ navigation, route }) {
       setState({ loading: false, config, results, today: toLocalDateKey() });
       setReminderState(on);
       syncReminders(config, results).catch(() => {});
+      const nickname = await getNickname();
+      const data = await loadBoard({ stateBoard, classValue }, { withMe: !!nickname, maxAge: 2 * 60 * 1000 });
+      if (active) setBoard(data && data.today === toLocalDateKey() ? data : null);
     })().catch(() => active && setState({ loading: false, config: null }));
     return () => {
       active = false;
@@ -92,6 +98,7 @@ export default function ChallengeScreen({ navigation, route }) {
   const todayDay = s.index >= 0 ? config.days[s.index] : null;
   const subjects = subjectStats(results);
   const weakest = subjects.length > 1 ? subjects[subjects.length - 1] : null;
+  const hasBoard = !!leaderboardAudience({ stateBoard, classValue });
 
   return (
     <ScreenLayoutContainer variant="home" contentClassName="px-4 pb-10" scroll>
@@ -142,6 +149,32 @@ export default function ChallengeScreen({ navigation, route }) {
         )}
       </View>
 
+      {board?.playedToday >= 2 ? (
+        <View className="-mt-1 mb-4 flex-row items-center justify-center">
+          <Ionicons name="people" size={18} color="#17694F" />
+          <Text className="ml-2 text-[14px] font-sg-semibold text-sg-muted">
+            {formatCount(board.playedToday)} students in {classLabel(classValue)} played today
+          </Text>
+        </View>
+      ) : null}
+
+      {hasBoard ? (
+        <Pressable
+          onPress={() => navigation.navigate("LeaderboardScreen", { stateBoard, classValue })}
+          accessibilityRole="button"
+          className="mb-4 min-h-[60px] flex-row items-center rounded-[16px] border border-[#F2B632] bg-[#FFF4D6] px-4 py-3 active:opacity-80"
+        >
+          <Text className="text-[26px]">🏆</Text>
+          <View className="ml-3 flex-1">
+            <Text className="text-[16px] font-sg-bold text-[#3D2E00]">Weekly leaderboard</Text>
+            <Text className="text-[13px] font-sg-medium text-[#5B4300]">
+              {board?.me ? `You are #${board.me.rank} in ${classLabel(classValue)} with ${board.me.points} points` : `See who's top in ${classLabel(classValue)} this week`}
+            </Text>
+          </View>
+          <Ionicons name="chevron-forward" size={20} color="#5B4300" />
+        </Pressable>
+      ) : null}
+
       <View className="mb-5 flex-row items-center rounded-[16px] border border-sg-border bg-sg-surface px-4 py-3">
         <Ionicons name="notifications-outline" size={22} color="#17694F" />
         <View className="ml-3 flex-1">
@@ -150,6 +183,8 @@ export default function ChallengeScreen({ navigation, route }) {
         </View>
         <Switch value={reminder} onValueChange={toggleReminder} trackColor={{ true: "#17694F" }} />
       </View>
+
+      <BadgeGrid badges={badgesFor(config, results)} />
 
       {subjects.length ? (
         <View className="mb-5 rounded-[18px] border border-sg-border bg-sg-surface p-4">

@@ -7,8 +7,11 @@ import ScreenHeader from "../../design-system/components/ScreenHeader";
 import SGEmptyState from "../../design-system/components/SGEmptyState";
 import useInterstitialAd from "../../../InterstitialAdComponent";
 import { useStreak } from "../../services/streak/useStreak";
-import { dayLabel, prepareQuestions, streakOf, tally } from "./challengeLogic";
+import { badgesFor, classLabel, dayLabel, newBadges, prepareQuestions, streakOf, tally } from "./challengeLogic";
 import { loadDay, reminderOn, saveResult, setReminder } from "./challengeStore";
+import { getNickname, leaderboardAudience } from "./leaderboardApi";
+import { BadgeCelebration, loadSeenBadges, markBadgesSeen } from "./Badges";
+import NicknameCard from "./NicknameCard";
 import useReferral from "../../hooks/useReferral";
 import { toLocalDateKey } from "../../utils/dateKey";
 
@@ -58,6 +61,8 @@ export default function ChallengePlayScreen({ navigation, route }) {
   const [score, setScore] = useState(0);
   const [result, setResult] = useState(null);
   const [askReminder, setAskReminder] = useState(false);
+  const [askNickname, setAskNickname] = useState(false);
+  const [celebrate, setCelebrate] = useState([]);
   const answers = useRef([]);
   const saving = useRef(false);
 
@@ -92,6 +97,17 @@ export default function ChallengePlayScreen({ navigation, route }) {
     reminderOn(config.id).then((on) => setAskReminder(!on && config.days.some((d) => d.date > day.date))).catch(() => {});
     Promise.resolve(markDailyQuizCompleted()).catch(() => {});
     setResult({ ...saved, streak: streakOf(config, saved.results, toLocalDateKey()) });
+
+    // The first on-time play asks once for a leaderboard nickname; "Not now" is remembered.
+    if (saved.onTime && leaderboardAudience(audience)) {
+      getNickname().then((name) => setAskNickname(name === null)).catch(() => {});
+    }
+    // Badges earned by this play, celebrated once.
+    const fresh = newBadges(badgesFor(config, saved.results), await loadSeenBadges(config.id));
+    if (fresh.length) {
+      setCelebrate(fresh);
+      markBadgesSeen(config.id, fresh.map((b) => b.id)).catch(() => {});
+    }
   };
 
   const share = () => {
@@ -161,10 +177,30 @@ export default function ChallengePlayScreen({ navigation, route }) {
           {result.streak ? (
             <Text className="mt-2 text-[15px] font-sg-semibold text-[#F4EFE2]">🔥 {result.streak}-day streak</Text>
           ) : null}
+          {result.board?.me ? (
+            <Text className="mt-1 text-[15px] font-sg-bold text-[#F2B632]">
+              🏆 #{result.board.me.rank} in {classLabel(classValue)} this week
+            </Text>
+          ) : null}
           {result.problem ? (
             <Text className="mt-3 text-center text-[13px] leading-[19px] font-sg-medium text-[#B5C6BB]">{PROBLEM_TEXT[result.problem]}</Text>
           ) : null}
         </View>
+
+        <BadgeCelebration badges={celebrate} onClose={() => setCelebrate([])} />
+
+        {askNickname ? (
+          <View className="mt-3">
+            <NicknameCard
+              audience={audience}
+              results={result.results}
+              onDone={({ joined, me }) => {
+                setAskNickname(false);
+                if (joined && me) setResult((r) => ({ ...r, board: { ...(r.board || {}), me } }));
+              }}
+            />
+          </View>
+        ) : null}
 
         <Pressable
           onPress={share}
@@ -203,10 +239,20 @@ export default function ChallengePlayScreen({ navigation, route }) {
           </>
         ) : null}
 
+        {leaderboardAudience(audience) ? (
+          <Pressable
+            onPress={() => navigation.navigate("LeaderboardScreen", { stateBoard, classValue })}
+            accessibilityRole="button"
+            className="mt-6 min-h-[52px] flex-row items-center justify-center rounded-[14px] border-2 border-[#14342A] active:opacity-80"
+          >
+            <Text className="text-[17px] font-sg-bold text-[#14342A]">🏆 See the {classLabel(classValue)} leaderboard</Text>
+          </Pressable>
+        ) : null}
+
         <Pressable
           onPress={leave}
           accessibilityRole="button"
-          className="mt-6 min-h-[52px] items-center justify-center rounded-[14px] bg-[#F2B632] active:opacity-90"
+          className="mt-3 min-h-[52px] items-center justify-center rounded-[14px] bg-[#F2B632] active:opacity-90"
         >
           <Text className="text-[17px] font-sg-bold text-[#14342A]">Back to challenge</Text>
         </Pressable>

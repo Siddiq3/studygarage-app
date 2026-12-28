@@ -922,6 +922,7 @@ import NmmsExamScreen from "./src/features/nmms/NmmsExamScreen";
 import Ssc100DayScreen from "./src/features/ssc100/Ssc100DayScreen";
 import ChallengeScreen from "./src/features/challenge/ChallengeScreen";
 import ChallengePlayScreen from "./src/features/challenge/ChallengePlayScreen";
+import LeaderboardScreen from "./src/features/challenge/LeaderboardScreen";
 import Ssc100CalendarScreen from "./src/features/ssc100/Ssc100CalendarScreen";
 import Ssc100SubjectScreen from "./src/features/ssc100/Ssc100SubjectScreen";
 import Ssc27SubjectScreen, { Ssc27ListScreen, Ssc27PdfScreen } from "./src/features/ssc27/Ssc27SubjectScreen";
@@ -1094,6 +1095,11 @@ const MainStackNavigator1 = () => {
       <Stack.Screen
         name="ChallengePlayScreen"
         component={ChallengePlayScreen}
+        options={{ headerShown: false }}
+      />
+      <Stack.Screen
+        name="LeaderboardScreen"
+        component={LeaderboardScreen}
         options={{ headerShown: false }}
       />
       <Stack.Screen

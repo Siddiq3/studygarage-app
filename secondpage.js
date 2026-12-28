@@ -71,6 +71,7 @@ import ReviewPromptPopup from "./src/components/review/ReviewPromptPopup";
 import MiniToast from "./src/components/ui/MiniToast";
 import PromoCard from "./src/components/promo/PromoCard";
 import ChallengeCard from "./src/features/challenge/ChallengeCard";
+import { syncAudienceTags } from "./src/services/push/audienceTags";
 import { useDailyCheckIn } from "./src/hooks/useDailyCheckIn";
 import useDailyClaimGate from "./src/hooks/useDailyClaimGate";
 import { localStore } from "./src/services/storage/localStore";
@@ -183,6 +184,11 @@ const SecondPage = ({ route, navigation }) => {
   const avatar = routeParams?.avatar || "boy";
   const walletPulseOnce = routeParams?.walletPulseOnce === true;
   const { playSound } = useAppSound();
+
+  // Board and class as OneSignal tags, so a push can target e.g. "AP 9th".
+  useEffect(() => {
+    syncAudienceTags(stateBoard, classValue).catch(() => {});
+  }, [classValue, stateBoard]);
 
   const drawerTapGuardRef = useRef(0);
   const drawerCloseTokenRef = useRef(0);

@@ -4,7 +4,8 @@ import * as Notifications from "expo-notifications";
 import { addCoins } from "../../wallet/walletStore";
 import { buildClassFileUrl } from "../../utils/quizDataUrl";
 import { toLocalDateKey } from "../../utils/dateKey";
-import { coinsPerDay, dayLabel, isValidConfig } from "./challengeLogic";
+import { coinsPerDay, dayLabel, pickChallenge } from "./challengeLogic";
+import { reportDay } from "./leaderboardApi";
 
 // Daily Challenge storage. Files are kept on the phone so the challenge opens offline; a copy older than
 // REFRESH_MS is shown at once and refreshed for next time. Results and the reminder choice are per challenge id.
@@ -36,11 +37,12 @@ async function loadFile(audience, path, maxAge = REFRESH_MS) {
   return saved.data;
 }
 
-// The class's challenge, or null when it has none (no file, or a file the app cannot use).
+// The class's current challenge, or null when it has none (no file, a file the app cannot use, or all over).
+// challenge.json may chain the next one with "next", so FA-3 hands over to SSC 2027 on its own.
 export async function loadChallenge(audience) {
   try {
-    const config = await loadFile(audience, "challenge.json");
-    return isValidConfig(config) ? config : null;
+    const file = await loadFile(audience, "challenge.json");
+    return pickChallenge(file, toLocalDateKey());
   } catch (_error) {
     return null;
   }
@@ -65,8 +67,9 @@ async function trustedToday(audience) {
   }
 }
 
-// Saves a finished day and pays its coins when it is the first play of a day on its own date.
-// Returns { results, coins, onTime, problem: null | "offline" | "timeWrong" }.
+// Saves a finished day and pays its coins when it is the first play of a day on its own date, and sends that
+// day's first score to the class leaderboard and "played today" count.
+// Returns { results, coins, onTime, problem: null | "offline" | "timeWrong", board: null | { me, counted } }.
 export async function saveResult(audience, config, day, score, total, subjects = {}) {
   const results = await loadResults(config.id);
   const before = results[day.date];
@@ -103,8 +106,10 @@ export async function saveResult(audience, config, day, score, total, subjects =
     }).catch(() => null);
     if (paid?.applied) coins = amount;
   }
+  // Only a play that just became on time is sent; the server keeps one score per device per day anyway.
+  const board = onTime && !before?.onTime ? await reportDay(audience, day, next[day.date].first).catch(() => null) : null;
   syncReminders(config, next).catch(() => {});
-  return { results: next, coins, onTime, problem };
+  return { results: next, coins, onTime, problem, board };
 }
 
 // Reminders -----------------------------------------------------------------------------------------------
