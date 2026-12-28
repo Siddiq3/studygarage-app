@@ -4,11 +4,13 @@ import { audienceSlugs } from "../../utils/quizDataUrl";
 import { toLocalDateKey } from "../../utils/dateKey";
 import { isoWeek } from "./challengeLogic";
 
-// Weekly class leaderboard and "students played today", on the same Vercel server as redeem and nmms-count
-// (studygarage-redeem-api/api/leaderboard.js). What leaves the phone: board, class, day, score, a random id made
+// Weekly class leaderboard and "students played today", on Cloudflare Workers + D1
+// (studygarage-redeem-api/leaderboard-worker). What leaves the phone: board, class, day, score, a random id made
 // here, and a nickname only if the student typed one. No name, phone or email.
-const API_URL = (process.env.EXPO_PUBLIC_REDEEM_API_URL || "").replace(/\/api\/redeem$/, "/api/leaderboard");
-const ENABLED = API_URL.endsWith("/api/leaderboard");
+// EXPO_PUBLIC_LEADERBOARD_URL in .env, e.g. https://studygarage-leaderboard.<subdomain>.workers.dev/leaderboard.
+// Without it the leaderboard, the nickname prompt and the played-today line stay hidden.
+const API_URL = (process.env.EXPO_PUBLIC_LEADERBOARD_URL || "").trim();
+const ENABLED = /^https:\/\/\S+$/.test(API_URL);
 const BOARDS = ["andhra-pradesh", "telangana", "karnataka"];
 const CLASSES = /^(6|7|8|9|10)thclass$/;
 
