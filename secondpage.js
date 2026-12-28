@@ -70,6 +70,7 @@ import StreakIntroPopup from "./src/components/streak/StreakIntroPopup";
 import ReviewPromptPopup from "./src/components/review/ReviewPromptPopup";
 import MiniToast from "./src/components/ui/MiniToast";
 import PromoCard from "./src/components/promo/PromoCard";
+import ChallengeCard from "./src/features/challenge/ChallengeCard";
 import { useDailyCheckIn } from "./src/hooks/useDailyCheckIn";
 import useDailyClaimGate from "./src/hooks/useDailyClaimGate";
 import { localStore } from "./src/services/storage/localStore";
@@ -1421,6 +1422,8 @@ const SecondPage = ({ route, navigation }) => {
               <>
 
             <FollowedCountdowns navigation={navigation} stateBoard={stateBoard} />
+
+            <ChallengeCard navigation={navigation} stateBoard={stateBoard} classValue={classValue} />
 
             <Animated.View
               className="mb-4"

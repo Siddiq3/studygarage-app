@@ -920,6 +920,8 @@ import MyReportScreen from "./src/features/jobs/MyReportScreen";
 import CommonPracticeScreen from "./src/features/jobs/CommonPracticeScreen";
 import NmmsExamScreen from "./src/features/nmms/NmmsExamScreen";
 import Ssc100DayScreen from "./src/features/ssc100/Ssc100DayScreen";
+import ChallengeScreen from "./src/features/challenge/ChallengeScreen";
+import ChallengePlayScreen from "./src/features/challenge/ChallengePlayScreen";
 import Ssc100CalendarScreen from "./src/features/ssc100/Ssc100CalendarScreen";
 import Ssc100SubjectScreen from "./src/features/ssc100/Ssc100SubjectScreen";
 import Ssc27SubjectScreen, { Ssc27ListScreen, Ssc27PdfScreen } from "./src/features/ssc27/Ssc27SubjectScreen";
@@ -1082,6 +1084,16 @@ const MainStackNavigator1 = () => {
       <Stack.Screen
         name="NmmsExamScreen"
         component={NmmsExamScreen}
+        options={{ headerShown: false }}
+      />
+      <Stack.Screen
+        name="ChallengeScreen"
+        component={ChallengeScreen}
+        options={{ headerShown: false }}
+      />
+      <Stack.Screen
+        name="ChallengePlayScreen"
+        component={ChallengePlayScreen}
         options={{ headerShown: false }}
       />
       <Stack.Screen
