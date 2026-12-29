@@ -5,7 +5,8 @@ import { addCoins } from "../../wallet/walletStore";
 import { buildClassFileUrl } from "../../utils/quizDataUrl";
 import { toLocalDateKey } from "../../utils/dateKey";
 import { coinsPerDay, dayLabel, pickChallenge } from "./challengeLogic";
-import { reportDay } from "./leaderboardApi";
+// LEADERBOARD OFF: needs the Cloudflare server. To turn it on, uncomment every "LEADERBOARD OFF" part (see leaderboardApi.js).
+// import { reportDay } from "./leaderboardApi";
 
 // Daily Challenge storage. Files are kept on the phone so the challenge opens offline; a copy older than
 // REFRESH_MS is shown at once and refreshed for next time. Results and the reminder choice are per challenge id.
@@ -107,7 +108,9 @@ export async function saveResult(audience, config, day, score, total, subjects =
     if (paid?.applied) coins = amount;
   }
   // Only a play that just became on time is sent; the server keeps one score per device per day anyway.
-  const board = onTime && !before?.onTime ? await reportDay(audience, day, next[day.date].first).catch(() => null) : null;
+  // LEADERBOARD OFF
+  // const board = onTime && !before?.onTime ? await reportDay(audience, day, next[day.date].first).catch(() => null) : null;
+  const board = null;
   syncReminders(config, next).catch(() => {});
   return { results: next, coins, onTime, problem, board };
 }

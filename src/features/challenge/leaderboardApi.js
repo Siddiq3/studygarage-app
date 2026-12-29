@@ -4,6 +4,11 @@ import { audienceSlugs } from "../../utils/quizDataUrl";
 import { toLocalDateKey } from "../../utils/dateKey";
 import { isoWeek } from "./challengeLogic";
 
+// LEADERBOARD OFF since 3.8.0: nothing imports this file, so the app never calls the leaderboard server.
+// To turn it on: deploy leaderboard-worker (studygarage-redeem-api), set EXPO_PUBLIC_LEADERBOARD_URL in .env, and
+// uncomment the "LEADERBOARD OFF" parts in StackNavigation.js, challengeStore.js, ChallengeCard.js,
+// ChallengeScreen.js and ChallengePlayScreen.js.
+//
 // Weekly class leaderboard and "students played today", on Cloudflare Workers + D1
 // (studygarage-redeem-api/leaderboard-worker). What leaves the phone: board, class, day, score, a random id made
 // here, and a nickname only if the student typed one. No name, phone or email.
