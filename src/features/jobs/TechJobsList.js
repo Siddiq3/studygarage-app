@@ -5,7 +5,7 @@ import SGEmptyState from "../../design-system/components/SGEmptyState";
 import { GoodToKnow } from "../career/careerUi";
 import { COURSES } from "./jobsData";
 import { ChipRow, CompanyLetter, SectionTitle, Sheet } from "./jobsUi";
-import { daysBetween, isNew, isOpenToMe, listTechJobs, localDay, programsFor, TECH_FIELDS, TECH_STATUS } from "./techJobs";
+import { daysBetween, isNew, listTechJobs, localDay, programsFor, TECH_FIELDS, TECH_STATUS, yearsOf } from "./techJobs";
 import useTechJobs, { loadTechJobs } from "./techJobsStore";
 
 const PAGE = 10;
@@ -13,15 +13,18 @@ const STALE_DAYS = 7;
 const COURSE_NAMES = { any: "Any degree", mtech: "M.Tech" };
 const courseName = (id) => COURSE_NAMES[id] || COURSES.find((item) => item.id === id)?.label || id;
 const showDate = (date) => date.split("-").reverse().join("-");
-const workType = (job) => (job.type === "internship" ? "Internship" : "Full-time job");
 
 const STATUS_UI = {
-  [TECH_STATUS.FITS]: { label: "Matches your course", icon: "checkmark-circle", color: "#1C7C55" },
-  [TECH_STATUS.CHECK_FINAL]: { label: "Matches your course. Check if final year can apply", icon: "time", color: "#8A5B00" },
-  [TECH_STATUS.CHECK_COURSE]: { label: "Check the course rule in the posting", icon: "alert-circle", color: "#8A5B00" },
-  [TECH_STATUS.LATER]: { label: "Open when you finish your course", icon: "hourglass", color: "#2B6A8F" },
-  [TECH_STATUS.OTHER_BATCH]: { label: "For another passing year", icon: "close-circle", color: "#5F6A63" },
-  [TECH_STATUS.OTHER_COURSE]: { label: "Not eligible with this course", icon: "close-circle", color: "#5F6A63" },
+  [TECH_STATUS.FITS]: { label: "Matches your degree", icon: "checkmark-circle", color: "#1C7C55" },
+  [TECH_STATUS.CHECK_FINAL]: { label: "Matches your degree. Check if final year can apply", icon: "time", color: "#8A5B00" },
+  [TECH_STATUS.NOT_STATED]: { label: "Matches your experience. The company does not name a degree", icon: "checkmark-circle-outline", color: "#0F6E78" },
+};
+
+// "Fresher", "Fresher to 2 years", "3 to 5 years", "5+ years"
+const yearsText = ({ minYears, maxYears }, t) => {
+  if (!maxYears) return minYears ? t("{min}+ years", { min: minYears }) : t("Fresher");
+  if (!minYears && maxYears === 1) return t("Fresher to 1 year");
+  return minYears ? t("{min} to {max} years", { min: minYears, max: maxYears }) : t("Fresher to {max} years", { max: maxYears });
 };
 
 const open = (url) => Linking.openURL(url).catch(() => {});
@@ -31,10 +34,10 @@ const postedText = (job, today, t) => {
   return days <= 0 ? t("Posted today") : days === 1 ? t("Posted yesterday") : t("Posted {count} days ago", { count: days });
 };
 
-// How many company openings this student can look at, for the tab and the home page.
+// The company openings that fit this student, for the tab and the home page.
 export function useOpenTechJobs(profile) {
   const { jobs } = useTechJobs();
-  return listTechJobs(jobs, profile, localDay()).filter(({ status }) => isOpenToMe(status));
+  return listTechJobs(jobs, profile, localDay());
 }
 
 export function TechJobRow({ job, today, t }) {
@@ -67,7 +70,7 @@ function Fact({ label, value }) {
   );
 }
 
-function TechJobCard({ job, status, hasProfile, today, t }) {
+function TechJobCard({ job, status, today, t }) {
   const [more, setMore] = useState(false);
   const ui = STATUS_UI[status];
   const courses = job.courses.map((id) => t(courseName(id))).join(", ");
@@ -83,20 +86,18 @@ function TechJobCard({ job, status, hasProfile, today, t }) {
       </View>
 
       <Text className="mt-2.5 text-[14px] leading-[21px] font-sg-medium text-sg-text">
-        {[t(workType(job)), job.locations.join(", ")].join(", ")}
+        {[job.type === "internship" ? t("Internship") : yearsText(job, t), job.locations.join(", ")].join(", ")}
       </Text>
-      {hasProfile ? (
-        <View className="mt-1 flex-row items-start">
-          <Ionicons name={ui.icon} size={16} color={ui.color} style={{ marginTop: 2 }} />
-          <Text className="ml-1.5 flex-1 text-[14px] leading-[21px] font-sg-bold" style={{ color: ui.color }}>{t(ui.label)}</Text>
-        </View>
-      ) : null}
+      <View className="mt-1 flex-row items-start">
+        <Ionicons name={ui.icon} size={16} color={ui.color} style={{ marginTop: 2 }} />
+        <Text className="ml-1.5 flex-1 text-[14px] leading-[21px] font-sg-bold" style={{ color: ui.color }}>{t(ui.label)}</Text>
+      </View>
 
       {more ? (
         <View className="mt-2 border-t border-sg-border">
           {courses ? <Fact label={t("Courses")} value={courses} /> : null}
           {job.batch.length ? <Fact label={t("Passing year")} value={job.batch.join(", ")} /> : null}
-          {job.experience ? <Fact label={t("Experience")} value={t(job.experience)} /> : null}
+          {job.type === "job" ? <Fact label={t("Experience")} value={yearsText(job, t)} /> : null}
           {job.asks ? <Fact label={t("What the company asks")} value={job.asks} /> : null}
           {job.premier ? <Fact label={t("Colleges")} value={t("Asks for selected colleges. Read the posting.")} /> : null}
           {job.lastDate ? <Fact label={t("Last date")} value={showDate(job.lastDate)} /> : null}
@@ -135,16 +136,16 @@ export default function TechJobsList({ profile, t }) {
   const [field, setField] = useState(null);
   const [internsOnly, setInternsOnly] = useState(false);
   const [limit, setLimit] = useState(PAGE);
-  const [showOther, setShowOther] = useState(false);
   const today = localDay();
 
-  const inType = listTechJobs(jobs, profile, today).filter(({ job }) => !internsOnly || job.type === "internship");
-  const openInType = inType.filter(({ status }) => isOpenToMe(status));
-  const forMe = openInType.filter(({ job }) => !field || job.field === field);
-  const others = inType.filter(({ job, status }) => !isOpenToMe(status) && (!field || job.field === field));
-  const countField = (id) => openInType.filter(({ job }) => job.field === id).length;
-  const officialPages = programsFor(programs, profile);
-  const card = ({ job, status }) => <TechJobCard key={job.id} job={job} status={status} hasProfile={Boolean(profile)} today={today} t={t} />;
+  const isFresher = yearsOf(profile) === 0;
+  const mine = listTechJobs(jobs, profile, today);
+  const inType = mine.filter(({ job }) => !internsOnly || job.type === "internship");
+  const forMe = inType.filter(({ job }) => !field || job.field === field);
+  const countField = (id) => inType.filter(({ job }) => job.field === id).length;
+  // Campus drives are for freshers.
+  const officialPages = isFresher ? programsFor(programs, profile) : [];
+  const card = ({ job, status }) => <TechJobCard key={job.id} job={job} status={status} today={today} t={t} />;
 
   return (
     <>
@@ -162,7 +163,7 @@ export default function TechJobsList({ profile, t }) {
               setLimit(PAGE);
             }}
             options={[
-              { value: null, label: t("All jobs"), count: openInType.length },
+              { value: null, label: t("All jobs"), count: inType.length },
               ...TECH_FIELDS.filter((item) => item.id === field || countField(item.id)).map((item) => ({ value: item.id, label: t(item.label), count: countField(item.id) })),
             ]}
           />
@@ -171,36 +172,29 @@ export default function TechJobsList({ profile, t }) {
               {updatedOn ? t("Updated on {date}", { date: showDate(updatedOn) }) : ""}
               {updatedOn && daysBetween(updatedOn, today) > STALE_DAYS ? `. ${t("This list is old. Some jobs may be closed.")}` : ""}
             </Text>
-            <Pressable
-              onPress={() => {
-                setInternsOnly((value) => !value);
-                setLimit(PAGE);
-              }}
-              accessibilityRole="checkbox"
-              accessibilityState={{ checked: internsOnly }}
-              className="min-h-[44px] flex-row items-center active:opacity-70"
-            >
-              <Ionicons name={internsOnly ? "checkbox" : "square-outline"} size={22} color="#0F6E78" />
-              <Text className="ml-2 text-[14px] leading-[20px] font-sg-bold text-sg-text">{t("Internships only")}</Text>
-            </Pressable>
+            {isFresher ? (
+              <Pressable
+                onPress={() => {
+                  setInternsOnly((value) => !value);
+                  setLimit(PAGE);
+                }}
+                accessibilityRole="checkbox"
+                accessibilityState={{ checked: internsOnly }}
+                className="min-h-[44px] flex-row items-center active:opacity-70"
+              >
+                <Ionicons name={internsOnly ? "checkbox" : "square-outline"} size={22} color="#0F6E78" />
+                <Text className="ml-2 text-[14px] leading-[20px] font-sg-bold text-sg-text">{t("Internships only")}</Text>
+              </Pressable>
+            ) : null}
           </View>
 
           {forMe.slice(0, limit).map(card)}
-          {!forMe.length ? <SGEmptyState title={t("No openings here right now")} subtitle={t("Try another type of work, or check the official fresher pages below.")} /> : null}
+          {!forMe.length ? <SGEmptyState title={t("No openings here right now")} subtitle={t("New jobs are added every morning. You can also change your course or experience at the top.")} /> : null}
           {forMe.length > limit ? (
             <Pressable onPress={() => setLimit(limit + PAGE)} accessibilityRole="button" className="mb-2 min-h-[48px] items-center justify-center rounded-[14px] border border-sg-border active:bg-sg-bg2">
               <Text className="text-[15px] font-sg-bold text-sg-text">{t("Show more")}</Text>
             </Pressable>
           ) : null}
-          {others.length ? (
-            <Pressable onPress={() => setShowOther((value) => !value)} accessibilityRole="button" className="mb-2 min-h-[48px] items-center justify-center active:opacity-60">
-              <Text className="text-[14px] font-sg-bold text-[#0F6E78]">
-                {t(showOther ? "Hide jobs not open to you" : "Show {count} jobs not open to you", { count: others.length })}
-              </Text>
-            </Pressable>
-          ) : null}
-          {showOther ? others.map(card) : null}
-
           {officialPages.length ? (
             <View className="mt-4">
               <SectionTitle title={t("Official fresher pages")} hint={t("Big companies open drives here. See what is open now.")} />

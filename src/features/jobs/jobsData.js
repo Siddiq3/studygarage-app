@@ -327,6 +327,11 @@ export const STAGES = [
   { id: "completed", label: "Degree completed" },
 ];
 
+// Asked only after the course is finished. 10 stands for 10 or more.
+export const EXPERIENCE_YEARS = Array.from({ length: 11 }, (_, years) => years);
+export const experienceLabel = (years, t) =>
+  !years ? t("Fresher") : years >= 10 ? t("{count}+ years", { count: 10 }) : years === 1 ? t("1 year") : t("{count} years", { count: years });
+
 // Company drives are often for one passing year only.
 export const passYears = (now = new Date()) => Array.from({ length: 8 }, (_, index) => now.getFullYear() - 3 + index);
 

@@ -186,7 +186,7 @@ export function CollegeBody({ navigation, stateBoard, classValue, onCommunity, p
     : [];
 
   const fitting = profile
-    ? jobsForState(stateBoard).filter((item) => !item.company && checkJob(item, profile, JOB_EXAMS.find((exam) => exam.id === item.examId)).status !== STATUS.NOT_ELIGIBLE)
+    ? jobsForState(stateBoard).filter((item) => !item.company && ![STATUS.NOT_ELIGIBLE, STATUS.AGE_LIMIT].includes(checkJob(item, profile, JOB_EXAMS.find((exam) => exam.id === item.examId)).status))
     : [];
   // The target job is already the ticket, so only the other goals are listed here.
   const goalExams = profile ? JOB_EXAMS.filter((exam) => goals[exam.id] && exam.id !== target.exam?.id) : [];
@@ -201,7 +201,7 @@ export function CollegeBody({ navigation, stateBoard, classValue, onCommunity, p
 
       <View className="mb-6 mt-1 flex-row" style={{ gap: 12 }}>
         <Door icon="business" color="#2B6A8F" title={t("Government jobs")} count={fitting.length ? t("{count} jobs", { count: fitting.length }) : t("Exams, banks, railways and more")} onPress={() => openJobs({ tab: "government" })} />
-        <Door icon="laptop" color="#0F6E78" title={t("Company jobs")} count={companyJobs.length ? t("{count} openings", { count: companyJobs.length }) : t("Fresher jobs and internships")} onPress={() => openJobs({ tab: "company" })} />
+        <Door icon="laptop" color="#0F6E78" title={t("Company jobs")} count={companyJobs.length ? t("{count} openings", { count: companyJobs.length }) : t("Fresher and experienced")} onPress={() => openJobs({ tab: "company" })} />
       </View>
 
       <FollowedCountdowns navigation={navigation} stateBoard={stateBoard} />

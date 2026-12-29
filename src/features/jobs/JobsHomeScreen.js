@@ -12,7 +12,7 @@ import JobRow from "./JobRow";
 import SGSelect from "../../design-system/components/SGSelect";
 import { ChipGrid, ChipRow, MainButton, SectionTitle, Sheet, SheetRow, Tabs } from "./jobsUi";
 import TechJobsList from "./TechJobsList";
-import { BRANCHES, BSC_SUBJECTS, COURSES, goalProgress, INTER_GROUP_CHOICES, isProfileOutdated, JOB_EXAMS, passYears, STAGES } from "./jobsData";
+import { BRANCHES, BSC_SUBJECTS, COURSES, EXPERIENCE_YEARS, experienceLabel, goalProgress, INTER_GROUP_CHOICES, isProfileOutdated, JOB_EXAMS, passYears, STAGES } from "./jobsData";
 import useJobStore from "./useJobStore";
 
 const AGE_MIN = 17;
@@ -34,9 +34,10 @@ function ProfileForm({ initial, classValue, onSave, t }) {
   const [branch, setBranch] = useState(initial?.branch || null);
   const [stage, setStage] = useState(initial?.stage || null);
   const [passYear, setPassYear] = useState(initial?.passYear ?? null);
+  const [experience, setExperience] = useState(initial?.experience ?? null);
   const [age, setAge] = useState(initial?.age ?? null);
   const branchChoices = course === "btech" ? BRANCHES : course === "bsc" ? BSC_SUBJECTS : null;
-  const ready = course && stage && (!branchChoices || branch) && (!isInter || interGroup);
+  const ready = course && stage && (!branchChoices || branch) && (!isInter || interGroup) && (isInter || stage !== "completed" || experience != null);
   const toOptions = (items) => items.map((item) => ({ value: item.id, label: t(item.label) }));
 
   return (
@@ -61,6 +62,14 @@ function ProfileForm({ initial, classValue, onSave, t }) {
       ) : null}
       {isInter ? <ChipGrid title={t("Your Inter group")} value={interGroup} options={toOptions(INTER_GROUP_CHOICES)} onChange={setInterGroup} /> : null}
       <ChipGrid title={t(isInter ? "Where are you in Inter?" : "Where are you in your degree?")} value={stage} options={toOptions(isInter ? INTER_STAGES : STAGES)} onChange={setStage} />
+      {!isInter && stage === "completed" ? (
+        <ChipGrid
+          title={t("Your work experience")}
+          value={experience}
+          options={EXPERIENCE_YEARS.map((years) => ({ value: years, label: experienceLabel(years, t) }))}
+          onChange={setExperience}
+        />
+      ) : null}
       {isInter ? null : (
         <ChipGrid
           title={t("Your passing year (optional)")}
@@ -88,7 +97,7 @@ function ProfileForm({ initial, classValue, onSave, t }) {
       <MainButton
         label={t("See jobs for me")}
         disabled={!ready}
-        onPress={() => onSave({ course, branch: branchChoices ? branch : null, interGroup, stage, passYear: isInter ? null : passYear, age })}
+        onPress={() => onSave({ course, branch: branchChoices ? branch : null, interGroup, stage, passYear: isInter ? null : passYear, experience: stage === "completed" ? experience : null, age })}
       />
     </>
   );
@@ -118,29 +127,26 @@ export function GoalCard({ exam, goal, profile, onPress, t }) {
   );
 }
 
-// Best news first. A group is only a heading: each row still says the exact rule.
+// Jobs the student cannot get (another course, or outside the age limit) are left out. Best news first. A group is only a heading: each row still says the exact rule.
 const GROUPS = [
   { title: "You can apply", statuses: [STATUS.ELIGIBLE_NOW, STATUS.FINAL_YEAR] },
   { title: "Check the rules first", statuses: [STATUS.CHECK_MARKS, STATUS.CHECK_NOTICE, STATUS.UNVERIFIED, STATUS.COMPANY_RULES] },
   { title: "Later", statuses: [STATUS.AFTER_RESULT, STATUS.THIRD_YEAR, STATUS.LATER, STATUS.AFTER_DEGREE] },
-  { title: "Not open to you", statuses: [STATUS.AGE_LIMIT, STATUS.NOT_ELIGIBLE], hidden: true },
 ];
 const GROUP_PREVIEW = 6;
 
-function JobGroup({ title, rows, hidden, onOpen, t }) {
+function JobGroup({ title, rows, onOpen, t }) {
   const [all, setAll] = useState(false);
-  const shown = all ? rows : rows.slice(0, hidden ? 0 : GROUP_PREVIEW);
-  const canToggle = rows.length > (hidden ? 0 : GROUP_PREVIEW);
+  const shown = all ? rows : rows.slice(0, GROUP_PREVIEW);
+  const canToggle = rows.length > GROUP_PREVIEW;
   return (
     <View>
       <SectionTitle title={`${t(title)} (${rows.length})`} action={canToggle ? t(all ? "Show less" : "Show all") : null} onAction={() => setAll((value) => !value)} />
-      {shown.length ? (
-        <Sheet>
-          {shown.map(({ job, result }) => (
-            <JobRow key={job.id} flat job={job} result={result} t={t} onPress={() => onOpen(job)} />
-          ))}
-        </Sheet>
-      ) : null}
+      <Sheet>
+        {shown.map(({ job, result }) => (
+          <JobRow key={job.id} flat job={job} result={result} t={t} onPress={() => onOpen(job)} />
+        ))}
+      </Sheet>
     </View>
   );
 }
@@ -168,7 +174,7 @@ export default function JobsHomeScreen({ navigation, route }) {
   const allResults = jobsForState(stateBoard)
     .map((job) => ({ job, result: checkJob(job, profile, JOB_EXAMS.find((exam) => exam.id === job.examId)) }))
     .sort(byStatus);
-  const isOpen = ({ result }) => result.status !== STATUS.NOT_ELIGIBLE;
+  const isOpen = ({ result }) => ![STATUS.NOT_ELIGIBLE, STATUS.AGE_LIMIT].includes(result.status);
   const showsRoles = ready && hasCompanyTab;
   const results = allResults.filter(({ job }) => !showsRoles || !job.company);
   const roles = allResults.filter((row) => row.job.company && isOpen(row));
@@ -193,7 +199,7 @@ export default function JobsHomeScreen({ navigation, route }) {
             >
               <Ionicons name="school" size={18} color="#F2B632" />
               <Text className="ml-2.5 flex-1 pr-3 text-[15px] leading-[21px] font-sg-semibold text-[#F4EFE2]">
-                {[t(courseLabel), branchLabel ? t(branchLabel) : null, t(stageLabel)].filter(Boolean).join(", ")}
+                {[t(courseLabel), branchLabel ? t(branchLabel) : null, t(stageLabel), profile?.stage === "completed" && hasCompanyTab ? (profile.experience ? `${t("Experience")}: ${experienceLabel(profile.experience, t)}` : t("Fresher")) : null].filter(Boolean).join(", ")}
               </Text>
               <Text className="text-[15px] font-sg-bold text-[#F2B632]">{t("Change")}</Text>
             </Pressable>
@@ -258,7 +264,7 @@ export default function JobsHomeScreen({ navigation, route }) {
           {category ? null : <FollowedCountdowns navigation={navigation} stateBoard={stateBoard} />}
 
           {groups.map((group) => (
-            <JobGroup key={`${group.title}-${category}`} title={group.title} rows={group.rows} hidden={group.hidden} onOpen={open} t={t} />
+            <JobGroup key={`${group.title}-${category}`} title={group.title} rows={group.rows} onOpen={open} t={t} />
           ))}
 
           <Sheet className="mb-4 mt-2">
