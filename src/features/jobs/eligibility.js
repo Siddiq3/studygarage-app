@@ -56,6 +56,9 @@ export const checkEligibility = (exam, profile) => {
 
 const LEVEL_OF = { inter: "inter", iti: "iti", polytechnic: "diploma", btech: "btech" };
 const levelOf = (course) => LEVEL_OF[course] || "degree";
+// MCA and MBA are Master's degrees, so every rule written for "masters" covers them.
+const MASTERS = ["masters", "mca", "mba"];
+const isMasters = (course) => MASTERS.includes(course);
 
 const clauseMatches = (clause, profile) => {
   const level = levelOf(profile?.course);
@@ -75,7 +78,7 @@ const clauseMatches = (clause, profile) => {
       return !clause.branches || !profile.branch || clause.branches.includes(branch) || clause.branches.includes(profile.branch);
     case "degree":
       if (level !== "degree") return false;
-      if (clause.courses && !clause.courses.includes(profile.course)) return false;
+      if (clause.courses && !clause.courses.includes(profile.course) && !(isMasters(profile.course) && clause.courses.includes("masters"))) return false;
       return !clause.subjects || !profile.branch || clause.subjects.includes(profile.branch);
     default:
       return false;
@@ -99,7 +102,9 @@ export const checkJob = (job, profile, exam) => {
 
   // A lower qualification is already passed, so the stage of the current course does not matter.
   // A Master's student already holds the bachelor's degree these jobs ask for.
-  const needsCurrentCourse = profile?.course !== "masters" && matched.every((clause) => clause.level === level);
+  // A job that names the Master's course itself still needs that course finished.
+  const alreadyHeld = (clause) => clause.level !== level || (isMasters(profile?.course) && !clause.courses);
+  const needsCurrentCourse = !matched.some(alreadyHeld);
   const age = Number(profile?.age);
   const tooYoung = age && job.ageMin && age < job.ageMin && !(needsCurrentCourse && profile?.stage === "early");
   if (tooYoung || (age && job.ageMax && age > job.ageMax)) return { status: STATUS.AGE_LIMIT, posts: [] };

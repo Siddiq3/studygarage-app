@@ -12,6 +12,7 @@ import { GoalCard } from "./JobsHomeScreen";
 import useDayPlans, { findDayPlans } from "./dayPlan";
 import usePrepPlans, { findPrepPlan } from "./prepStart";
 import { openJob, useTargetJob } from "./TargetJob";
+import { TechJobsButton } from "./TechJobsScreen";
 import useJobStore from "./useJobStore";
 
 // One clear next step: set up, pick a target job, or carry on preparing for it.
@@ -136,6 +137,7 @@ export function CollegeBody({ navigation, stateBoard, classValue, onCommunity, p
 
   return (
     <>
+      <TechJobsButton navigation={navigation} stateBoard={stateBoard} classValue={classValue} t={t} />
       <FollowedCountdowns navigation={navigation} stateBoard={stateBoard} />
 
       {goalExams.length ? (

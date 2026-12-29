@@ -11,7 +11,8 @@ import { JOB_CATEGORIES, JOBS, jobsForState } from "./jobsCatalog";
 import { FollowedCountdowns, UpcomingDates } from "./ExamCountdown";
 import JobRow from "./JobRow";
 import SGSelect from "../../design-system/components/SGSelect";
-import { BRANCHES, BSC_SUBJECTS, COURSES, goalProgress, INTER_GROUP_CHOICES, isProfileOutdated, JOB_EXAMS, STAGES } from "./jobsData";
+import { TechJobsButton } from "./TechJobsScreen";
+import { BRANCHES, BSC_SUBJECTS, COURSES, goalProgress, INTER_GROUP_CHOICES, isProfileOutdated, JOB_EXAMS, passYears, STAGES } from "./jobsData";
 import useJobStore from "./useJobStore";
 
 const AGE_MIN = 17;
@@ -32,6 +33,7 @@ function ProfileForm({ initial, classValue, onSave, t }) {
   const [course, setCourse] = useState(isBTech ? "btech" : isInter ? "inter" : initial?.course || null);
   const [branch, setBranch] = useState(initial?.branch || null);
   const [stage, setStage] = useState(initial?.stage || null);
+  const [passYear, setPassYear] = useState(initial?.passYear ?? null);
   const [age, setAge] = useState(initial?.age ?? null);
   const branchChoices = course === "btech" ? BRANCHES : course === "bsc" ? BSC_SUBJECTS : null;
   const ready = course && stage && (!branchChoices || branch) && (!isInter || interGroup);
@@ -78,6 +80,15 @@ function ProfileForm({ initial, classValue, onSave, t }) {
         options={toOptions(isInter ? INTER_STAGES : STAGES)}
         onChange={setStage}
       />
+      {isInter ? null : (
+        <SGSelect
+          label={t("Your passing year (optional)")}
+          placeholder={t("Many company jobs are for one passing year")}
+          value={passYear}
+          options={passYears().map((item) => ({ value: item, label: String(item) }))}
+          onChange={setPassYear}
+        />
+      )}
       <SGSelect
         label={t("Your age (optional)")}
         placeholder={t("Used only on this phone, to check age limits.")}
@@ -88,7 +99,7 @@ function ProfileForm({ initial, classValue, onSave, t }) {
 
       <Pressable
         disabled={!ready}
-        onPress={() => onSave({ course, branch: branchChoices ? branch : null, interGroup, stage, age })}
+        onPress={() => onSave({ course, branch: branchChoices ? branch : null, interGroup, stage, passYear: isInter ? null : passYear, age })}
         accessibilityRole="button"
         accessibilityState={{ disabled: !ready }}
         className={`mt-1 min-h-[56px] items-center justify-center rounded-[16px] px-4 ${ready ? "bg-[#F2B632]" : "bg-sg-bg2"}`}
@@ -124,11 +135,11 @@ export function GoalCard({ exam, goal, profile, onPress, t }) {
 }
 
 export default function JobsHomeScreen({ navigation, route }) {
-  const { stateBoard, classValue, category: initialCategory } = route?.params || {};
+  const { stateBoard, classValue, category: initialCategory, editProfile } = route?.params || {};
   const { lang, t, setLanguage } = useCareerLanguage(stateBoard);
   const { ready, profile, goals, saved, saveProfile } = useJobStore();
   const showAd = useCareerInterstitial();
-  const [editing, setEditing] = useState(false);
+  const [editing, setEditing] = useState(Boolean(editProfile));
   const [category, setCategory] = useState(initialCategory || null);
   const [showClosed, setShowClosed] = useState(false);
   const outdated = isProfileOutdated(profile, classValue);
@@ -181,6 +192,8 @@ export default function JobsHomeScreen({ navigation, route }) {
           onSave={(next) => {
             saveProfile(next);
             setEditing(false);
+            // Opened from the fresher jobs page only to change the course: go back to it.
+            if (editProfile) navigation.goBack();
           }}
         />
       ) : (
@@ -217,6 +230,8 @@ export default function JobsHomeScreen({ navigation, route }) {
             <Text className="text-[15px] font-sg-bold text-sg-muted">{savedCount}</Text>
             <Ionicons name="chevron-forward" size={18} color="#5F6A63" style={{ marginLeft: 6 }} />
           </Pressable>
+
+          {profile.course === "inter" ? null : <TechJobsButton navigation={navigation} stateBoard={stateBoard} classValue={classValue} t={t} />}
 
           <FollowedCountdowns navigation={navigation} stateBoard={stateBoard} />
           <UpcomingDates
