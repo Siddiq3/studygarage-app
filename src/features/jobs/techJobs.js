@@ -86,12 +86,16 @@ export const matchTechJob = (job, profile) => {
   return TECH_STATUS.FITS;
 };
 
-// Best match first, then newest. Openings past their last date go away even on an old offline copy.
+// A CSE student looks for software first, an MBA student for business roles.
+const BUSINESS_COURSES = ["mba", "bba", "bcom", "ba"];
+const wantedFirst = (job, profile) => (profile && (job.field === "business") === BUSINESS_COURSES.includes(profile.course) ? 0 : 1);
+
+// Best match first, then the student's own field, then newest. Openings past their last date go away even on an old offline copy.
 export const listTechJobs = (jobs, profile, today) =>
   jobs
     .filter((job) => !job.lastDate || job.lastDate >= today)
     .map((job) => ({ job, status: matchTechJob(job, profile) }))
-    .sort((a, b) => ORDER.indexOf(a.status) - ORDER.indexOf(b.status) || b.job.postedOn.localeCompare(a.job.postedOn));
+    .sort((a, b) => ORDER.indexOf(a.status) - ORDER.indexOf(b.status) || wantedFirst(a.job, profile) - wantedFirst(b.job, profile) || b.job.postedOn.localeCompare(a.job.postedOn));
 
 export const programsFor = (programs, profile) =>
   programs.filter((item) => !profile || !item.courses.length || item.courses.includes(profile.course) || ["masters", "other"].includes(profile.course));

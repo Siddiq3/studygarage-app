@@ -34,6 +34,9 @@ assert.ok(isOpenToMe(S.LATER) && !isOpenToMe(S.OTHER_BATCH));
 
 const list = listTechJobs([job({ id: "old", lastDate: "2026-12-01" }), job({ id: "check" }), job({ id: "fit", courses: ["any"], postedOn: "2026-11-01" })], me("bca", "completed"), "2026-12-29");
 assert.deepEqual(list.map((item) => item.job.id), ["fit", "check"]);
+const fields = [job({ id: "hr", field: "business", courses: ["any"], postedOn: "2026-12-28" }), job({ id: "sw", courses: ["any"] })];
+assert.equal(listTechJobs(fields, me("mca", "completed"), "2026-12-29")[0].job.id, "sw");
+assert.equal(listTechJobs(fields, me("mba", "completed"), "2026-12-29")[0].job.id, "hr");
 assert.ok(isNew(job({ postedOn: "2026-12-25" }), "2026-12-29") && !isNew(job(), "2026-12-29"));
 assert.deepEqual(programsFor([{ courses: ["mba"] }, { courses: [] }], me("bca", "final")).length, 1);
 

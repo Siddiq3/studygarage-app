@@ -25,6 +25,8 @@ export default function ScreenHeader({
   className = 'mb-5',
   tone = 'green',
   icon,
+  // One short row for pages students use as a tool, so the content starts high on the screen.
+  compact = false,
   children,
 }) {
   const navigation = useNavigation();
@@ -64,6 +66,25 @@ export default function ScreenHeader({
         {eyebrow ? <Text className="mb-1 text-[13px] font-sg-semibold text-[#F2B632]">{eyebrow}</Text> : null}
         <Text className="text-[32px] leading-[36px] font-sg-display tracking-[-0.6px] text-[#F4EFE2]">{title}</Text>
         {subtitle ? <Text className="mt-1.5 text-[14px] leading-[20px] font-sg-medium text-[#B5C6BB]">{subtitle}</Text> : null}
+      </View>
+    );
+  }
+
+  if (compact) {
+    return (
+      <View
+        className="mb-4 rounded-b-[24px] px-4 pb-4"
+        style={{ backgroundColor: colors.bg, marginTop: -topPadding, marginHorizontal: -16, paddingTop: topPadding }}
+      >
+        <StatusBar style={colors.statusDark ? 'dark' : 'light'} />
+        <View className="min-h-[44px] flex-row items-center">
+          {handleBack ? <View className="mr-3">{backButton}</View> : null}
+          <Text accessibilityRole="header" className="flex-1 pr-2 text-[24px] leading-[32px] font-sg-display" style={{ color: colors.title }}>
+            {title}
+          </Text>
+          {right || null}
+        </View>
+        {children}
       </View>
     );
   }
