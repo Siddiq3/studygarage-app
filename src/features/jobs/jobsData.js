@@ -278,7 +278,9 @@ export const COURSES = [
   { id: "pharmacy", label: "B.Pharm" },
   { id: "llb", label: "LLB" },
   { id: "agri", label: "B.Sc Agriculture" },
-  { id: "masters", label: "Master's degree" },
+  { id: "mca", label: "MCA" },
+  { id: "mba", label: "MBA" },
+  { id: "masters", label: "Other Master's degree" },
   { id: "other", label: "Other degree" },
 ];
 
@@ -324,6 +326,14 @@ export const STAGES = [
   { id: "final", label: "Final year" },
   { id: "completed", label: "Degree completed" },
 ];
+
+// Asked only after the course is finished. 10 stands for 10 or more.
+export const EXPERIENCE_YEARS = Array.from({ length: 11 }, (_, years) => years);
+export const experienceLabel = (years, t) =>
+  !years ? t("Fresher") : years >= 10 ? t("{count}+ years", { count: 10 }) : years === 1 ? t("1 year") : t("{count} years", { count: years });
+
+// Company drives are often for one passing year only.
+export const passYears = (now = new Date()) => Array.from({ length: 8 }, (_, index) => now.getFullYear() - 3 + index);
 
 export const examSyllabus = (exam, profile) => {
   if (exam.syllabus) return exam.syllabus;

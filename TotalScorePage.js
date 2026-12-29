@@ -1123,6 +1123,19 @@ const TotalScorePage = ({ navigation }) => {
         </AnimatedView>
       </ScreenHeader>
 
+      {/* There is no account yet, so coins live only on this phone. */}
+      <View className="mb-6 flex-row items-start rounded-[16px] bg-sg-marigoldSoft p-4">
+        <Ionicons name="phone-portrait-outline" size={20} color="#9A6400" style={{ marginTop: 2 }} />
+        <View className="ml-3 flex-1">
+          <Text className="text-[15px] leading-[22px] font-sg-bold text-sg-text">
+            Your coins are saved on this phone
+          </Text>
+          <Text className="text-[14px] leading-[20px] font-sg-medium text-sg-text">
+            Uninstalling StudyGarage or clearing its data can delete them. Updating the app is safe.
+          </Text>
+        </View>
+      </View>
+
       {/* Watch-ad-for-coins card: hidden while the rewarded unit is off (see src/services/ads/adUnits.js). */}
       {rewardedAdAvailable ? (
       <View className="mb-6 rounded-[22px] bg-sg-board p-5">

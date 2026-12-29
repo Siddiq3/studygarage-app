@@ -4,11 +4,14 @@ import { useFocusEffect } from "@react-navigation/native";
 import { toLocalDateKey } from "../../utils/dateKey";
 import { coinsPerDay, dayLabel, dayState, isActive, summary } from "./challengeLogic";
 import { loadChallenge, loadResults } from "./challengeStore";
+// LEADERBOARD OFF: needs the Cloudflare server. To turn it on, uncomment every "LEADERBOARD OFF" part (see leaderboardApi.js).
+// import { getNickname, loadBoard } from "./leaderboardApi";
 
-// Home card for a class with a Daily Challenge on GitHub: today's day, the streak, one tap to play.
-// Shows nothing when the class has no challenge or it is over.
+// Home card for a class with a Daily Challenge on GitHub: today's day, the streak, the student's weekly rank,
+// how many in the class played today, one tap to play. Shows nothing when the class has no challenge or it is over.
 export default function ChallengeCard({ navigation, stateBoard, classValue }) {
   const [state, setState] = useState(null);
+  // const [board, setBoard] = useState(null);
 
   useFocusEffect(
     useCallback(() => {
@@ -20,6 +23,11 @@ export default function ChallengeCard({ navigation, stateBoard, classValue }) {
           if (!config || !isActive(config, today)) return active && setState(null);
           const results = await loadResults(config.id);
           if (active) setState({ config, results, today, s: summary(config, results, today) });
+          // LEADERBOARD OFF
+          // The leaderboard comes second and from a copy kept on the phone for a while, so the card never waits on it.
+          // const nickname = await getNickname();
+          // const data = await loadBoard(audience, { withMe: !!nickname, maxAge: 15 * 60 * 1000 });
+          // if (active) setBoard(data && data.today === today ? data : null);
         })
         .catch(() => {});
       return () => {
@@ -45,6 +53,13 @@ export default function ChallengeCard({ navigation, stateBoard, classValue }) {
     .filter(Boolean)
     .join(" · ");
   const cta = s.index >= 0 && !s.todayDone ? "Start now" : "Open";
+  // LEADERBOARD OFF (also import classLabel and formatCount from challengeLogic)
+  // const social = [
+    // board?.me ? `🏆 #${board.me.rank} in ${classLabel(classValue)} this week` : "",
+    // board?.playedToday >= 2 ? `${formatCount(board.playedToday)} played today` : "",
+  // ]
+    // .filter(Boolean)
+    // .join(" · ");
 
   return (
     <Pressable
@@ -63,6 +78,9 @@ export default function ChallengeCard({ navigation, stateBoard, classValue }) {
       </View>
       <Text className="mt-1.5 text-[21px] leading-[27px] font-sg-display text-[#F4EFE2]">{title}</Text>
       {line ? <Text className="mt-0.5 text-[14px] leading-[20px] font-sg-medium text-[#B5C6BB]">{line}</Text> : null}
+      {/* LEADERBOARD OFF
+      {social ? <Text className="mt-1 text-[14px] leading-[20px] font-sg-bold text-[#F2B632]">{social}</Text> : null}
+      */}
 
       <View className="mt-3 flex-row flex-wrap gap-1.5">
         {config.days.map((day) => {

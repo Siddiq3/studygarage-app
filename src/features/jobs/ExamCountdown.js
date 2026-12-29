@@ -5,11 +5,12 @@ import useCareerLanguage from "../career/careerI18n";
 import { askReminderPermission, syncExamReminders, tagFollowedExam } from "./examReminders";
 import { applicationsClosed, daysUntil, formatDate, nextEvent, upcomingEvents } from "./jobDates";
 import { JOBS } from "./jobsCatalog";
+import { DateLeaf, SectionTitle, Sheet } from "./jobsUi";
 import useJobStore from "./useJobStore";
 
 let syncedVersion = null;
 
-const countdownText = (days, t) => {
+export const countdownText = (days, t) => {
   if (days === 0) return t("Today");
   if (days === 1) return t("Tomorrow");
   return t("{days} days", { days });
@@ -130,26 +131,20 @@ export function UpcomingDates({ jobs, onOpen, t }) {
   if (!items.length) return null;
 
   return (
-    <View className="mb-5">
-      <Text className="mb-2.5 text-[20px] leading-[28px] font-sg-display text-sg-text">{t("Coming up")}</Text>
-      <View className="overflow-hidden rounded-[18px] bg-sg-surface">
-        {items.map(({ job, event }, index) => (
-          <Pressable
-            key={job.id}
-            onPress={() => onOpen(job)}
-            accessibilityRole="button"
-            className={`min-h-[64px] flex-row items-center px-4 py-2.5 active:bg-sg-bg2 ${index ? "border-t border-sg-border" : ""}`}
-          >
-            <View className="flex-1 pr-3">
-              <Text className="text-[15px] leading-[22px] font-sg-bold text-sg-text">{t(job.name)}</Text>
-              <Text className="text-[13px] leading-[19px] font-sg-medium text-sg-muted">
-                {t(event.type)} · {formatDate(event.date)}
-              </Text>
+    <View>
+      <SectionTitle title={t("Coming up")} />
+      <Sheet>
+        {items.map(({ job, event }) => (
+          <Pressable key={job.id} onPress={() => onOpen(job)} accessibilityRole="button" className="min-h-[68px] flex-row items-center px-4 py-3 active:bg-sg-bg2">
+            <DateLeaf date={event.date} />
+            <View className="ml-4 flex-1 pr-3">
+              <Text className="text-[16px] leading-[23px] font-sg-bold text-sg-text">{t(job.name)}</Text>
+              <Text className="text-[13px] leading-[19px] font-sg-medium text-sg-muted">{t(event.type)}</Text>
             </View>
-            <Text className="text-[16px] leading-[23px] font-sg-display text-[#0F6E78]">{countdownText(daysUntil(event.date), t)}</Text>
+            <Text className="text-[15px] leading-[22px] font-sg-bold text-[#0F6E78]">{countdownText(daysUntil(event.date), t)}</Text>
           </Pressable>
         ))}
-      </View>
+      </Sheet>
     </View>
   );
 }

@@ -9,7 +9,7 @@ import { checkJob, STATUS } from "./eligibility";
 import { COURSE_GROUPS, findCourse, JOB_CATEGORIES, jobsForState } from "./jobsCatalog";
 import { JOB_EXAMS } from "./jobsData";
 import JobRow from "./JobRow";
-import SGSelect from "../../design-system/components/SGSelect";
+import { ChipRow } from "./jobsUi";
 
 export const openJob = (navigation, job, stateBoard, previewProfile) =>
   job.examId
@@ -56,12 +56,12 @@ export default function CoursesScreen({ navigation, route }) {
 
   return (
     <CareerPage>
-      <ScreenHeader tone="teal" icon="school" title={t("All courses")} subtitle={t("Tap a course to see how to join and the jobs it opens")} />
-      <SGSelect
-        sheetTitle={t("All courses")}
+      <ScreenHeader compact tone="teal" title={t("All courses")} />
+      <Text className="mb-4 text-[15px] leading-[22px] font-sg-medium text-sg-muted">{t("Tap a course to see how to join and the jobs it opens")}</Text>
+      <ChipRow
         value={groupTitle}
         onChange={setGroupTitle}
-        options={COURSE_GROUPS.map((item) => ({ value: item.title, label: t(item.title), hint: String(item.courses.length) }))}
+        options={COURSE_GROUPS.map((item) => ({ value: item.title, label: t(item.title), count: item.courses.length }))}
       />
       <View className="overflow-hidden rounded-[18px] bg-sg-surface">
         {group.courses.map((item, index) => (

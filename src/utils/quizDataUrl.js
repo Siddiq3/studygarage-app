@@ -100,3 +100,9 @@ export const buildQuizQuestionsUrl = ({
 // Any file in a class folder, e.g. the Daily Challenge's challenge.json and its day files.
 export const buildClassFileUrl = ({ stateBoard, classValue }, path) =>
   `${QUIZ_DATA_BASE_URL}/${toStateBoardSlug(stateBoard)}/${toClassSlug(classValue)}/${path}`;
+
+// QuizData's folder names for a student's board and class, e.g. { board: "andhra-pradesh", classSlug: "9thclass" }.
+export const audienceSlugs = ({ stateBoard, classValue }) => ({
+  board: toStateBoardSlug(stateBoard),
+  classSlug: toClassSlug(classValue),
+});

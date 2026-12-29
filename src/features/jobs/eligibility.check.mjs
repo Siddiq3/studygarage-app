@@ -118,6 +118,12 @@ assert.equal(jobStatus("judiciary", student("llb", "completed")), STATUS.UNVERIF
 assert.equal(jobStatus("ssc-chsl", student("mbbs", "early")), STATUS.ELIGIBLE_NOW);
 assert.equal(jobStatus("upsc-cse", student("masters", "early")), STATUS.ELIGIBLE_NOW);
 assert.equal(jobStatus("ibps-clerk", student("masters", "final")), STATUS.ELIGIBLE_NOW);
+// MCA and MBA follow the Master's rules, except where the job names the course itself.
+assert.equal(jobStatus("ibps-clerk", student("mca", "final")), STATUS.ELIGIBLE_NOW);
+assert.equal(jobStatus("ibps-so-other", student("mba", "completed")), STATUS.CHECK_NOTICE);
+assert.equal(jobStatus("ibps-so-it", student("mca", "completed")), STATUS.ELIGIBLE_NOW);
+assert.equal(jobStatus("ibps-so-it", student("mca", "final")), STATUS.AFTER_RESULT);
+assert.equal(jobStatus("ibps-so-it", student("mba", "completed")), STATUS.NOT_ELIGIBLE);
 assert.equal(jobStatus("icici-po", student("bcom", "completed")), STATUS.COMPANY_RULES);
 
 // A student with no saved profile must not crash any screen.
