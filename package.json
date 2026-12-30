@@ -52,7 +52,7 @@
     "nativewind": "^4.2.2",
     "onesignal-expo-plugin": "^2.0.3",
     "react": "19.0.0",
-    "react-native": "0.79.5",
+    "react-native": "0.79.6",
     "react-native-element-dropdown": "^2.10.1",
     "react-native-gesture-handler": "~2.24.0",
     "react-native-google-mobile-ads": "15.8.3",
